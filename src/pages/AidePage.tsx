@@ -96,6 +96,29 @@ export default function AidePage() {
     document.body.appendChild(script);
   }, []);
 
+  // Suivi propre au site : le calendrier intégré envoie des messages à la page
+  // (calendrier affiché, créneau choisi, rendez-vous réservé). On les transmet
+  // à Google Analytics sous des noms à part, pour ne compter que les
+  // réservations faites depuis 360skillvue.com, et non celles des autres pages
+  // Calendly de l'organisation (classes virtuelles de Biologie e-learning…).
+  useEffect(() => {
+    const NOMS: Record<string, string> = {
+      'calendly.event_type_viewed': 'site_calendly_affiche',
+      'calendly.date_and_time_selected': 'site_calendly_creneau_choisi',
+      'calendly.event_scheduled': 'site_calendly_rdv_reserve',
+    };
+    const suivi = (e: MessageEvent) => {
+      if (e.origin !== 'https://calendly.com') return;
+      const ev = e.data && typeof e.data === 'object' ? (e.data as { event?: unknown }).event : undefined;
+      const nom = typeof ev === 'string' ? NOMS[ev] : undefined;
+      if (!nom) return;
+      const w = window as unknown as { gtag?: (...args: unknown[]) => void };
+      if (typeof w.gtag === 'function') w.gtag('event', nom, { page_location: window.location.href, origine_calendrier: 'site_360skillvue_contact' });
+    };
+    window.addEventListener('message', suivi);
+    return () => window.removeEventListener('message', suivi);
+  }, []);
+
   // Lien « Demander à tester » : /aide-support?sujet=test#contact
   // La demande de test est la premiere option de sujetOptions dans toutes les
   // langues (« Solicitud de prueba » en espagnol ne contient pas « test ») :

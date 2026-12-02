@@ -6,6 +6,7 @@ import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import PageMeta from '../components/PageMeta';
 import AnalysePosturale from '../components/AnalysePosturale';
+import ErgonomeDistance from '../components/ErgonomeDistance';
 import { useLanguage, type Lang } from '../i18n';
 
 /**
@@ -662,6 +663,9 @@ export default function CabinetsPage() {
 
       {/* ─── MESURE OBJECTIVE DES POSTURES (REBA, RULA) ────────── */}
       <AnalysePosturale className="bg-scanup-blue/[0.04]" />
+
+      {/* ─── SCANUP ET L'ERGONOME : ÉVALUATION À DISTANCE ─────── */}
+      <ErgonomeDistance className="bg-white" />
 
       {/* ─── CAS CONCRETS ──────────────────────────────────────── */}
       {t.cas && (

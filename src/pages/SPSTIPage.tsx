@@ -16,6 +16,7 @@ import Footer from '../components/Footer';
 import { useLanguage } from '../i18n';
 import PageMeta from '../components/PageMeta';
 import AnalysePosturale from '../components/AnalysePosturale';
+import ErgonomeDistance from '../components/ErgonomeDistance';
 
 const FadeIn: React.FC<{ children: React.ReactNode, delay?: number, className?: string }> = ({ children, delay = 0, className = "" }) => (
   <motion.div
@@ -150,6 +151,9 @@ export default function SPSTIPage() {
 
       {/* ─── MESURE OBJECTIVE DES POSTURES (REBA, RULA) ────────── */}
       <AnalysePosturale className="bg-scanup-graylight" />
+
+      {/* ─── SCANUP ET L'ERGONOME : ÉVALUATION À DISTANCE ─────── */}
+      <ErgonomeDistance className="bg-white" />
 
       {/* ─── DEPISTAGE RPS ET ORIENTATION ──────────────────────── */}
       <section className="bg-scanup-navy text-white py-24">

@@ -99,44 +99,6 @@ export default function HomePage() {
       {/* ─── WEBINAIRE DU 3 DECEMBRE (disparait apres le webinaire) ─── */}
       <WebinaireEncadre />
 
-      {/* ─── PARCOURS SALARIE, QUATRE VIDEOS ───────────────────── */}
-      <section className="py-24 px-6 bg-[#f8f9fb]">
-        <div className="max-w-6xl mx-auto">
-          <FadeIn className="text-center mb-12">
-            <p className="text-[13px] uppercase tracking-widest font-semibold text-scanup-blue mb-3">
-              {t.home.videosLabel}
-            </p>
-            <h2 className="text-[28px] sm:text-[38px] font-bold tracking-tight mb-4">
-              {t.home.videosTitle}
-            </h2>
-            <p className="text-[15px] text-scanup-graytext max-w-2xl mx-auto leading-relaxed">
-              {t.home.videosSubtitle}
-            </p>
-          </FadeIn>
-
-          <div className="grid md:grid-cols-2 gap-8 md:gap-10 max-w-5xl mx-auto">
-            {[
-              { flag: '🇫🇷', label: t.home.videosRpsFr, file: 'rps-fr' },
-              { flag: '🇨🇭', label: t.home.videosRpsCh, file: 'rps-ch' },
-              { flag: '🇫🇷', label: t.home.videosTmsFr, file: 'tms-fr' },
-              { flag: '🇨🇭', label: t.home.videosTmsCh, file: 'tms-ch' },
-            ].map((v, i) => (
-              <FadeIn key={v.file} delay={0.1 + i * 0.08}>
-                <p className="text-[13px] font-semibold text-scanup-navy mb-3">
-                  {v.flag} {v.label}
-                </p>
-                <VideoEmbed
-                  src={`/videos/scanup-parcours-${v.file}.mp4`}
-                  poster={`/scanup-parcours-${v.file}.webp`}
-                  title={v.label}
-                  ratio="16/9"
-                />
-              </FadeIn>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* ─── ESSAI GRATUIT EN LIBRE ACCÈS ─────────────────────── */}
       <EssaiScanupSection />
 

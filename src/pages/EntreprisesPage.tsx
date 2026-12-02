@@ -13,6 +13,7 @@ import Footer from '../components/Footer';
 import { useLanguage } from '../i18n';
 import PageMeta from '../components/PageMeta';
 import { EssaiScanupBouton, EssaiScanupSection } from '../components/EssaiScanup';
+import ErgonomeDistance from '../components/ErgonomeDistance';
 
 /* ── Helpers ─────────────────────────────────────────────── */
 
@@ -311,6 +312,9 @@ export default function EntreprisesPage() {
           </div>
         </div>
       </section>
+
+      {/* ── ScanUp et l'ergonome : évaluation à distance ──────── */}
+      <ErgonomeDistance className="bg-scanup-blue/[0.04]" />
 
       {/* ── Testimonial ──────────────────────────────────────── */}
       {/* Affiché seulement si un témoignage réel est renseigné dans la langue. */}

@@ -67,7 +67,7 @@ export const pt = {
     level1Desc: "O colaborador responde a um questionário e filma as suas tarefas. O seu ergonomista, ou o nosso, analisa os vídeos e redige o relatório diretamente no ScanUp. O colaborador pode depois receber um coaching em vídeo personalizado para melhorar gestos e posturas.",
     level1Price: "A partir de 20 € por colaborador; coaching em vídeo, 40 €",
     level2Title: "Módulo riscos psicossociais",
-    level2Desc: "O colaborador responde a um questionário e partilha um testemunho áudio de dois minutos. Se o rastreio for positivo, é encaminhado para uma teleconsulta com o seu psicólogo, ou com o nosso. Esta conversa permite precisar as suas necessidades, orientá-lo para os dispositivos de apoio da empresa e elaborar um relatório para o médico do trabalho.",
+    level2Desc: "O colaborador responde a um questionário e partilha um testemunho áudio de dois minutos. Se o rastreio for positivo, é encaminhado para uma teleconsulta com o seu psicólogo, ou com o nosso. Esta conversa permite precisar as suas necessidades, orientá-lo para os dispositivos de apoio da empresa e elaborar um relatório para o médico do trabalho. A videochamada decorre na ScanUp, com a nossa própria ferramenta alojada nos nossos servidores em França: sem Zoom, sem Teams e sem gravação.",
     level2Price: "A partir de 20 € por colaborador; teleconsulta, 40 €",
     level3Title: "Módulo Learning",
     level3Desc: "Formações online, seguidas por cada um ao seu ritmo, para prolongar a abordagem e consolidar a prevenção ao longo do tempo.",
@@ -617,7 +617,7 @@ export const pt = {
       plans: [
         { name: "Sem retorno ao colaborador", price: "20 €", sub: "sem IVA / colaborador e por risco", badge: '', items: ["Análise das respostas por um ergonomista (LME) ou um psicólogo do trabalho (RPS)", "O colaborador não recebe nem o seu resultado nem uma conduta a seguir: as suas respostas servem apenas para os entregáveis coletivos da direção"], cta: "Marcar uma reunião" },
         { name: "Resultado e conduta a seguir", price: "27 €", sub: "sem IVA / colaborador e por risco", badge: '', items: ["Análise das respostas por um ergonomista (LME) ou um psicólogo do trabalho (RPS)", "O colaborador vê o seu resultado no seu espaço; se o rastreio for positivo, recebe a conduta a seguir que definiu para o módulo (quem contactar, que passos seguir, formação a seguir)"], cta: "Marcar uma reunião" },
-        { name: "Retorno personalizado", price: "40 €", sub: "sem IVA / colaborador e por risco", badge: '', items: ["Tudo o que inclui o nível Resultado e conduta a seguir", "LME: coaching em vídeo sobre gestos e posturas por um ergonomista, para cada colaborador em risco", "RPS: teleconsulta de orientação de 30 minutos com um psicólogo do trabalho, para cada colaborador com rastreio positivo"], cta: "Marcar uma reunião" },
+        { name: "Retorno personalizado", price: "40 €", sub: "sem IVA / colaborador e por risco", badge: '', items: ["Tudo o que inclui o nível Resultado e conduta a seguir", "LME: coaching em vídeo sobre gestos e posturas por um ergonomista, para cada colaborador em risco", "RPS: teleconsulta de orientação de 30 minutos com um psicólogo do trabalho, para cada colaborador com rastreio positivo", "Videochamada na ScanUp, nos nossos próprios servidores em França: sem Zoom nem Teams, sem gravação, o empregador não é informado da consulta"], cta: "Marcar uma reunião" },
       ],
       options: [
         { name: "Plano de ação ou cartografia de riscos", price: "Sob orçamento", sub: "Preço degressivo consoante o número de colaboradores, por risco", desc: "LME: um plano de ação de prevenção, qualquer que seja o retorno ao colaborador, com uma ficha por posto de trabalho (gestos e constrangimentos observados, nível de risco, recomendações de adaptação) e uma síntese das ações prioritárias. RPS: com a teleconsulta, um plano de ação restituído por serviço ou por equipa; sem teleconsulta, uma cartografia de riscos para alertar a direção e orientar as suas ações. Nunca tem acesso aos resultados individuais.", tag: "" },
@@ -639,7 +639,7 @@ export const pt = {
       collect: "Dados recolhidos: questionário e testemunho áudio",
       plans: [
         { name: "Resultado e conduta a seguir", price: "27 €", sub: "sem IVA / colaborador", badge: '', items: ["Qualificação por um psicólogo do trabalho", "Colaborador com rastreio positivo: conduta a seguir definida por si para o módulo, apresentada no seu espaço"], cta: "Marcar uma reunião" },
-        { name: "Retorno com teleconsulta", price: "40 €", sub: "sem IVA / colaborador", badge: '', items: ["Tudo o que inclui o nível Resultado e conduta a seguir", "Teleconsulta de orientação de 30 minutos com um psicólogo do trabalho, para cada colaborador com rastreio positivo"], cta: "Marcar uma reunião" },
+        { name: "Retorno com teleconsulta", price: "40 €", sub: "sem IVA / colaborador", badge: '', items: ["Tudo o que inclui o nível Resultado e conduta a seguir", "Teleconsulta de orientação de 30 minutos com um psicólogo do trabalho, para cada colaborador com rastreio positivo", "Videochamada na ScanUp, nos nossos próprios servidores em França: sem Zoom nem Teams, sem gravação, o empregador não é informado da consulta"], cta: "Marcar uma reunião" },
       ],
     },
     step2Label: "Para si, RH e direção",

@@ -67,7 +67,7 @@ export const fr = {
     level1Desc: "Le salarié répond à un questionnaire et filme ses tâches. Votre ergonome, ou le nôtre, analyse les vidéos et rédige son rapport directement dans ScanUp. Le salarié peut ensuite recevoir un coaching vidéo personnalisé pour améliorer ses gestes et ses postures.",
     level1Price: "Dès 20 € par collaborateur ; coaching vidéo, 40 €",
     level2Title: "Module RPS",
-    level2Desc: "Le salarié répond à un questionnaire et partage un témoignage audio de deux minutes. Si le dépistage est positif, il est orienté vers une téléconsultation avec votre psychologue, ou le nôtre. Cet échange permet de préciser ses besoins, de l'orienter vers les dispositifs d'accompagnement de l'entreprise et d'établir un rapport destiné au médecin du travail.",
+    level2Desc: "Le salarié répond à un questionnaire et partage un témoignage audio de deux minutes. Si le dépistage est positif, il est orienté vers une téléconsultation avec votre psychologue, ou le nôtre. Cet échange permet de préciser ses besoins, de l'orienter vers les dispositifs d'accompagnement de l'entreprise et d'établir un rapport destiné au médecin du travail. La visio se fait dans ScanUp, avec notre propre outil hébergé sur nos serveurs en France : ni Zoom, ni Teams, et aucun enregistrement.",
     level2Price: "Dès 20 € par collaborateur ; téléconsultation, 40 €",
     level3Title: "Module Learning",
     level3Desc: "Des formations en ligne, suivies par chacun à son rythme, pour prolonger la démarche et ancrer la prévention dans la durée.",
@@ -630,7 +630,7 @@ export const fr = {
       plans: [
         { name: "Sans retour au salarié", price: "20 €", sub: "HT par salarié et par risque", badge: '', items: ["Analyse des réponses par un ergonome (TMS) ou un psychologue du travail (RPS)", "Le salarié ne reçoit ni son résultat ni de conduite à tenir : ses réponses servent uniquement aux livrables collectifs pour la direction"], cta: "Prendre RDV" },
         { name: "Résultat et conduite à tenir", price: "27 €", sub: "HT par salarié et par risque", badge: '', items: ["Analyse des réponses par un ergonome (TMS) ou un psychologue du travail (RPS)", "Le salarié voit son résultat dans son espace ; s'il est dépisté positif, il reçoit la conduite à tenir que vous avez définie pour le module (qui contacter, quelle démarche suivre, formation à suivre)"], cta: "Prendre RDV" },
-        { name: "Retour personnalisé", price: "40 €", sub: "HT par salarié et par risque", badge: '', items: ["Tout ce que comprend le niveau Résultat et conduite à tenir", "TMS : coaching vidéo gestes et postures par un ergonome, pour chaque salarié à risque", "RPS : téléconsultation d'orientation de 30 min avec un psychologue du travail, pour chaque salarié dépisté positif"], cta: "Prendre RDV" },
+        { name: "Retour personnalisé", price: "40 €", sub: "HT par salarié et par risque", badge: '', items: ["Tout ce que comprend le niveau Résultat et conduite à tenir", "TMS : coaching vidéo gestes et postures par un ergonome, pour chaque salarié à risque", "RPS : téléconsultation d'orientation de 30 min avec un psychologue du travail, pour chaque salarié dépisté positif", "Visio dans ScanUp, sur nos propres serveurs en France : ni Zoom ni Teams, aucun enregistrement, l'employeur n'est pas informé du rendez-vous"], cta: "Prendre RDV" },
       ],
       options: [
         { name: "Plan d'action ou cartographie des risques", price: "Sur devis", sub: "Tarif dégressif selon le nombre de collaborateurs, par risque", desc: "TMS : un plan d'action de prévention, quel que soit le retour au salarié, avec une fiche par poste de travail (gestes et contraintes observés, niveau de risque, préconisations d'aménagement) et une synthèse des actions prioritaires. RPS : avec la téléconsultation, un plan d'action restitué par service ou par équipe ; sans téléconsultation, une cartographie des risques pour alerter la direction et orienter vos actions. Vous n'avez jamais accès aux résultats individuels.", tag: "" },
@@ -652,7 +652,7 @@ export const fr = {
       collect: "Données collectées : questionnaire et témoignage audio",
       plans: [
         { name: "Résultat et conduite à tenir", price: "27 €", sub: "HT / collaborateur", badge: '', items: ["Qualification par un psychologue du travail", "Salarié dépisté positif : conduite à tenir définie par vous pour le module, affichée dans son espace"], cta: "Prendre RDV" },
-        { name: "Retour avec téléconsultation", price: "40 €", sub: "HT / collaborateur", badge: '', items: ["Tout ce que comprend le niveau Résultat et conduite à tenir", "Téléconsultation d'orientation de 30 min avec un psychologue du travail, pour chaque collaborateur détecté positif"], cta: "Prendre RDV" },
+        { name: "Retour avec téléconsultation", price: "40 €", sub: "HT / collaborateur", badge: '', items: ["Tout ce que comprend le niveau Résultat et conduite à tenir", "Téléconsultation d'orientation de 30 min avec un psychologue du travail, pour chaque collaborateur détecté positif", "Visio dans ScanUp, sur nos propres serveurs en France : ni Zoom ni Teams, aucun enregistrement, l'employeur n'est pas informé du rendez-vous"], cta: "Prendre RDV" },
       ],
     },
     step2Label: "Pour vous, RH et direction",

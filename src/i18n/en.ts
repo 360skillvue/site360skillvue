@@ -67,7 +67,7 @@ export const en = {
     level1Desc: "The employee answers a questionnaire and films their tasks. Your ergonomist, or ours, analyses the videos and writes the report directly in ScanUp. The employee can then receive personalised video coaching to improve their movements and postures.",
     level1Price: "From €20 per employee; video coaching, €40",
     level2Title: "Psychosocial risk module",
-    level2Desc: "The employee answers a questionnaire and shares a two-minute audio testimony. If the screening is positive, they are referred to a teleconsultation with your psychologist, or ours. This conversation clarifies their needs, directs them to the company's support schemes and produces a report for the occupational physician.",
+    level2Desc: "The employee answers a questionnaire and shares a two-minute audio testimony. If the screening is positive, they are referred to a teleconsultation with your psychologist, or ours. This conversation clarifies their needs, directs them to the company's support schemes and produces a report for the occupational physician. The video call takes place in ScanUp, with our own tool hosted on our servers in France: no Zoom, no Teams, and no recording.",
     level2Price: "From €20 per employee; teleconsultation, €40",
     level3Title: "Learning module",
     level3Desc: "Online training, followed at each person's own pace, to extend the approach and make prevention last.",
@@ -617,7 +617,7 @@ export const en = {
       plans: [
         { name: "No feedback to the employee", price: "€20", sub: "excl. VAT / employee, per risk", badge: '', items: ["Answers analysed by an ergonomist (MSD) or an occupational psychologist (PSR)", "The employee receives neither their result nor a course of action: their answers are used only for the collective deliverables for management"], cta: "Book a call" },
         { name: "Result and course of action", price: "€27", sub: "excl. VAT / employee, per risk", badge: '', items: ["Answers analysed by an ergonomist (MSD) or an occupational psychologist (PSR)", "The employee sees their result in their own space; if they screen positive, they receive the course of action you have defined for the module (who to contact, what steps to take, training to follow)"], cta: "Book a call" },
-        { name: "Personalised feedback", price: "€40", sub: "excl. VAT / employee, per risk", badge: '', items: ["Everything included in the Result and course of action level", "MSD: movements and postures video coaching by an ergonomist, for every at-risk employee", "PSR: 30-minute orientation teleconsultation with an occupational psychologist, for every employee who screens positive"], cta: "Book a call" },
+        { name: "Personalised feedback", price: "€40", sub: "excl. VAT / employee, per risk", badge: '', items: ["Everything included in the Result and course of action level", "MSD: movements and postures video coaching by an ergonomist, for every at-risk employee", "PSR: 30-minute orientation teleconsultation with an occupational psychologist, for every employee who screens positive", "Video call in ScanUp, on our own servers in France: no Zoom or Teams, no recording, the employer is not informed of the appointment"], cta: "Book a call" },
       ],
       options: [
         { name: "Action plan or risk map", price: "On quote", sub: "Tiered pricing based on headcount, per risk", desc: "MSD: a prevention action plan, regardless of the feedback to employees, with one sheet per workstation (observed movements and constraints, risk level, workstation adjustment recommendations) and a summary of priority actions. PSR: with teleconsultation, an action plan debriefed by department or team; without teleconsultation, a risk map to alert management and guide your actions. You never have access to individual results.", tag: "" },
@@ -639,7 +639,7 @@ export const en = {
       collect: "Data collected: questionnaire and audio testimony",
       plans: [
         { name: "Result and course of action", price: "€27", sub: "excl. VAT / employee", badge: '', items: ["Qualification by an occupational psychologist", "Employee who screens positive: course of action defined by you for the module, shown in their own space"], cta: "Book a call" },
-        { name: "Feedback with teleconsultation", price: "€40", sub: "excl. VAT / employee", badge: '', items: ["Everything included in the Result and course of action level", "30-minute orientation teleconsultation with an occupational psychologist, for every employee who screens positive"], cta: "Book a call" },
+        { name: "Feedback with teleconsultation", price: "€40", sub: "excl. VAT / employee", badge: '', items: ["Everything included in the Result and course of action level", "30-minute orientation teleconsultation with an occupational psychologist, for every employee who screens positive", "Video call in ScanUp, on our own servers in France: no Zoom or Teams, no recording, the employer is not informed of the appointment"], cta: "Book a call" },
       ],
     },
     step2Label: "For you, HR and management",

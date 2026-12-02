@@ -67,7 +67,7 @@ export const es = {
     level1Desc: "El empleado responde a un cuestionario y graba sus tareas. Su ergónomo, o el nuestro, analiza los vídeos y redacta su informe directamente en ScanUp. Después, el empleado puede recibir un coaching en vídeo personalizado para mejorar sus gestos y posturas.",
     level1Price: "Desde 20 € por empleado; coaching en vídeo, 40 €",
     level2Title: "Módulo riesgos psicosociales",
-    level2Desc: "El empleado responde a un cuestionario y comparte un testimonio de audio de dos minutos. Si el cribado es positivo, se le orienta hacia una teleconsulta con su psicólogo, o con el nuestro. Esta conversación permite precisar sus necesidades, orientarle hacia los dispositivos de apoyo de la empresa y elaborar un informe para el médico del trabajo.",
+    level2Desc: "El empleado responde a un cuestionario y comparte un testimonio de audio de dos minutos. Si el cribado es positivo, se le orienta hacia una teleconsulta con su psicólogo, o con el nuestro. Esta conversación permite precisar sus necesidades, orientarle hacia los dispositivos de apoyo de la empresa y elaborar un informe para el médico del trabajo. La videollamada se realiza en ScanUp, con nuestra propia herramienta alojada en nuestros servidores en Francia: ni Zoom ni Teams, y sin grabación.",
     level2Price: "Desde 20 € por empleado; teleconsulta, 40 €",
     level3Title: "Módulo Learning",
     level3Desc: "Formaciones en línea, que cada uno sigue a su ritmo, para prolongar el enfoque y afianzar la prevención en el tiempo.",
@@ -617,7 +617,7 @@ export const es = {
       plans: [
         { name: "Sin retorno al empleado", price: "20 €", sub: "sin IVA / empleado y por riesgo", badge: '', items: ["Análisis de las respuestas por un ergónomo (TME) o un psicólogo del trabajo (RPS)", "El empleado no recibe ni su resultado ni una pauta de actuación: sus respuestas solo sirven para los entregables colectivos de la dirección"], cta: "Reservar una llamada" },
         { name: "Resultado y pauta de actuación", price: "27 €", sub: "sin IVA / empleado y por riesgo", badge: '', items: ["Análisis de las respuestas por un ergónomo (TME) o un psicólogo del trabajo (RPS)", "El empleado ve su resultado en su espacio; si su cribado es positivo, recibe la pauta de actuación que usted ha definido para el módulo (a quién contactar, qué pasos seguir, formación a realizar)"], cta: "Reservar una llamada" },
-        { name: "Retorno personalizado", price: "40 €", sub: "sin IVA / empleado y por riesgo", badge: '', items: ["Todo lo incluido en el nivel Resultado y pauta de actuación", "TME: coaching en vídeo sobre gestos y posturas por un ergónomo, para cada empleado en riesgo", "RPS: teleconsulta de orientación de 30 minutos con un psicólogo del trabajo, para cada empleado con cribado positivo"], cta: "Reservar una llamada" },
+        { name: "Retorno personalizado", price: "40 €", sub: "sin IVA / empleado y por riesgo", badge: '', items: ["Todo lo incluido en el nivel Resultado y pauta de actuación", "TME: coaching en vídeo sobre gestos y posturas por un ergónomo, para cada empleado en riesgo", "RPS: teleconsulta de orientación de 30 minutos con un psicólogo del trabajo, para cada empleado con cribado positivo", "Videollamada en ScanUp, en nuestros propios servidores en Francia: ni Zoom ni Teams, sin grabación, el empleador no es informado de la cita"], cta: "Reservar una llamada" },
       ],
       options: [
         { name: "Plan de acción o cartografía de riesgos", price: "Bajo presupuesto", sub: "Precio decreciente según el número de empleados, por riesgo", desc: "TME: un plan de acción de prevención, sea cual sea el retorno al empleado, con una ficha por puesto de trabajo (gestos y exigencias observados, nivel de riesgo, recomendaciones de adaptación) y una síntesis de las acciones prioritarias. RPS: con la teleconsulta, un plan de acción restituido por servicio o por equipo; sin teleconsulta, una cartografía de riesgos para alertar a la dirección y orientar sus acciones. Nunca tiene acceso a los resultados individuales.", tag: "" },
@@ -639,7 +639,7 @@ export const es = {
       collect: "Datos recogidos: cuestionario y testimonio de audio",
       plans: [
         { name: "Resultado y pauta de actuación", price: "27 €", sub: "sin IVA / empleado", badge: '', items: ["Cualificación por un psicólogo del trabajo", "Empleado con cribado positivo: pauta de actuación definida por usted para el módulo, mostrada en su espacio"], cta: "Reservar una llamada" },
-        { name: "Retorno con teleconsulta", price: "40 €", sub: "sin IVA / empleado", badge: '', items: ["Todo lo incluido en el nivel Resultado y pauta de actuación", "Teleconsulta de orientación de 30 minutos con un psicólogo del trabajo, para cada empleado con cribado positivo"], cta: "Reservar una llamada" },
+        { name: "Retorno con teleconsulta", price: "40 €", sub: "sin IVA / empleado", badge: '', items: ["Todo lo incluido en el nivel Resultado y pauta de actuación", "Teleconsulta de orientación de 30 minutos con un psicólogo del trabajo, para cada empleado con cribado positivo", "Videollamada en ScanUp, en nuestros propios servidores en Francia: ni Zoom ni Teams, sin grabación, el empleador no es informado de la cita"], cta: "Reservar una llamada" },
       ],
     },
     step2Label: "Para usted, RR. HH. y dirección",

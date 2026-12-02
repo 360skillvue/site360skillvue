@@ -10,7 +10,6 @@ import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import { useLanguage } from '../i18n';
 import PageMeta from '../components/PageMeta';
-import VideoEmbed from '../components/VideoEmbed';
 import AvantagesPresentiel from '../components/AvantagesPresentiel';
 import { WebinaireEncadre } from '../components/WebinaireDecembre';
 import { EssaiScanupSection } from '../components/EssaiScanup';
@@ -224,28 +223,6 @@ export default function HomePage() {
               {t.home.levelsCta}
               <ArrowRight size={18} />
             </Link>
-          </FadeIn>
-        </div>
-      </section>
-
-      {/* ─── VISION FONDATRICE ─────────────────────────────────── */}
-      <section className="py-20 px-6">
-        <div className="max-w-5xl mx-auto">
-          <FadeIn className="text-center mb-10">
-            <h2 className="text-[26px] sm:text-[34px] font-bold tracking-tight mb-3">
-              {t.home.founderTitle}
-            </h2>
-            <p className="text-[15px] text-scanup-graytext max-w-xl mx-auto">
-              {t.home.founderSubtitle}
-            </p>
-          </FadeIn>
-          <FadeIn delay={0.1} className="flex justify-center">
-            <VideoEmbed
-              id="PlirT4EdL6g"
-              title={t.home.founderTitle}
-              ratio="16/9"
-              maxWidth={360}
-            />
           </FadeIn>
         </div>
       </section>

@@ -5,6 +5,7 @@ import { useLocalizedNavigate as useNavigate } from '../i18n/Link';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import PageMeta from '../components/PageMeta';
+import AnalysePosturale from '../components/AnalysePosturale';
 import { useLanguage, type Lang } from '../i18n';
 
 /**
@@ -658,6 +659,9 @@ export default function CabinetsPage() {
           </div>
         </section>
       )}
+
+      {/* ─── MESURE OBJECTIVE DES POSTURES (REBA, RULA) ────────── */}
+      <AnalysePosturale className="bg-scanup-blue/[0.04]" />
 
       {/* ─── CAS CONCRETS ──────────────────────────────────────── */}
       {t.cas && (

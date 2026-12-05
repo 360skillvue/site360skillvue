@@ -184,7 +184,7 @@ export const it = {
       },
       {
         q: 'I miei dati sono al sicuro?',
-        a: 'Sì. ScanUp è conforme al GDPR e ospitato su un\'infrastruttura certificata HDS. I dati individuali sono anonimizzati per impostazione predefinita e non vengono mai rivenduti né condivisi.',
+        a: 'Sì. ScanUp è conforme al GDPR e ospitato su un\'infrastruttura certificata HDS. Il dipendente può usare uno pseudonimo, il suo fascicolo è visto solo dagli ergonomi e dagli psicologi incaricati dell\'analisi, e il datore di lavoro riceve solo risultati aggregati. I dati non vengono mai rivenduti né condivisi.',
       },
       {
         q: 'Come integrare ScanUp nella mia organizzazione?',
@@ -506,7 +506,7 @@ export const it = {
     faqTitle: 'Domande frequenti',
     faqs: [
       { q: 'Cos\'è ScanUp RPS e DMS?', a: 'Moduli di valutazione scientificamente validati per lo screening dei Rischi Psicosociali e dei Disturbi Muscoloscheletrici nei vostri team. Risultati in 48 ore.' },
-      { q: 'I dati dei dipendenti sono riservati?', a: 'Assolutamente. I dati individuali sono strettamente riservati. Le risorse umane accedono solo a dati aggregati e anonimizzati. L\'email è facoltativa.' },
+      { q: 'I dati dei dipendenti sono riservati?', a: 'Assolutamente. I dati individuali sono strettamente riservati. Le risorse umane vedono solo chi è iscritto e chi ha terminato, per inviare promemoria; i risultati arrivano loro solo aggregati, mai per un gruppo di meno di cinque persone. L\'email è facoltativa.' },
       { q: 'Quanto costa ScanUp?', a: 'Prova gratuita con screening inclusi. Poi screening RPS da 20 € + IVA e screening DMS da 20 € + IVA per collaboratore, analisi dei nostri esperti inclusa. Il dettaglio dei pacchetti è nella pagina Prezzi.' },
       { q: 'Sostituisce la valutazione dei rischi prevista dalla legge?', a: 'No, la alimenta. I nostri dashboard forniscono dati oggettivi per aggiornare la vostra valutazione dei rischi (Document unique, o DUERP, in Francia; approccio MSST in Svizzera) e giustificare i vostri piani d\'azione.' },
       { q: 'Quanto tempo per iniziare?', a: 'In 48 ore. Senza download, da qualsiasi dispositivo, con una modalità di accesso adatta a ogni dipendente: email, SSO o un account creato da sé tramite un link, con pseudonimo e senza email, per chi lavora al computer; scheda con codice QR e identificativo per chi non lo usa. ScanUp è collegato al software HR Lucca.' },
@@ -574,7 +574,7 @@ export const it = {
       { emoji: '🎯', title: 'Mappatura dei rischi', body: 'Visualizzate le zone a rischio per azienda, settore o mestiere. Identificate dove concentrare i vostri sforzi di prevenzione per un impatto massimo.' },
       { emoji: '📉', title: 'Riduzione dell\'assenteismo', body: 'Agendo precocemente sui segnali deboli, le vostre aziende clienti riducono le assenze dal lavoro, e voi controllate i vostri costi di copertura.' },
       { emoji: '✅', title: 'Misurazione concreta dell\'impatto', body: 'Il tasso di screening positivo diventa il vostro indicatore chiave per seguire l\'evoluzione dei rischi e dimostrare il ROI dei vostri programmi di prevenzione.' },
-      { emoji: '🔒', title: 'Conformità e riservatezza', body: 'Tutti i dati sono anonimizzati. ScanUp garantisce il rispetto della privacy dei collaboratori offrendo al tempo stesso una granularità di analisi fine.' },
+      { emoji: '🔒', title: 'Conformità e riservatezza', body: 'Ricevete solo dati aggregati, mai per un gruppo di meno di cinque persone: nessun risultato individuale esce da ScanUp. ScanUp garantisce il rispetto della privacy dei collaboratori offrendo al tempo stesso una granularità di analisi fine.' },
       { emoji: '🚀', title: 'Differenziazione della vostra offerta', body: 'Proponete alle vostre aziende clienti un servizio innovativo di prevenzione sanitaria che vi distingue in un mercato concorrenziale.' },
     ],
     kpiLabel: 'Indicatore chiave',
@@ -679,9 +679,9 @@ export const it = {
     faqTitle: 'Domande frequenti',
     faqs: [
       { q: 'Cosa sono ScanUp RPS e DMS?', a: 'Moduli di valutazione scientificamente validati per individuare i Rischi Psicosociali e i Disturbi Muscoloscheletrici nei vostri team. Risultati in 48 ore.' },
-      { q: 'I dati dei dipendenti sono riservati?', a: 'Assolutamente. I risultati individuali sono strettamente riservati. Il datore di lavoro riceve solo indicatori aggregati e anonimizzati.' },
+      { q: 'I dati dei dipendenti sono riservati?', a: 'Assolutamente. I risultati individuali sono strettamente riservati. Il datore di lavoro vede solo chi è iscritto e chi ha terminato, per inviare promemoria, e riceve solo indicatori aggregati, mai per un gruppo di meno di cinque persone.' },
       { q: "Cosa riceve il collaboratore con il livello Risultato e condotta da seguire?", a: "Vede il risultato del suo screening nel proprio spazio ScanUp e lo riceve anche via e-mail se ne ha indicata una. Se risulta positivo, riceve la condotta da seguire che avete impostato con noi per il modulo: chi contattare, quali passi seguire, risorse interne o modulo di formazione. Voi non sapete chi l'ha ricevuta." },
-      { q: 'Dove sono ospitati i dati?', a: 'In Francia 🇫🇷, presso OVHcloud a Parigi, su un\'infrastruttura certificata HDS (hosting certificato per i dati sanitari). Per un cliente svizzero che lo richieda, è possibile l\'hosting in Svizzera 🇨🇭 presso Infomaniak. I dati non vengono mai rivenduti né condivisi.' },
+      { q: 'Dove sono ospitati i dati?', a: 'In Francia 🇫🇷, presso OVHcloud, su un\'infrastruttura certificata HDS (hosting certificato per i dati sanitari): server a Strasburgo, file a Parigi, copie di backup a Gravelines. Per un cliente svizzero che lo richieda, è possibile l\'hosting in Svizzera 🇨🇭 presso Infomaniak. I dati non vengono mai rivenduti né condivisi.' },
       { q: 'Più di 500 collaboratori, partner o rivenditori?', a: 'Contattateci: costruiremo una proposta adatta al vostro volume e alla vostra organizzazione.' },
       { q: 'Abbiamo i nostri esperti di prevenzione: esiste una formula adatta?', a: 'Sì. Esiste una formula in autonomia: i vostri ergonomi e psicologi del lavoro utilizzano la piattaforma per effettuare e qualificare gli screening in autonomia. Contattateci per parlarne.' },
       { q: 'Questo sostituisce la valutazione dei rischi prevista dalla legge?', a: 'No, la alimenta. Le nostre dashboard forniscono dati oggettivi per aggiornare la vostra valutazione dei rischi professionali (Document unique, o DUERP, in Francia 🇫🇷; approccio MSST in Svizzera 🇨🇭) e giustificare i piani d\'azione.' },
@@ -946,7 +946,7 @@ export const it = {
     label: 'Informazioni legali',
     frenchOnly: 'Le informazioni legali di questa pagina sono disponibili solo in francese; fa fede esclusivamente la versione francese.',
     lastUpdated: 'Ultimo aggiornamento:',
-    updatedOn: '20 ottobre 2026',
+    updatedOn: '5 dicembre 2026',
     cgvUpdatedOn: '23 novembre 2026', // date propre aux CGV
     backHome: '← Torna alla home page',
   },

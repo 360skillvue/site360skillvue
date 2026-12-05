@@ -184,7 +184,7 @@ export const pt = {
       },
       {
         q: 'Os meus dados estão seguros?',
-        a: 'Sim. O ScanUp está em conformidade com o RGPD e é alojado numa infraestrutura certificada HDS. Os dados individuais são anonimizados por predefinição e nunca são revendidos nem partilhados.',
+        a: 'Sim. O ScanUp está em conformidade com o RGPD e é alojado numa infraestrutura certificada HDS. O colaborador pode usar um pseudónimo, o seu processo só é visto pelos ergonomistas e psicólogos encarregados da análise, e o empregador recebe apenas resultados agregados. Os dados nunca são revendidos nem partilhados.',
       },
       {
         q: 'Como integrar o ScanUp na minha organização?',
@@ -506,7 +506,7 @@ export const pt = {
     faqTitle: 'Perguntas frequentes',
     faqs: [
       { q: 'O que são o ScanUp RPS e o ScanUp LME?', a: 'Módulos de avaliação cientificamente validados para rastrear os riscos psicossociais e as lesões musculoesqueléticas nas suas equipas. Resultados em 48 horas.' },
-      { q: 'Os dados dos colaboradores são confidenciais?', a: 'Sem dúvida. Os dados individuais são estritamente confidenciais. Os RH acedem apenas a dados agregados e anonimizados. O e-mail é facultativo.' },
+      { q: 'Os dados dos colaboradores são confidenciais?', a: 'Sem dúvida. Os dados individuais são estritamente confidenciais. Os RH veem apenas quem está inscrito e quem terminou, para enviar lembretes; os resultados só lhes chegam agregados, nunca para um grupo de menos de cinco pessoas. O e-mail é facultativo.' },
       { q: 'Quanto custa o ScanUp?', a: 'Teste gratuito com rastreios incluídos. Depois, rastreio RPS a partir de 20 € sem IVA e rastreio LME a partir de 20 € sem IVA por colaborador, com a análise dos nossos especialistas incluída. O detalhe dos packs está na página Preços.' },
       { q: 'Isto substitui a avaliação de riscos exigida pela regulamentação?', a: 'Não, alimenta-a. Os nossos painéis fornecem dados objetivos para atualizar a sua avaliação de riscos (Document unique, ou DUERP, em França; abordagem MSST na Suíça) e justificar os seus planos de ação.' },
       { q: 'Quanto tempo demora a começar?', a: 'Em 48 horas. Sem descarregamentos, a partir de qualquer dispositivo, com um modo de acesso adaptado a cada colaborador: e-mail, SSO ou uma conta criada pelo próprio por um link, com pseudónimo e sem e-mail, para quem trabalha ao computador; cartão com código QR e identificador para quem não trabalha. O ScanUp está ligado ao software de RH Lucca.' },
@@ -574,7 +574,7 @@ export const pt = {
       { emoji: '🎯', title: 'Mapeamento dos riscos', body: 'Visualize as zonas de risco por empresa, setor ou função. Identifique com precisão onde concentrar os seus esforços de prevenção para um impacto máximo.' },
       { emoji: '📉', title: 'Redução do absentismo', body: 'Ao agir cedo sobre os sinais fracos, os seus clientes empresariais reduzem as ausências ao trabalho, e controla os seus custos de cobertura.' },
       { emoji: '✅', title: 'Medição concreta do impacto', body: 'A taxa de rastreio positivo torna-se o seu indicador-chave para acompanhar a evolução do risco e demonstrar o retorno do investimento dos seus programas de prevenção.' },
-      { emoji: '🔒', title: 'Conformidade e confidencialidade', body: 'Todos os dados são anonimizados. O ScanUp garante a privacidade dos colaboradores, oferecendo ao mesmo tempo uma granularidade de análise fina.' },
+      { emoji: '🔒', title: 'Conformidade e confidencialidade', body: 'Recebe apenas dados agregados, nunca para um grupo de menos de cinco pessoas: nenhum resultado individual sai do ScanUp. O ScanUp garante a privacidade dos colaboradores, oferecendo ao mesmo tempo uma granularidade de análise fina.' },
       { emoji: '🚀', title: 'Diferencie a sua oferta', body: 'Ofereça aos seus clientes empresariais um serviço inovador de prevenção em saúde que se destaca num mercado concorrencial.' },
     ],
     kpiLabel: 'Indicador-chave',
@@ -679,9 +679,9 @@ export const pt = {
     faqTitle: 'Perguntas frequentes',
     faqs: [
       { q: 'O que são o ScanUp RPS e o ScanUp LME?', a: 'Módulos de avaliação cientificamente validados para rastrear os riscos psicossociais e as lesões musculoesqueléticas nas suas equipas. Resultados em 48 horas.' },
-      { q: 'Os dados dos colaboradores são confidenciais?', a: 'Sem dúvida. Os resultados individuais são estritamente confidenciais. O empregador recebe apenas indicadores agregados e anonimizados. O e-mail é facultativo.' },
+      { q: 'Os dados dos colaboradores são confidenciais?', a: 'Sem dúvida. Os resultados individuais são estritamente confidenciais. O empregador vê apenas quem está inscrito e quem terminou, para enviar lembretes, e recebe apenas indicadores agregados, nunca para um grupo de menos de cinco pessoas. O e-mail é facultativo.' },
       { q: "O que recebe o colaborador com o nível Resultado e conduta a seguir?", a: "Vê o resultado do seu rastreio no seu espaço ScanUp e recebe-o também por e-mail, se tiver indicado um. Se o rastreio for positivo, recebe a conduta a seguir que configurou connosco para o módulo: quem contactar, que passos seguir, recursos internos ou módulo de formação. Não sabe quem a recebeu." },
-      { q: 'Onde são alojados os dados?', a: 'Em França 🇫🇷, na OVHcloud em Paris, numa infraestrutura certificada HDS (alojamento certificado de dados de saúde). Para um cliente suíço que o solicite, é possível o alojamento na Suíça 🇨🇭 na Infomaniak. Os dados nunca são revendidos nem partilhados.' },
+      { q: 'Onde são alojados os dados?', a: 'Em França 🇫🇷, na OVHcloud, numa infraestrutura certificada HDS (alojamento certificado de dados de saúde): servidores em Estrasburgo, ficheiros em Paris, cópias de segurança em Gravelines. Para um cliente suíço que o solicite, é possível o alojamento na Suíça 🇨🇭 na Infomaniak. Os dados nunca são revendidos nem partilhados.' },
       { q: 'Mais de 500 colaboradores, ou parceiro ou revendedor?', a: 'Contacte-nos: construímos uma proposta adaptada ao seu volume e à sua organização.' },
       { q: 'Temos os nossos próprios especialistas em prevenção: existe um plano adequado?', a: 'Sim. Existe um plano em autonomia: os seus ergonomistas e psicólogos do trabalho utilizam a plataforma para realizar e qualificar eles próprios os rastreios. Contacte-nos para falarmos sobre isso.' },
       { q: 'Isto substitui a avaliação regulamentar dos riscos?', a: 'Não, alimenta-a. Os nossos painéis fornecem dados objetivos para atualizar a sua avaliação dos riscos profissionais (Document unique, ou DUERP, em França 🇫🇷; abordagem MSST na Suíça 🇨🇭) e justificar os seus planos de ação.' },
@@ -946,7 +946,7 @@ export const pt = {
     label: 'Informações legais',
     frenchOnly: 'As informações legais desta página estão disponíveis apenas em francês; só a versão francesa faz fé.',
     lastUpdated: 'Última atualização:',
-    updatedOn: '20 de outubro de 2026',
+    updatedOn: '5 de dezembro de 2026',
     cgvUpdatedOn: '23 de novembro de 2026', // date propre aux CGV
     backHome: '← Voltar à página inicial',
   },

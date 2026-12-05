@@ -184,7 +184,7 @@ export const fr = {
       },
       {
         q: 'Mes données sont-elles sécurisées ?',
-        a: 'Oui. ScanUp est conforme au RGPD et hébergé sur une infrastructure certifiée HDS. Les données individuelles sont anonymisées par défaut et ne sont jamais revendues ni partagées.',
+        a: 'Oui. ScanUp est conforme au RGPD et hébergé sur une infrastructure certifiée HDS. Le salarié peut utiliser un pseudonyme, son dossier n\'est vu que par les ergonomes et psychologues chargés de l\'analyse, et l\'employeur ne reçoit que des résultats agrégés. Les données ne sont jamais revendues ni partagées.',
       },
       {
         q: 'Comment intégrer ScanUp à mon organisation ?',
@@ -512,7 +512,7 @@ export const fr = {
     faqTitle: 'Questions fréquentes',
     faqs: [
       { q: 'Qu\'est-ce que ScanUp RPS et TMS ?', a: 'Des modules d\'évaluation scientifiquement validés pour dépister les Risques Psycho-Sociaux et les Troubles Musculo-Squelettiques au sein de vos équipes. Résultats en 48 h.' },
-      { q: 'Les données des salariés sont-elles confidentielles ?', a: 'Absolument. Les données individuelles sont strictement confidentielles. Les RH n\'accèdent qu\'à des données agrégées et anonymisées. L\'email est facultatif.' },
+      { q: 'Les données des salariés sont-elles confidentielles ?', a: 'Absolument. Les données individuelles sont strictement confidentielles. Les RH voient seulement qui est inscrit et qui a terminé, pour relancer ; les résultats ne leur parviennent qu\'agrégés, jamais pour un groupe de moins de cinq personnes. L\'email est facultatif.' },
       { q: 'Combien coûte ScanUp ?', a: 'Essai gratuit avec des dépistages offerts. Ensuite, dépistage RPS dès 20 € HT et dépistage TMS dès 20 € HT par collaborateur, analyse par nos experts incluse. Le détail des offres est sur la page Tarifs.' },
       { q: 'Cela remplace-t-il l\'évaluation réglementaire des risques ?', a: 'Non, cela l\'alimente. Nos tableaux de bord fournissent des données objectives pour mettre à jour votre évaluation des risques (Document unique, ou DUERP, en France ; démarche MSST en Suisse) et justifier vos plans d\'action.' },
       { q: 'Combien de temps pour démarrer ?', a: 'En 48 heures. Sans téléchargement, depuis n\'importe quel appareil, avec un mode de connexion adapté à chaque salarié : e-mail, SSO ou compte créé soi-même par un lien, sous pseudonyme et sans e-mail, pour ceux qui travaillent sur ordinateur ; vignette avec QR code et identifiant pour ceux qui n\'en ont pas. ScanUp est connecté au logiciel RH Lucca.' },
@@ -584,7 +584,7 @@ export const fr = {
       { emoji: '🎯', title: 'Cartographie des risques', body: 'Visualisez les zones à risque par entreprise, secteur ou métier. Identifiez où concentrer vos efforts de prévention pour un impact maximal.' },
       { emoji: '📉', title: 'Réduction de l\'absentéisme', body: 'En agissant tôt sur les signaux faibles, vos entreprises clientes réduisent les arrêts de travail, et vous maîtrisez vos coûts de couverture.' },
       { emoji: '✅', title: 'Mesure d\'impact concrète', body: 'Le taux de dépistage positif devient votre indicateur clé pour suivre l\'évolution des risques et démontrer le ROI de vos programmes de prévention.' },
-      { emoji: '🔒', title: 'Conformité et confidentialité', body: 'Toutes les données sont anonymisées. ScanUp garantit le respect de la vie privée des salariés tout en offrant une granularité d\'analyse fine.' },
+      { emoji: '🔒', title: 'Conformité et confidentialité', body: 'Vous ne recevez que des données agrégées, jamais pour un groupe de moins de cinq personnes : aucun résultat individuel ne sort de ScanUp. ScanUp garantit le respect de la vie privée des salariés tout en offrant une granularité d\'analyse fine.' },
       { emoji: '🚀', title: 'Différenciation de votre offre', body: 'Proposez à vos entreprises clientes un service innovant de prévention santé qui vous distingue sur un marché concurrentiel.' },
     ],
     // ── Indicateur clé ───────────────────────────────────────────
@@ -692,9 +692,9 @@ export const fr = {
     faqTitle: 'Questions fréquentes',
     faqs: [
       { q: 'Qu\'est-ce que ScanUp RPS et TMS ?', a: 'Des modules d\'évaluation scientifiquement validés pour dépister les Risques Psycho-Sociaux et les Troubles Musculo-Squelettiques au sein de vos équipes. Résultats en 48 h.' },
-      { q: 'Les données des salariés sont-elles confidentielles ?', a: 'Absolument. Les résultats individuels sont strictement confidentiels. L\'employeur ne reçoit que des indicateurs agrégés et anonymisés. L\'email est facultatif.' },
+      { q: 'Les données des salariés sont-elles confidentielles ?', a: 'Absolument. Les résultats individuels sont strictement confidentiels. L\'employeur voit seulement qui est inscrit et qui a terminé, pour relancer, et ne reçoit que des indicateurs agrégés, jamais pour un groupe de moins de cinq personnes. L\'email est facultatif.' },
       { q: "Que reçoit le salarié avec le niveau Résultat et conduite à tenir ?", a: "Il voit le résultat de son dépistage dans son espace ScanUp, et le reçoit aussi par e-mail s'il en a renseigné un. S'il est dépisté positif, il reçoit la conduite à tenir que vous avez paramétrée avec nous pour le module : interlocuteur à contacter, démarche à suivre, ressources internes ou module de formation. Vous ne savez pas qui l'a reçue." },
-      { q: 'Où sont hébergées les données ?', a: 'En France 🇫🇷, chez OVHcloud à Paris, sur une infrastructure certifiée HDS (Hébergeur de Données de Santé). Pour un client suisse qui le demande, un hébergement en Suisse 🇨🇭 chez Infomaniak est possible. Les données ne sont jamais revendues ni partagées.' },
+      { q: 'Où sont hébergées les données ?', a: 'En France 🇫🇷, chez OVHcloud, sur une infrastructure certifiée HDS (Hébergeur de Données de Santé) : serveurs à Strasbourg, fichiers à Paris, copies de sauvegarde à Gravelines. Pour un client suisse qui le demande, un hébergement en Suisse 🇨🇭 chez Infomaniak est possible. Les données ne sont jamais revendues ni partagées.' },
       { q: 'Plus de 500 collaborateurs, partenaire ou revendeur ?', a: 'Contactez-nous : nous construisons une proposition adaptée à votre volume et à votre organisation.' },
       { q: 'Nous disposons de nos propres experts en prévention : existe-t-il une formule adaptée ?', a: 'Oui. Une formule en autonomie existe : vos ergonomes et psychologues du travail utilisent la plateforme pour réaliser et qualifier eux-mêmes les dépistages. Contactez-nous pour en discuter.' },
       { q: 'Cela remplace-t-il l\'évaluation réglementaire des risques professionnels ?', a: 'Non, cela l\'alimente. Nos tableaux de bord fournissent des données objectives pour mettre à jour votre évaluation des risques (Document unique, ou DUERP, en France 🇫🇷 ; démarche MSST en Suisse 🇨🇭) et justifier vos plans d\'action.' },
@@ -959,7 +959,7 @@ export const fr = {
     label: 'Informations légales',
     frenchOnly: 'Seule la version française des informations légales fait foi.',
     lastUpdated: 'Dernière mise à jour :',
-    updatedOn: '20 octobre 2026',
+    updatedOn: '5 décembre 2026',
     cgvUpdatedOn: '23 novembre 2026', // date propre aux CGV
     backHome: '← Retour à l\'accueil',
   },

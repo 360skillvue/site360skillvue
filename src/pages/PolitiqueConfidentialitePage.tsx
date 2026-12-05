@@ -22,7 +22,7 @@ const SECTIONS = [
     list: [
       'Données d\'identification : nom, prénom, adresse e-mail professionnelle',
       'Données de connexion : adresse IP, logs de navigation, cookies de session',
-      'Données liées aux questionnaires : réponses anonymisées aux modules de dépistage TMS et RPS',
+      'Données liées aux dépistages TMS et RPS : réponses, vidéos floutées, témoignages audio, mesures de posture et résultats, rattachés à un compte nominatif ou à un pseudonyme',
       'Données de contact : messages envoyés via le formulaire de contact',
     ],
   },
@@ -33,7 +33,7 @@ const SECTIONS = [
     ],
     list: [
       'Fourniture et amélioration de la plateforme ScanUp',
-      'Génération de bilans individuels et collectifs anonymisés',
+      'Génération de bilans individuels, remis au salarié et aux professionnels qui l\'accompagnent, et de résultats collectifs agrégés pour l\'employeur, jamais pour un groupe de moins de cinq personnes',
       'Gestion des demandes de contact et de support',
       'Respect des obligations légales (LPD, RGPD)',
     ],
@@ -47,7 +47,7 @@ const SECTIONS = [
   {
     title: '5. Durée de conservation',
     paragraphs: [
-      'Les données de santé recueillies lors des dépistages (vidéos, enregistrements audio et réponses aux questionnaires) sont supprimées au bout de 30 jours.',
+      'Les vidéos et les témoignages audio recueillis lors des dépistages sont supprimés au bout de 30 jours. Le dossier de dépistage (réponses, mesures, analyses, résultat) est supprimé 2 ans après l\'inscription au module, puis le compte est anonymisé. Le détail figure dans la politique de confidentialité de la plateforme ScanUp, accessible depuis scanup.360skillvue.com.',
       'Les autres données personnelles (compte, coordonnées, échanges) sont conservées pour la durée strictement nécessaire à l\'accomplissement des finalités décrites ci-dessus, et au maximum pendant 3 ans après la dernière interaction avec le service. Les données anonymisées peuvent être conservées à des fins statistiques.',
     ],
   },
@@ -60,7 +60,7 @@ const SECTIONS = [
   {
     title: '7. Hébergement et sécurité',
     paragraphs: [
-      'Les données sont hébergées sur des serveurs certifiés HDS (Hébergeur de Données de Santé) gérés par OVHcloud, situés à Paris. À la demande d\'un client suisse, elles peuvent être hébergées en Suisse chez Infomaniak. Des mesures techniques et organisationnelles appropriées sont mises en place pour garantir la sécurité, la confidentialité et l\'intégrité des données.',
+      'Les données sont hébergées sur des serveurs certifiés HDS (Hébergeur de Données de Santé) gérés par OVHcloud, situés en France (serveurs à Strasbourg, fichiers à Paris, copies de sauvegarde à Gravelines). À la demande d\'un client suisse, elles peuvent être hébergées en Suisse chez Infomaniak. Des mesures techniques et organisationnelles appropriées sont mises en place pour garantir la sécurité, la confidentialité et l\'intégrité des données.',
     ],
   },
   {
@@ -88,7 +88,8 @@ const SECTIONS = [
   {
     title: '10. Transferts internationaux',
     paragraphs: [
-      'Les données sont hébergées en France (Union européenne), ou en Suisse à la demande d\'un client suisse ; la Suisse bénéficie d\'une décision d\'adéquation de la Commission européenne. Aucun autre transfert de données vers des pays tiers n\'est effectué sans garanties appropriées conformes au RGPD et à la LPD.',
+      'Les données de la plateforme ScanUp sont hébergées en France (Union européenne), ou en Suisse à la demande d\'un client suisse ; la Suisse bénéficie d\'une décision d\'adéquation de la Commission européenne.',
+      'Le site vitrine et l\'interface de ScanUp sont servis par Vercel, société établie aux États-Unis, qui ne reçoit que des données techniques de connexion (adresse IP, navigateur). Si vous l\'acceptez dans le bandeau des cookies, la mesure d\'audience est assurée par Google Analytics (Google, États-Unis). Ces transferts sont encadrés par les clauses contractuelles types et, le cas échéant, le Data Privacy Framework. Les réponses, vidéos et résultats des salariés ne transitent que par nos serveurs chez OVHcloud.',
     ],
   },
   {

@@ -184,7 +184,7 @@ export const es = {
       },
       {
         q: '¿Están seguros mis datos?',
-        a: 'Sí. ScanUp cumple el RGPD y se aloja en una infraestructura certificada HDS. Los datos individuales se anonimizan por defecto y nunca se revenden ni se comparten.',
+        a: 'Sí. ScanUp cumple el RGPD y se aloja en una infraestructura certificada HDS. El empleado puede usar un seudónimo, su expediente solo lo ven los ergónomos y psicólogos encargados del análisis, y la empresa solo recibe resultados agregados. Los datos nunca se revenden ni se comparten.',
       },
       {
         q: '¿Cómo integro ScanUp en mi organización?',
@@ -506,7 +506,7 @@ export const es = {
     faqTitle: 'Preguntas frecuentes',
     faqs: [
       { q: '¿Qué son ScanUp RPS y TME?', a: 'Módulos de evaluación científicamente validados para cribar los riesgos psicosociales y los trastornos musculoesqueléticos en sus equipos. Resultados en 48 horas.' },
-      { q: '¿Son confidenciales los datos de los empleados?', a: 'Absolutamente. Los datos individuales son estrictamente confidenciales. RR. HH. solo accede a datos agregados y anonimizados. El correo electrónico es opcional.' },
+      { q: '¿Son confidenciales los datos de los empleados?', a: 'Absolutamente. Los datos individuales son estrictamente confidenciales. RR. HH. solo ve quién está inscrito y quién ha terminado, para enviar recordatorios; los resultados solo le llegan agregados, nunca para un grupo de menos de cinco personas. El correo electrónico es opcional.' },
       { q: '¿Cuánto cuesta ScanUp?', a: 'Prueba gratuita con cribados incluidos. Después, el cribado de RPS desde 20 € sin IVA y el cribado de TME desde 20 € sin IVA por empleado, con el análisis experto incluido. Todo el detalle de los packs está en la página de tarifas.' },
       { q: '¿Sustituye a la evaluación de riesgos exigida por la normativa?', a: 'No, la alimenta. Nuestros cuadros de mando aportan datos objetivos para actualizar su evaluación de riesgos (Document unique, o DUERP, en Francia; enfoque MSST en Suiza) y justificar sus planes de acción.' },
       { q: '¿Cuánto se tarda en empezar?', a: 'En 48 horas. Sin descarga, desde cualquier dispositivo, con un modo de conexión adaptado a cada empleado: correo, SSO o una cuenta creada por uno mismo mediante un enlace, con seudónimo y sin correo, para quienes trabajan con ordenador; tarjeta con código QR e identificador para quienes no. ScanUp está conectado al software de RR. HH. Lucca.' },
@@ -574,7 +574,7 @@ export const es = {
       { emoji: '🎯', title: 'Cartografía del riesgo', body: 'Visualice las zonas de riesgo por empresa, sector o puesto. Determine con precisión dónde concentrar sus esfuerzos de prevención para lograr el máximo impacto.' },
       { emoji: '📉', title: 'Reducción del absentismo', body: 'Al actuar precozmente sobre las señales débiles, sus clientes empresa reducen las ausencias laborales y usted controla sus costes de cobertura.' },
       { emoji: '✅', title: 'Medición concreta del impacto', body: 'La tasa de cribado positivo se convierte en su indicador clave para seguir la evolución del riesgo y demostrar el retorno de sus programas de prevención.' },
-      { emoji: '🔒', title: 'Cumplimiento y confidencialidad', body: 'Todos los datos están anonimizados. ScanUp garantiza la privacidad de los empleados y ofrece al mismo tiempo una granularidad de análisis muy fina.' },
+      { emoji: '🔒', title: 'Cumplimiento y confidencialidad', body: 'Solo recibe datos agregados, nunca para un grupo de menos de cinco personas: ningún resultado individual sale de ScanUp. ScanUp garantiza la privacidad de los empleados y ofrece al mismo tiempo una granularidad de análisis muy fina.' },
       { emoji: '🚀', title: 'Diferencie su oferta', body: 'Proponga a sus clientes empresa un servicio innovador de prevención en salud que le distinga en un mercado competitivo.' },
     ],
     kpiLabel: 'Indicador clave',
@@ -679,9 +679,9 @@ export const es = {
     faqTitle: 'Preguntas frecuentes',
     faqs: [
       { q: '¿Qué son ScanUp RPS y TME?', a: 'Módulos de evaluación científicamente validados para cribar los riesgos psicosociales y los trastornos musculoesqueléticos en sus equipos. Resultados en 48 horas.' },
-      { q: '¿Son confidenciales los datos de los empleados?', a: 'Absolutamente. Los resultados individuales son estrictamente confidenciales. La empresa solo recibe indicadores agregados y anonimizados. El correo electrónico es opcional.' },
+      { q: '¿Son confidenciales los datos de los empleados?', a: 'Absolutamente. Los resultados individuales son estrictamente confidenciales. La empresa solo ve quién está inscrito y quién ha terminado, para enviar recordatorios, y solo recibe indicadores agregados, nunca para un grupo de menos de cinco personas. El correo electrónico es opcional.' },
       { q: "¿Qué recibe el empleado con el nivel Resultado y pauta de actuación?", a: "Ve el resultado de su cribado en su espacio ScanUp, y también lo recibe por correo si ha indicado una dirección. Si su cribado es positivo, recibe la pauta de actuación que usted configuró con nosotros para el módulo: a quién contactar, qué pasos seguir, recursos internos o módulo de formación. Usted no sabe quién la ha recibido." },
-      { q: '¿Dónde se alojan los datos?', a: 'En Francia 🇫🇷, en OVHcloud en París, en una infraestructura certificada HDS (alojamiento certificado de datos de salud). Para un cliente suizo que lo solicite, es posible alojarlos en Suiza 🇨🇭 en Infomaniak. Los datos nunca se revenden ni se comparten.' },
+      { q: '¿Dónde se alojan los datos?', a: 'En Francia 🇫🇷, en OVHcloud, en una infraestructura certificada HDS (alojamiento certificado de datos de salud): servidores en Estrasburgo, archivos en París, copias de seguridad en Gravelines. Para un cliente suizo que lo solicite, es posible alojarlos en Suiza 🇨🇭 en Infomaniak. Los datos nunca se revenden ni se comparten.' },
       { q: '¿Más de 500 empleados, o es socio o distribuidor?', a: 'Contáctenos: construiremos una propuesta adaptada a su volumen y a su organización.' },
       { q: 'Tenemos nuestros propios expertos en prevención, ¿existe una fórmula adecuada?', a: 'Sí. Existe una fórmula en autonomía: sus ergónomos y psicólogos del trabajo utilizan la plataforma para realizar y cualificar los cribados ellos mismos. Contáctenos para hablarlo.' },
       { q: '¿Sustituye esto a la evaluación de riesgos exigida por la normativa?', a: 'No, la alimenta. Nuestros cuadros de mando aportan datos objetivos para actualizar su evaluación de riesgos profesionales (Document unique, o DUERP, en Francia 🇫🇷; enfoque MSST en Suiza 🇨🇭) y justificar sus planes de acción.' },
@@ -946,7 +946,7 @@ export const es = {
     label: 'Información legal',
     frenchOnly: 'La información legal de esta página solo está disponible en francés; únicamente la versión francesa es jurídicamente vinculante.',
     lastUpdated: 'Última actualización:',
-    updatedOn: '20 de octubre de 2026',
+    updatedOn: '5 de diciembre de 2026',
     cgvUpdatedOn: '23 de noviembre de 2026', // date propre aux CGV
     backHome: '← Volver al inicio',
   },

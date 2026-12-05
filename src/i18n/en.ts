@@ -184,7 +184,7 @@ export const en = {
       },
       {
         q: 'Is my data secure?',
-        a: 'Yes. ScanUp is GDPR compliant and hosted on HDS-certified infrastructure. Individual data is anonymized by default and is never resold or shared.',
+        a: 'Yes. ScanUp is GDPR compliant and hosted on HDS-certified infrastructure. Employees can use a pseudonym, their file is only seen by the ergonomists and psychologists in charge of the analysis, and the employer only receives aggregated results. Data is never resold or shared.',
       },
       {
         q: 'How do I integrate ScanUp into my organization?',
@@ -506,7 +506,7 @@ export const en = {
     faqTitle: 'Frequently asked questions',
     faqs: [
       { q: 'What is ScanUp PSR and MSD?', a: 'Scientifically validated assessment modules to screen for Psychosocial Risks and Musculoskeletal Disorders within your teams. Results in 48 hours.' },
-      { q: 'Is employee data confidential?', a: 'Absolutely. Individual data is strictly confidential. HR only accesses aggregated and anonymized data. Email is optional.' },
+      { q: 'Is employee data confidential?', a: 'Absolutely. Individual data is strictly confidential. HR only sees who is enrolled and who has finished, to send reminders; results only reach them aggregated, never for a group of fewer than five people. Email is optional.' },
       { q: 'How much does ScanUp cost?', a: 'Free trial with screenings included. Then PSR screening from €20 excl. VAT and MSD screening from €20 excl. VAT per employee, expert analysis included. Full details on the Pricing page.' },
       { q: 'Does it replace the statutory risk assessment?', a: 'No, it feeds it. Our dashboards provide objective data to update your risk assessment (Document unique, or DUERP, in France; MSST approach in Switzerland) and justify your action plans.' },
       { q: 'How long to get started?', a: 'In 48 hours. No download, from any device, with a login method suited to each employee: email, SSO or a self-created account via a link, under a pseudonym and with no email, for those who work at a computer; a small card with a QR code and login for those who don\'t. ScanUp is connected to the Lucca HR software.' },
@@ -574,7 +574,7 @@ export const en = {
       { emoji: '🎯', title: 'Risk mapping', body: 'Visualise risk zones by company, sector or role. Pinpoint where to focus your prevention efforts for maximum impact.' },
       { emoji: '📉', title: 'Reduced absenteeism', body: 'By acting early on weak signals, your corporate clients cut work absences, and you control your coverage costs.' },
       { emoji: '✅', title: 'Concrete impact measurement', body: 'The positive screening rate becomes your key indicator to track risk evolution and demonstrate the ROI of your prevention programs.' },
-      { emoji: '🔒', title: 'Compliance and confidentiality', body: 'All data is anonymised. ScanUp guarantees employee privacy while offering fine analytical granularity.' },
+      { emoji: '🔒', title: 'Compliance and confidentiality', body: 'You only receive aggregated data, never for a group of fewer than five people: no individual result leaves ScanUp. ScanUp guarantees employee privacy while offering fine analytical granularity.' },
       { emoji: '🚀', title: 'Differentiate your offer', body: 'Offer your corporate clients an innovative health prevention service that stands out in a competitive market.' },
     ],
     kpiLabel: 'Key indicator',
@@ -679,9 +679,9 @@ export const en = {
     faqTitle: 'Frequently asked questions',
     faqs: [
       { q: 'What are ScanUp PSR and MSD?', a: 'Scientifically validated assessment modules to screen for Psychosocial Risks and Musculoskeletal Disorders in your teams. Results in 48 hours.' },
-      { q: 'Is employee data confidential?', a: 'Absolutely. Individual results are strictly confidential. The employer only receives aggregated, anonymised indicators. Email is optional.' },
+      { q: 'Is employee data confidential?', a: 'Absolutely. Individual results are strictly confidential. The employer only sees who is enrolled and who has finished, to send reminders, and only receives aggregated indicators, never for a group of fewer than five people. Email is optional.' },
       { q: "What does the employee receive with the Result and course of action level?", a: "They see their screening result in their ScanUp space, and also receive it by email if they have provided an address. If they screen positive, they receive the course of action you set up with us for the module: who to contact, what steps to take, internal resources or a training module. You do not know who received it." },
-      { q: 'Where is the data hosted?', a: 'In France 🇫🇷, with OVHcloud in Paris, on HDS-certified infrastructure (certified health data hosting). For a Swiss client who requests it, hosting in Switzerland 🇨🇭 with Infomaniak is possible. Data is never resold or shared.' },
+      { q: 'Where is the data hosted?', a: 'In France 🇫🇷, with OVHcloud, on HDS-certified infrastructure (certified health data hosting): servers in Strasbourg, files in Paris, backup copies in Gravelines. For a Swiss client who requests it, hosting in Switzerland 🇨🇭 with Infomaniak is possible. Data is never resold or shared.' },
       { q: 'More than 500 employees, or a partner or reseller?', a: 'Contact us: we will build a proposal suited to your volume and organisation.' },
       { q: 'We have our own prevention experts: is there a suitable plan?', a: 'Yes. A self-service plan exists: your ergonomists and occupational psychologists use the platform to carry out and qualify screenings themselves. Contact us to discuss it.' },
       { q: 'Does this replace the regulatory risk assessment?', a: 'No, it feeds it. Our dashboards provide objective data to update your occupational risk assessment (Document unique, or DUERP, in France 🇫🇷; MSST approach in Switzerland 🇨🇭) and justify your action plans.' },
@@ -946,7 +946,7 @@ export const en = {
     label: 'Legal information',
     frenchOnly: 'The legal information on this page is available in French only; only the French version is legally binding.',
     lastUpdated: 'Last updated:',
-    updatedOn: '20 October 2026',
+    updatedOn: '5 December 2026',
     cgvUpdatedOn: '23 November 2026', // date propre aux CGV
     backHome: '← Back to home',
   },

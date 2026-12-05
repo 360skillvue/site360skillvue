@@ -2,7 +2,7 @@ import { useState, useRef, useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import { Link } from '../i18n/Link';
 import { motion, AnimatePresence } from 'motion/react';
-import { ChevronDown, Building2, Shield, Stethoscope, Briefcase, Menu, X, Globe, Wrench } from 'lucide-react';
+import { ChevronDown, Building2, Shield, Stethoscope, Briefcase, Menu, X, Globe } from 'lucide-react';
 import { useLanguage, LANGUAGES, localizePath } from '../i18n';
 import { WebinaireBandeau } from './WebinaireDecembre';
 
@@ -77,13 +77,8 @@ export default function Navbar() {
       {/* Top accent bar */}
       <div className="h-[3px] w-full bg-gradient-to-r from-scanup-blue via-scanup-turquoise to-scanup-blue fixed top-0 z-50" />
 
-      {/* Maintenance banner */}
-      <div className="pt-[3px] w-full bg-amber-50 border-b border-amber-200/70">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-1.5 flex items-center justify-center gap-2 text-amber-900 text-[12px] sm:text-[13px] font-medium text-center">
-          <Wrench size={13} className="flex-shrink-0 text-amber-700" />
-          <span>{t.nav.maintenance}</span>
-        </div>
-      </div>
+      {/* Espace sous la barre fixe (le bandeau de maintenance du mercredi est retire) */}
+      <div className="h-[3px]" />
 
       {/* Webinaire du 3 decembre (disparait apres le webinaire) */}
       <WebinaireBandeau />

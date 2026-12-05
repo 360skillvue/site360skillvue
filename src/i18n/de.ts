@@ -184,7 +184,7 @@ export const de = {
       },
       {
         q: 'Sind meine Daten sicher?',
-        a: 'Ja. ScanUp ist DSGVO-konform und wird auf einer HDS-zertifizierten Infrastruktur gehostet. Individuelle Daten werden standardmässig anonymisiert und niemals weiterverkauft oder weitergegeben.',
+        a: 'Ja. ScanUp ist DSGVO-konform und wird auf einer HDS-zertifizierten Infrastruktur gehostet. Mitarbeitende können ein Pseudonym verwenden, ihr Dossier sehen nur die mit der Analyse betrauten Fachleute für Ergonomie und Psychologie, und der Arbeitgeber erhält nur aggregierte Ergebnisse. Die Daten werden niemals weiterverkauft oder weitergegeben.',
       },
       {
         q: 'Wie integriere ich ScanUp in meine Organisation?',
@@ -506,7 +506,7 @@ export const de = {
     faqTitle: 'Häufig gestellte Fragen',
     faqs: [
       { q: 'Was ist ScanUp PSR und MSE?', a: 'Wissenschaftlich validierte Bewertungsmodule zum Screening von psychosozialen Risiken und Muskel-Skelett-Erkrankungen in Ihren Teams. Ergebnisse innerhalb von 48 Stunden.' },
-      { q: 'Sind die Mitarbeiterdaten vertraulich?', a: 'Selbstverständlich. Individuelle Daten sind streng vertraulich. Die Personalabteilung hat nur Zugang zu aggregierten und anonymisierten Daten. Die E-Mail-Angabe ist optional.' },
+      { q: 'Sind die Mitarbeiterdaten vertraulich?', a: 'Selbstverständlich. Individuelle Daten sind streng vertraulich. Die Personalabteilung sieht nur, wer angemeldet ist und wer abgeschlossen hat, um nachzufassen; Ergebnisse erhält sie nur aggregiert, nie für eine Gruppe von weniger als fünf Personen. Die E-Mail-Angabe ist optional.' },
       { q: 'Was kostet ScanUp?', a: 'Kostenlose Testphase mit inbegriffenen Screenings. Danach PSR-Screening ab 20 € zzgl. MwSt. und MSE-Screening ab 20 € zzgl. MwSt. pro Mitarbeitendem, Expertenanalyse inklusive. Details zu den Paketen auf der Preisseite.' },
       { q: 'Ersetzt es die gesetzliche Gefährdungsbeurteilung?', a: 'Nein, es speist sie. Unsere Dashboards liefern objektive Daten, um Ihre Risikobeurteilung zu aktualisieren (Document unique, kurz DUERP, in Frankreich; MSST-Vorgehen in der Schweiz) und Ihre Massnahmenpläne zu begründen.' },
       { q: 'Wie schnell kann ich starten?', a: 'In 48 Stunden. Ohne Download, von jedem Gerät aus, mit einer Anmeldung, die zu jeder Person passt: E-Mail, SSO oder ein selbst über einen Link angelegtes Konto, unter Pseudonym und ohne E-Mail, für alle, die am Computer arbeiten; eine Karte mit QR-Code und Kennung für alle anderen. ScanUp ist mit der HR-Software Lucca verbunden.' },
@@ -574,7 +574,7 @@ export const de = {
       { emoji: '🎯', title: 'Risikokartierung', body: 'Visualisieren Sie Risikozonen nach Unternehmen, Branche oder Beruf. Identifizieren Sie, wo Sie Ihre Präventionsbemühungen für maximale Wirkung konzentrieren sollten.' },
       { emoji: '📉', title: 'Reduzierung des Absentismus', body: 'Durch frühzeitiges Handeln bei schwachen Signalen reduzieren Ihre Kundenunternehmen Arbeitsausfälle, und Sie kontrollieren Ihre Absicherungskosten.' },
       { emoji: '✅', title: 'Konkrete Wirkungsmessung', body: 'Die positive Screening-Rate wird zu Ihrem Schlüsselindikator, um die Entwicklung der Risiken zu verfolgen und den ROI Ihrer Präventionsprogramme zu belegen.' },
-      { emoji: '🔒', title: 'Compliance und Vertraulichkeit', body: 'Alle Daten sind anonymisiert. ScanUp garantiert den Schutz der Privatsphäre der Mitarbeitenden und bietet gleichzeitig eine feine Analysegranularität.' },
+      { emoji: '🔒', title: 'Compliance und Vertraulichkeit', body: 'Sie erhalten nur aggregierte Daten, nie für eine Gruppe von weniger als fünf Personen: Kein individuelles Ergebnis verlässt ScanUp. ScanUp garantiert den Schutz der Privatsphäre der Mitarbeitenden und bietet gleichzeitig eine feine Analysegranularität.' },
       { emoji: '🚀', title: 'Differenzierung Ihres Angebots', body: 'Bieten Sie Ihren Kundenunternehmen einen innovativen Service zur Gesundheitsprävention, der Sie in einem wettbewerbsintensiven Markt abhebt.' },
     ],
     kpiLabel: 'Schlüsselindikator',
@@ -679,9 +679,9 @@ export const de = {
     faqTitle: 'Häufig gestellte Fragen',
     faqs: [
       { q: 'Was sind ScanUp PSR und MSE?', a: 'Wissenschaftlich validierte Bewertungsmodule zur Erkennung von psychosozialen Risiken und Muskel-Skelett-Erkrankungen. Ergebnisse in 48 Stunden.' },
-      { q: 'Sind die Mitarbeiterdaten vertraulich?', a: 'Absolut. Individuelle Ergebnisse sind streng vertraulich. Der Arbeitgeber erhält nur aggregierte, anonymisierte Indikatoren.' },
+      { q: 'Sind die Mitarbeiterdaten vertraulich?', a: 'Absolut. Individuelle Ergebnisse sind streng vertraulich. Der Arbeitgeber sieht nur, wer angemeldet ist und wer abgeschlossen hat, um nachzufassen, und erhält nur aggregierte Indikatoren, nie für eine Gruppe von weniger als fünf Personen.' },
       { q: "Was erhält die Person bei der Stufe Ergebnis und Vorgehen?", a: "Die Person sieht das Ergebnis ihres Screenings in ihrem ScanUp-Bereich und erhält es zusätzlich per E-Mail, wenn sie eine Adresse angegeben hat. Bei einem positiven Screening erhält sie das Vorgehen, das Sie mit uns für das Modul festgelegt haben: Ansprechperson, nächste Schritte, interne Angebote oder Schulungsmodul. Sie erfahren nicht, wer es erhalten hat." },
-      { q: 'Wo werden die Daten gehostet?', a: 'In Frankreich 🇫🇷, bei OVHcloud in Paris, auf einer HDS-zertifizierten Infrastruktur (zertifiziertes Hosting für Gesundheitsdaten). Auf Wunsch eines Schweizer Kunden ist ein Hosting in der Schweiz 🇨🇭 bei Infomaniak möglich. Die Daten werden niemals weiterverkauft oder weitergegeben.' },
+      { q: 'Wo werden die Daten gehostet?', a: 'In Frankreich 🇫🇷, bei OVHcloud, auf einer HDS-zertifizierten Infrastruktur (zertifiziertes Hosting für Gesundheitsdaten): Server in Strassburg, Dateien in Paris, Sicherungskopien in Gravelines. Auf Wunsch eines Schweizer Kunden ist ein Hosting in der Schweiz 🇨🇭 bei Infomaniak möglich. Die Daten werden niemals weiterverkauft oder weitergegeben.' },
       { q: 'Mehr als 500 Mitarbeitende, Partner oder Wiederverkäufer?', a: 'Kontaktieren Sie uns: Wir erstellen ein Angebot, das zu Ihrem Volumen und Ihrer Organisation passt.' },
       { q: 'Wir haben eigene Präventionsexperten: Gibt es ein passendes Paket?', a: 'Ja. Es gibt ein Selbstbedienungspaket: Ihre Ergonomen und Arbeitspsychologen nutzen die Plattform, um Screenings selbst durchzuführen und zu qualifizieren. Kontaktieren Sie uns.' },
       { q: 'Ersetzt dies die gesetzliche Gefährdungsbeurteilung?', a: 'Nein, es ergänzt sie. Unsere Dashboards liefern objektive Daten, um Ihre Beurteilung der Berufsrisiken zu aktualisieren (Document unique, kurz DUERP, in Frankreich 🇫🇷; MSST-Vorgehen in der Schweiz 🇨🇭) und Ihre Massnahmenpläne zu begründen.' },
@@ -946,7 +946,7 @@ export const de = {
     label: 'Rechtliche Informationen',
     frenchOnly: 'Die rechtlichen Informationen auf dieser Seite sind nur auf Französisch verfügbar; massgebend ist allein die französische Fassung.',
     lastUpdated: 'Letzte Aktualisierung:',
-    updatedOn: '20. Oktober 2026',
+    updatedOn: '5. Dezember 2026',
     cgvUpdatedOn: '23. November 2026', // date propre aux CGV
     backHome: '← Zurück zur Startseite',
   },

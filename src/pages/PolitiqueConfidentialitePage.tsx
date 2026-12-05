@@ -11,7 +11,7 @@ const SECTIONS = [
     content: [
       { label: 'Société', value: '360SkillVue Sàrl' },
       { label: 'Siège social', value: 'Route de Crassier 7, 1262 Eysins (VD), Suisse' },
-      { label: 'Contact', value: 'hello@360skillvue.com' },
+      { label: 'Contact', value: 'privacy@360skillvue.com' },
     ],
   },
   {
@@ -54,7 +54,7 @@ const SECTIONS = [
   {
     title: '6. Destinataires des données',
     paragraphs: [
-      'Les données personnelles ne sont ni vendues, ni louées, ni cédées à des tiers. Elles peuvent être communiquées aux sous-traitants techniques strictement nécessaires au fonctionnement de la plateforme (hébergeur, prestataires de messagerie), dans le respect des obligations de confidentialité.',
+      'Les données personnelles ne sont ni vendues, ni louées, ni cédées à des tiers. Elles peuvent être communiquées aux sous-traitants techniques strictement nécessaires au fonctionnement de la plateforme (hébergeur, prestataires de messagerie et d\'automatisation), dans le respect des obligations de confidentialité.',
     ],
   },
   {
@@ -76,7 +76,7 @@ const SECTIONS = [
       'Droit d\'opposition au traitement',
       'Droit de retrait du consentement à tout moment',
     ],
-    after: 'Pour exercer ces droits, contactez : hello@360skillvue.com. Toute demande sera traitée dans un délai maximum de 30 jours.',
+    after: 'Pour exercer ces droits, contactez : privacy@360skillvue.com. Toute demande sera traitée dans un délai maximum de 30 jours.',
   },
   {
     title: '9. Cookies',
@@ -89,7 +89,7 @@ const SECTIONS = [
     title: '10. Transferts internationaux',
     paragraphs: [
       'Les données de la plateforme ScanUp sont hébergées en France (Union européenne), ou en Suisse à la demande d\'un client suisse ; la Suisse bénéficie d\'une décision d\'adéquation de la Commission européenne.',
-      'Le site vitrine et l\'interface de ScanUp sont servis par Vercel, société établie aux États-Unis, qui ne reçoit que des données techniques de connexion (adresse IP, navigateur). Si vous l\'acceptez dans le bandeau des cookies, la mesure d\'audience est assurée par Google Analytics (Google, États-Unis). Ces transferts sont encadrés par les clauses contractuelles types et, le cas échéant, le Data Privacy Framework. Les réponses, vidéos et résultats des salariés ne transitent que par nos serveurs chez OVHcloud.',
+      'Le site vitrine et l\'interface de ScanUp sont servis par Vercel, société établie aux États-Unis, qui ne reçoit que des données techniques de connexion (adresse IP, navigateur). Si vous l\'acceptez dans le bandeau des cookies, la mesure d\'audience est assurée par Google Analytics (Google, États-Unis). La prise de rendez-vous de la page Aide passe par Calendly (États-Unis), qui reçoit les nom, adresse électronique et créneau choisis. Ces transferts sont encadrés par les clauses contractuelles types et, le cas échéant, le Data Privacy Framework. Les réponses, vidéos et résultats des salariés ne transitent que par nos serveurs chez OVHcloud.',
     ],
   },
   {

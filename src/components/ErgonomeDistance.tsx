@@ -31,6 +31,7 @@ const TEXTS: Record<Lang, Texts> = {
       "Couvrir plusieurs sites sans déplacement.",
     ] },
     visite: { title: "Les limites de l'étude à distance", items: [
+      "Les torsions, les inclinaisons sur le côté et les poignets restent difficiles à juger sur une vidéo filmée avec une seule caméra.",
       "On ne ressent pas la température du site.",
       "On ne voit pas les relations avec l'équipe et le manager.",
       "On ne vit pas l'ambiance de travail réelle.",
@@ -59,6 +60,7 @@ const TEXTS: Record<Lang, Texts> = {
       "Covering several sites without travelling.",
     ] },
     visite: { title: "The limits of remote assessment", items: [
+      "Twisting, side bending and wrists remain hard to judge on a video filmed with a single camera.",
       "You cannot feel the temperature on site.",
       "You do not see relationships with the team and the manager.",
       "You do not experience the real working atmosphere.",
@@ -87,6 +89,7 @@ const TEXTS: Record<Lang, Texts> = {
       "Mehrere Standorte ohne Reisen abdecken.",
     ] },
     visite: { title: "Die Grenzen der Beurteilung aus der Ferne", items: [
+      "Verdrehungen, seitliche Neigungen und Handgelenke sind auf einem mit einer einzigen Kamera gefilmten Video schwer zu beurteilen.",
       "Man spürt die Temperatur vor Ort nicht.",
       "Man sieht die Beziehungen zum Team und zur Führungskraft nicht.",
       "Man erlebt die tatsächliche Arbeitsatmosphäre nicht.",
@@ -115,6 +118,7 @@ const TEXTS: Record<Lang, Texts> = {
       "Coprire più sedi senza spostamenti.",
     ] },
     visite: { title: "I limiti della valutazione a distanza", items: [
+      "Torsioni, inclinazioni laterali e polsi restano difficili da valutare su un video girato con una sola telecamera.",
       "Non si percepisce la temperatura del sito.",
       "Non si vedono le relazioni con la squadra e con il responsabile.",
       "Non si vive l'atmosfera di lavoro reale.",
@@ -143,6 +147,7 @@ const TEXTS: Record<Lang, Texts> = {
       "Cubrir varios centros sin desplazamientos.",
     ] },
     visite: { title: "Los límites de la evaluación a distancia", items: [
+      "Las torsiones, las inclinaciones laterales y las muñecas siguen siendo difíciles de valorar en un vídeo grabado con una sola cámara.",
       "No se percibe la temperatura del centro.",
       "No se ven las relaciones con el equipo y con el responsable.",
       "No se vive el ambiente de trabajo real.",
@@ -171,6 +176,7 @@ const TEXTS: Record<Lang, Texts> = {
       "Cobrir vários locais sem deslocações.",
     ] },
     visite: { title: "Os limites da avaliação à distância", items: [
+      "As torções, as inclinações laterais e os pulsos continuam difíceis de avaliar num vídeo filmado com uma única câmara.",
       "Não se sente a temperatura do local.",
       "Não se veem as relações com a equipa e com a chefia.",
       "Não se vive o ambiente de trabalho real.",

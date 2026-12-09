@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'motion/react';
-import { Inbox, Plus, MapPin, Check } from 'lucide-react';
+import { Inbox, Plus, MapPin, Check, AlertTriangle } from 'lucide-react';
 import { useLanguage, type Lang } from '../i18n';
 
 /**
@@ -8,7 +8,8 @@ import { useLanguage, type Lang } from '../i18n';
  * Section partagée par les pages SPSTI et Cabinets de santé au travail.
  */
 type Bloc = { title: string; items: string[] };
-type Texts = { label: string; title: string; recoit: Bloc; apporte: Bloc; visite: Bloc; resumeTitle: string; resume: string };
+type Restitution = { title: string; text: string; alt: string };
+type Texts = { label: string; title: string; recoit: Bloc; apporte: Bloc; visite: Bloc; resumeTitle: string; resume: string; restitution: Restitution };
 
 const TEXTS: Record<Lang, Texts> = {
   fr: {
@@ -36,6 +37,7 @@ const TEXTS: Record<Lang, Texts> = {
     ] },
     resumeTitle: 'En résumé',
     resume: "ScanUp permet d'évaluer rapidement un grand nombre de salariés, avec des mesures objectives. L'ergonome peut ainsi repérer les postes à risque, puis réserver ses visites aux situations qui demandent une analyse sur place.",
+    restitution: { title: "Quand le distanciel ne suffit pas ou n'est pas possible", text: "L'ergonome restitue le dossier au médecin du travail avec une note motivée. Le dossier apparaît en tête de sa liste, signalé « Restitué pour décision » : la décision lui revient, par exemple une visite sur place.", alt: "Espace du médecin du travail dans ScanUp : un dossier signalé « Restitué pour décision » en tête de la liste des rapports individuels" },
   },
   en: {
     label: 'Remote assessment',
@@ -62,6 +64,7 @@ const TEXTS: Record<Lang, Texts> = {
     ] },
     resumeTitle: 'In short',
     resume: 'ScanUp makes it possible to assess a large number of employees quickly, with objective measurements. The ergonomist can identify the workstations at risk, then keep site visits for the situations that require on-site analysis.',
+    restitution: { title: "When remote assessment is not enough or not possible", text: "The ergonomist returns the file to the occupational physician with a reasoned note. The file appears at the top of their list, flagged “Returned for decision”: the decision is theirs, for example a site visit.", alt: "Occupational physician's space in ScanUp: a file flagged “Returned for decision” at the top of the list of individual reports" },
   },
   de: {
     label: 'Beurteilung aus der Ferne',
@@ -88,6 +91,7 @@ const TEXTS: Record<Lang, Texts> = {
     ] },
     resumeTitle: 'Zusammengefasst',
     resume: 'Mit ScanUp lassen sich viele Mitarbeitende schnell und mit objektiven Messungen beurteilen. Die Fachperson erkennt so die Arbeitsplätze mit Risiko und reserviert ihre Besuche für die Situationen, die eine Analyse vor Ort erfordern.',
+    restitution: { title: "Wenn die Beurteilung aus der Ferne nicht ausreicht oder nicht möglich ist", text: "Die Fachperson gibt die Akte mit einer begründeten Notiz an die Betriebsärztin oder den Betriebsarzt zurück. Die Akte erscheint oben in der Liste, markiert als „Zur Entscheidung zurückgegeben“: Die Entscheidung liegt bei der Ärztin oder dem Arzt, zum Beispiel ein Besuch vor Ort.", alt: "Bereich der Betriebsärztin oder des Betriebsarztes in ScanUp: eine als „Zur Entscheidung zurückgegeben“ markierte Akte oben in der Liste der Einzelberichte" },
   },
   it: {
     label: 'Valutazione a distanza',
@@ -114,6 +118,7 @@ const TEXTS: Record<Lang, Texts> = {
     ] },
     resumeTitle: 'In sintesi',
     resume: "ScanUp permette di valutare rapidamente un gran numero di collaboratori, con misure oggettive. L'ergonomo può così individuare le postazioni a rischio e riservare le visite alle situazioni che richiedono un'analisi sul posto.",
+    restitution: { title: "Quando la valutazione a distanza non basta o non è possibile", text: "L'ergonomo restituisce il fascicolo al medico del lavoro con una nota motivata. Il fascicolo compare in cima al suo elenco, segnalato «Restituito per decisione»: la decisione spetta al medico, per esempio una visita sul posto.", alt: "Spazio del medico del lavoro in ScanUp: un fascicolo segnalato «Restituito per decisione» in cima all'elenco dei report individuali" },
   },
   es: {
     label: 'Evaluación a distancia',
@@ -140,6 +145,7 @@ const TEXTS: Record<Lang, Texts> = {
     ] },
     resumeTitle: 'En resumen',
     resume: 'ScanUp permite evaluar rápidamente a un gran número de empleados, con mediciones objetivas. Así, el ergónomo puede detectar los puestos de riesgo y reservar sus visitas para las situaciones que requieren un análisis in situ.',
+    restitution: { title: "Cuando la evaluación a distancia no basta o no es posible", text: "El ergónomo devuelve el expediente al médico del trabajo con una nota motivada. El expediente aparece al principio de su lista, señalado como «Devuelto para decisión»: la decisión le corresponde, por ejemplo una visita in situ.", alt: "Espacio del médico del trabajo en ScanUp: un expediente señalado como «Devuelto para decisión» al principio de la lista de informes individuales" },
   },
   pt: {
     label: 'Avaliação à distância',
@@ -166,6 +172,7 @@ const TEXTS: Record<Lang, Texts> = {
     ] },
     resumeTitle: 'Em resumo',
     resume: 'A ScanUp permite avaliar rapidamente um grande número de colaboradores, com medições objetivas. O ergonomista pode assim identificar os postos de risco e reservar as visitas para as situações que exigem uma análise no local.',
+    restitution: { title: "Quando a avaliação à distância não basta ou não é possível", text: "O ergonomista devolve o processo ao médico do trabalho com uma nota fundamentada. O processo aparece no topo da sua lista, assinalado como «Devolvido para decisão»: a decisão cabe ao médico, por exemplo uma visita no local.", alt: "Espaço do médico do trabalho na ScanUp: um processo assinalado como «Devolvido para decisão» no topo da lista de relatórios individuais" },
   },
 };
 
@@ -181,7 +188,7 @@ const FadeIn: React.FC<{ children: React.ReactNode; delay?: number; className?: 
   </motion.div>
 );
 
-export default function ErgonomeDistance({ className = 'bg-white' }: { className?: string }) {
+export default function ErgonomeDistance({ className = 'bg-white', avecRestitution = false }: { className?: string; avecRestitution?: boolean }) {
   const { lang } = useLanguage();
   const t = TEXTS[lang] ?? TEXTS.fr;
   const blocs = [
@@ -214,6 +221,25 @@ export default function ErgonomeDistance({ className = 'bg-white' }: { className
             </FadeIn>
           ))}
         </div>
+        {avecRestitution && (
+          <FadeIn delay={0.16} className="mt-6">
+            <div className="rounded-[20px] border border-amber-300 bg-amber-50/60 p-6 md:p-8 grid md:grid-cols-5 gap-6 items-center">
+              <div className="md:col-span-2">
+                <span className="w-10 h-10 rounded-xl flex items-center justify-center mb-4 bg-amber-100 text-amber-700"><AlertTriangle size={19} /></span>
+                <h3 className="text-[19px] font-bold text-scanup-navy leading-snug mb-3">{t.restitution.title}</h3>
+                <p className="text-[15px] text-scanup-graytext leading-relaxed">{t.restitution.text}</p>
+              </div>
+              <img
+                src="/scanup-restitue-pour-decision.webp"
+                alt={t.restitution.alt}
+                width={1890}
+                height={730}
+                loading="lazy"
+                className="md:col-span-3 w-full h-auto rounded-xl border border-black/[0.06] shadow-lg shadow-scanup-navy/5"
+              />
+            </div>
+          </FadeIn>
+        )}
         <FadeIn delay={0.2} className="mt-6">
           <div className="rounded-[20px] bg-scanup-navy text-white p-6 md:p-8">
             <p className="text-[13px] uppercase tracking-widest font-semibold text-scanup-turquoise mb-2">{t.resumeTitle}</p>

@@ -153,7 +153,7 @@ export default function SPSTIPage() {
       <AnalysePosturale className="bg-scanup-graylight" />
 
       {/* ─── SCANUP ET L'ERGONOME : ÉVALUATION À DISTANCE ─────── */}
-      <ErgonomeDistance className="bg-white" />
+      <ErgonomeDistance className="bg-white" avecRestitution />
 
       {/* ─── DEPISTAGE RPS ET ORIENTATION ──────────────────────── */}
       <section className="bg-scanup-navy text-white py-24">

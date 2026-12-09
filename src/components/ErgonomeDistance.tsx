@@ -176,6 +176,20 @@ const TEXTS: Record<Lang, Texts> = {
   },
 };
 
+/**
+ * Variante « Cabinets » de l'encadré de restitution (Laure, 09/12/2026) :
+ * le dossier est restitué au professionnel qui suit le salarié pour le
+ * client (accès observateur), qui décide des suites.
+ */
+const RESTITUTION_CABINET: Record<Lang, Restitution> = {
+  fr: { title: "Quand le distanciel ne suffit pas ou n'est pas possible", text: "Votre ergonome restitue le dossier avec une note motivée au professionnel qui suit le salarié pour le client, par exemple son médecin du travail. Le dossier apparaît en tête de sa liste, signalé « Restitué pour décision » : la décision lui revient, par exemple une intervention sur place de votre cabinet.", alt: "Espace observateur de ScanUp : un dossier signalé « Restitué pour décision » en tête de la liste des rapports individuels" },
+  en: { title: "When remote assessment is not enough or not possible", text: "Your ergonomist returns the file with a reasoned note to the professional who follows the employee for the client, for example their occupational physician. The file appears at the top of their list, flagged “Returned for decision”: the decision is theirs, for example an on-site intervention by your firm.", alt: "ScanUp observer space: a file flagged “Returned for decision” at the top of the list of individual reports" },
+  de: { title: "Wenn die Beurteilung aus der Ferne nicht ausreicht oder nicht möglich ist", text: "Ihre Ergonomin oder Ihr Ergonom gibt die Akte mit einer begründeten Notiz an die Fachperson zurück, die die Mitarbeitenden für den Kunden betreut, zum Beispiel die Betriebsärztin oder den Betriebsarzt. Die Akte erscheint oben in der Liste, markiert als „Zur Entscheidung zurückgegeben“: Die Entscheidung liegt bei dieser Fachperson, zum Beispiel ein Einsatz Ihrer Firma vor Ort.", alt: "Beobachterbereich in ScanUp: eine als „Zur Entscheidung zurückgegeben“ markierte Akte oben in der Liste der Einzelberichte" },
+  it: { title: "Quando la valutazione a distanza non basta o non è possibile", text: "Il vostro ergonomo restituisce il fascicolo con una nota motivata al professionista che segue il collaboratore per il cliente, per esempio il medico del lavoro. Il fascicolo compare in cima al suo elenco, segnalato «Restituito per decisione»: la decisione spetta a lui, per esempio un intervento sul posto del vostro studio.", alt: "Spazio osservatore di ScanUp: un fascicolo segnalato «Restituito per decisione» in cima all'elenco dei report individuali" },
+  es: { title: "Cuando la evaluación a distancia no basta o no es posible", text: "Su ergónomo devuelve el expediente con una nota motivada al profesional que sigue al empleado por cuenta del cliente, por ejemplo su médico del trabajo. El expediente aparece al principio de su lista, señalado como «Devuelto para decisión»: la decisión le corresponde, por ejemplo una intervención in situ de su gabinete.", alt: "Espacio de observador de ScanUp: un expediente señalado como «Devuelto para decisión» al principio de la lista de informes individuales" },
+  pt: { title: "Quando a avaliação à distância não basta ou não é possível", text: "O seu ergonomista devolve o processo com uma nota fundamentada ao profissional que acompanha o colaborador por conta do cliente, por exemplo o médico do trabalho. O processo aparece no topo da sua lista, assinalado como «Devolvido para decisão»: a decisão cabe-lhe, por exemplo uma intervenção no local do seu gabinete.", alt: "Espaço de observador da ScanUp: um processo assinalado como «Devolvido para decisão» no topo da lista de relatórios individuais" },
+};
+
 const FadeIn: React.FC<{ children: React.ReactNode; delay?: number; className?: string }> = ({ children, delay = 0, className = '' }) => (
   <motion.div
     initial={{ opacity: 0, y: 30 }}
@@ -188,9 +202,10 @@ const FadeIn: React.FC<{ children: React.ReactNode; delay?: number; className?: 
   </motion.div>
 );
 
-export default function ErgonomeDistance({ className = 'bg-white', avecRestitution = false }: { className?: string; avecRestitution?: boolean }) {
+export default function ErgonomeDistance({ className = 'bg-white', avecRestitution = false, cible = 'spsti' }: { className?: string; avecRestitution?: boolean; cible?: 'spsti' | 'cabinet' }) {
   const { lang } = useLanguage();
   const t = TEXTS[lang] ?? TEXTS.fr;
+  const restitution = cible === 'cabinet' ? (RESTITUTION_CABINET[lang] ?? RESTITUTION_CABINET.fr) : t.restitution;
   const blocs = [
     { bloc: t.recoit, Icon: Inbox, card: 'bg-white border border-black/[0.06]', icon: 'bg-scanup-blue/10 text-scanup-blue', check: 'text-scanup-blue' },
     { bloc: t.apporte, Icon: Plus, card: 'bg-white border border-black/[0.06]', icon: 'bg-scanup-turquoise/20 text-scanup-navy', check: 'text-scanup-success' },
@@ -226,12 +241,12 @@ export default function ErgonomeDistance({ className = 'bg-white', avecRestituti
             <div className="rounded-[20px] border border-amber-300 bg-amber-50/60 p-6 md:p-8 grid md:grid-cols-5 gap-6 items-center">
               <div className="md:col-span-2">
                 <span className="w-10 h-10 rounded-xl flex items-center justify-center mb-4 bg-amber-100 text-amber-700"><AlertTriangle size={19} /></span>
-                <h3 className="text-[19px] font-bold text-scanup-navy leading-snug mb-3">{t.restitution.title}</h3>
-                <p className="text-[15px] text-scanup-graytext leading-relaxed">{t.restitution.text}</p>
+                <h3 className="text-[19px] font-bold text-scanup-navy leading-snug mb-3">{restitution.title}</h3>
+                <p className="text-[15px] text-scanup-graytext leading-relaxed">{restitution.text}</p>
               </div>
               <img
                 src="/scanup-restitue-pour-decision.webp"
-                alt={t.restitution.alt}
+                alt={restitution.alt}
                 width={1890}
                 height={730}
                 loading="lazy"

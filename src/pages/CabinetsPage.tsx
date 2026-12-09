@@ -7,6 +7,7 @@ import Footer from '../components/Footer';
 import PageMeta from '../components/PageMeta';
 import AnalysePosturale from '../components/AnalysePosturale';
 import ErgonomeDistance from '../components/ErgonomeDistance';
+import TeleconsultationSpsti from '../components/TeleconsultationSpsti';
 import { useLanguage, type Lang } from '../i18n';
 
 /**
@@ -665,7 +666,7 @@ export default function CabinetsPage() {
       <AnalysePosturale className="bg-scanup-blue/[0.04]" />
 
       {/* ─── SCANUP ET L'ERGONOME : ÉVALUATION À DISTANCE ─────── */}
-      <ErgonomeDistance className="bg-white" />
+      <ErgonomeDistance className="bg-white" avecRestitution cible="cabinet" />
 
       {/* ─── CAS CONCRETS ──────────────────────────────────────── */}
       {t.cas && (
@@ -686,6 +687,7 @@ export default function CabinetsPage() {
                 </FadeIn>
               ))}
             </div>
+            <TeleconsultationSpsti cible="cabinet" />
           </div>
         </section>
       )}

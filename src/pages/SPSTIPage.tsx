@@ -17,6 +17,7 @@ import { useLanguage } from '../i18n';
 import PageMeta from '../components/PageMeta';
 import AnalysePosturale from '../components/AnalysePosturale';
 import ErgonomeDistance from '../components/ErgonomeDistance';
+import TeleconsultationSpsti from '../components/TeleconsultationSpsti';
 
 const FadeIn: React.FC<{ children: React.ReactNode, delay?: number, className?: string }> = ({ children, delay = 0, className = "" }) => (
   <motion.div
@@ -177,6 +178,7 @@ export default function SPSTIPage() {
               </FadeIn>
             ))}
           </div>
+          <TeleconsultationSpsti />
         </div>
       </section>
 

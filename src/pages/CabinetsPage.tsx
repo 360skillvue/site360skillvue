@@ -75,7 +75,7 @@ const TEXTS: Record<Lang, Texts> = {
     usages: [
       {
         title: 'Cibler vos interventions en présentiel',
-        text: "Le repérage à distance couvre l'ensemble des salariés et fait ressortir les postes, les équipes et les personnes à voir en priorité. Vous vous déplacez là où le besoin est établi, avec un premier diagnostic déjà posé.",
+        text: "Le repérage à distance couvre l'ensemble des salariés et fait ressortir les postes, les équipes et les personnes à voir en priorité. Vous vous déplacez là où le besoin est établi, avec un premier dépistage déjà réalisé.",
       },
       {
         title: 'Recueillir les données terrain en sécurité',
@@ -226,7 +226,7 @@ const TEXTS: Record<Lang, Texts> = {
     usagesLabel: "Three uses",
     usagesTitle: "What your experts do with it",
     usages: [
-      { title: "Target your on-site interventions", text: "Remote screening covers the whole workforce and highlights the workstations, teams and people to see first. You go where the need is established, with an initial diagnosis already made." },
+      { title: "Target your on-site interventions", text: "Remote screening covers the whole workforce and highlights the workstations, teams and people to see first. You go where the need is established, with an initial screening already done." },
       { title: "Collect field data securely", text: "Videos of work situations, questionnaires, audio testimonies: everything is collected in a single framework, on certified health data hosting (HDS), rather than on phones and in mailboxes." },
       { title: "Broaden your offer without hiring", text: "You cover entire workforces, several sites, night shifts and several languages with the same team, and offer your clients a complete picture rather than a sample." },
     ],
@@ -294,7 +294,7 @@ const TEXTS: Record<Lang, Texts> = {
     usagesLabel: "Drei Einsätze",
     usagesTitle: "Was Ihre Fachleute damit machen",
     usages: [
-      { title: "Einsätze vor Ort gezielt planen", text: "Das Screening aus der Ferne erfasst die ganze Belegschaft und zeigt, welche Arbeitsplätze, Teams und Personen zuerst gesehen werden sollten. Sie gehen dorthin, wo der Bedarf feststeht, mit einer ersten Diagnose." },
+      { title: "Einsätze vor Ort gezielt planen", text: "Das Screening aus der Ferne erfasst die ganze Belegschaft und zeigt, welche Arbeitsplätze, Teams und Personen zuerst gesehen werden sollten. Sie gehen dorthin, wo der Bedarf feststeht, mit einem bereits durchgeführten ersten Screening." },
       { title: "Felddaten sicher erheben", text: "Videos von Arbeitssituationen, Fragebögen, Audio-Erfahrungsberichte: Alles wird in einem einzigen Rahmen erhoben, auf zertifiziertem Gesundheitsdaten-Hosting (HDS), statt auf Telefonen und in Postfächern." },
       { title: "Ihr Angebot erweitern, ohne einzustellen", text: "Sie decken ganze Belegschaften, mehrere Standorte, Nachtarbeit und mehrere Sprachen mit demselben Team ab und bieten Ihren Kunden eine vollständige Bestandsaufnahme statt einer Stichprobe." },
     ],
@@ -362,7 +362,7 @@ const TEXTS: Record<Lang, Texts> = {
     usagesLabel: "Tre usi",
     usagesTitle: "Che cosa ne fanno i vostri esperti",
     usages: [
-      { title: "Mirare i vostri interventi in presenza", text: "L'individuazione a distanza copre tutto il personale e fa emergere le postazioni, i team e le persone da vedere per primi. Vi spostate dove il bisogno è accertato, con una prima diagnosi già fatta." },
+      { title: "Mirare i vostri interventi in presenza", text: "L'individuazione a distanza copre tutto il personale e fa emergere le postazioni, i team e le persone da vedere per primi. Vi spostate dove il bisogno è accertato, con un primo screening già effettuato." },
       { title: "Raccogliere i dati sul campo in sicurezza", text: "Video di situazioni di lavoro, questionari, testimonianze audio: tutto è raccolto in un unico quadro, su un hosting certificato per i dati sanitari (HDS), anziché su telefoni e caselle e-mail." },
       { title: "Ampliare la vostra offerta senza assumere", text: "Coprite interi organici, più sedi, il lavoro notturno e più lingue con lo stesso team, e proponete ai clienti un quadro completo anziché un campione." },
     ],
@@ -430,9 +430,9 @@ const TEXTS: Record<Lang, Texts> = {
     usagesLabel: "Tres usos",
     usagesTitle: "Lo que hacen sus expertos con ella",
     usages: [
-      { title: "Orientar sus intervenciones presenciales", text: "La detección a distancia cubre a toda la plantilla y señala los puestos, equipos y personas que conviene ver primero. Usted se desplaza donde la necesidad está establecida, con un primer diagnóstico ya hecho." },
+      { title: "Orientar sus intervenciones presenciales", text: "La detección a distancia cubre a toda la plantilla y señala los puestos, equipos y personas que conviene ver primero. Usted se desplaza donde la necesidad está establecida, con un primer cribado ya realizado." },
       { title: "Recoger los datos de campo con seguridad", text: "Vídeos de situaciones de trabajo, cuestionarios, testimonios de audio: todo se recoge en un marco único, en un alojamiento certificado para datos de salud (HDS), en lugar de en teléfonos y buzones de correo." },
-      { title: "Ampliar su oferta sin contratar", text: "Cubre plantillas enteras, varios centros, el trabajo nocturno y varios idiomas con el mismo equipo, y ofrece a sus clientes un diagnóstico completo en lugar de una muestra." },
+      { title: "Ampliar su oferta sin contratar", text: "Cubre plantillas enteras, varios centros, el trabajo nocturno y varios idiomas con el mismo equipo, y ofrece a sus clientes un estado de situación completo en lugar de una muestra." },
     ],
     expertLabel: "Usted sigue siendo el experto",
     expertTitle: "Un complemento del terreno, no un sustituto",
@@ -445,7 +445,7 @@ const TEXTS: Record<Lang, Texts> = {
     casLabel: "Casos concretos",
     casTitle: "Lo que más nos piden los gabinetes",
     cas: [
-      { title: "Hacer un diagnóstico antes de intervenir y medir el impacto después", text: "Una primera ronda antes de una formación o un plan de acción, una segunda unos meses después: la tasa de situaciones de riesgo se convierte en un indicador que su cliente entiende." },
+      { title: "Hacer un estado de situación antes de intervenir y medir el impacto después", text: "Una primera ronda antes de una formación o un plan de acción, una segunda unos meses después: la tasa de situaciones de riesgo se convierte en un indicador que su cliente entiende." },
       { title: "Responder a una situación psicosocial delicada", text: "Tensión en un equipo, seguimiento de una inspección, denuncia de acoso: la confidencialidad libera la palabra y usted obtiene una visión de conjunto antes de reunirse con las personas." },
       { title: "Saber a quién ver en entrevista individual", text: "La detección señala a los empleados que necesitan una conversación, sin esperar a la evaluación anual o a la baja laboral. Usted dedica su tiempo a ellos." },
       { title: "Llegar a quienes la intervención presencial no alcanza", text: "Teletrabajadores, equipos de noche, pequeños centros alejados, empleados que hablan otro idioma: cada uno participa desde su móvil, cuando le conviene." },
@@ -475,7 +475,7 @@ const TEXTS: Record<Lang, Texts> = {
     faqTitle: "Las preguntas que hacen los gabinetes",
     faq: [
       { q: "¿ScanUp sustituye al ergónomo o al psicólogo?", a: "No. La plataforma recoge y organiza los datos; sus evaluadores analizan y concluyen. ScanUp sirve para detectar y priorizar, para que su tiempo de terreno vaya a las situaciones que lo necesitan." },
-      { q: "¿Debemos hablar de cribado con nuestros clientes?", a: "Usted elige sus palabras. Muchos psicólogos prefieren hablar de detección de señales débiles o de diagnóstico. Los títulos, textos e instrucciones de los módulos son totalmente modificables." },
+      { q: "¿Debemos hablar de cribado con nuestros clientes?", a: "Usted elige sus palabras. Muchos psicólogos prefieren hablar de detección de señales débiles o de estado de situación. Los títulos, textos e instrucciones de los módulos son totalmente modificables." },
       { q: "¿Podemos usar nuestros propios cuestionarios?", a: "Sí. Parte de nuestros modelos o introduce sus propias preguntas, escalas e instrucciones, y las reutiliza de un cliente a otro." },
       { q: "¿Quién ve los resultados?", a: "Los datos de salud solo son accesibles para sus evaluadores. Usted decide si el empleado ve su propio resultado y el consejo asociado; el empleador solo recibe datos agregados." },
       { q: "¿En qué idiomas pueden responder los empleados?", a: "La plataforma está disponible en francés, inglés, alemán, italiano, español y portugués, y sus módulos pueden ofrecerse en cada uno de estos idiomas: práctico para equipos multilingües y para intervenir en Suiza." },
@@ -498,7 +498,7 @@ const TEXTS: Record<Lang, Texts> = {
     usagesLabel: "Três utilizações",
     usagesTitle: "O que os seus especialistas fazem com ela",
     usages: [
-      { title: "Direcionar as suas intervenções presenciais", text: "A identificação à distância abrange todos os colaboradores e destaca os postos, as equipas e as pessoas a ver primeiro. Desloca-se onde a necessidade está estabelecida, com um primeiro diagnóstico já feito." },
+      { title: "Direcionar as suas intervenções presenciais", text: "A identificação à distância abrange todos os colaboradores e destaca os postos, as equipas e as pessoas a ver primeiro. Desloca-se onde a necessidade está estabelecida, com um primeiro rastreio já realizado." },
       { title: "Recolher os dados de terreno em segurança", text: "Vídeos de situações de trabalho, questionários, testemunhos em áudio: tudo é recolhido num quadro único, num alojamento certificado para dados de saúde (HDS), em vez de em telemóveis e caixas de correio." },
       { title: "Alargar a sua oferta sem recrutar", text: "Abrange equipas inteiras, vários locais, o trabalho noturno e várias línguas com a mesma equipa, e oferece aos seus clientes um levantamento completo em vez de uma amostra." },
     ],
@@ -668,6 +668,13 @@ export default function CabinetsPage() {
       {/* ─── SCANUP ET L'ERGONOME : ÉVALUATION À DISTANCE ─────── */}
       <ErgonomeDistance className="bg-white" avecRestitution cible="cabinet" />
 
+      {/* ─── TELECONSULTATION APRES DEPISTAGE RPS ───────────────── */}
+      <section className="pb-20 bg-white">
+        <div className="max-w-6xl mx-auto px-6">
+          <TeleconsultationSpsti cible="cabinet" />
+        </div>
+      </section>
+
       {/* ─── CAS CONCRETS ──────────────────────────────────────── */}
       {t.cas && (
         <section className="px-6 py-20 bg-scanup-graylight/50">
@@ -687,7 +694,6 @@ export default function CabinetsPage() {
                 </FadeIn>
               ))}
             </div>
-            <TeleconsultationSpsti cible="cabinet" />
           </div>
         </section>
       )}

@@ -1,10 +1,11 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { Check, ArrowRight, UserCog, Sparkles, User, Building2, Stethoscope, Smartphone, Video } from 'lucide-react';
+import { Check, ArrowRight, UserCog, Sparkles, User, Building2, Stethoscope, Smartphone, Video, ClipboardCheck } from 'lucide-react';
 import { useLocalizedNavigate as useNavigate } from '../i18n/Link';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import PageMeta from '../components/PageMeta';
+import AccesGratuitEvaluateur, { allerAccesGratuit } from '../components/AccesGratuitEvaluateur';
 import { useLanguage, type Lang } from '../i18n';
 
 const Reveal: React.FC<{ children: React.ReactNode; delay?: number; className?: string }> = ({
@@ -71,50 +72,69 @@ type EssaiTexts = {
   head: string; sub: string;
   t1: string; h1: string; d1: string; c1: string;
   t2: string; h2: string; d2: string; c2: string;
+  t3: string; h3: string; d3: string; c3: string;
 };
 const ESSAIS: Record<Lang, EssaiTexts> = {
-  fr: { head: "Deux façons d'essayer, gratuitement", sub: 'Sans carte bancaire, sans engagement.',
+  fr: { head: "Trois façons d'essayer, gratuitement", sub: 'Sans carte bancaire, sans engagement.',
     t1: 'Immédiat · 10 minutes', h1: 'Essayer comme un salarié',
     d1: 'Vivez le parcours d\'un salarié : choisissez votre métier, répondez au questionnaire, enregistrez un témoignage audio et filmez une situation de travail. Vous recevez votre lien par e-mail.',
     c1: 'Tester ScanUp gratuitement',
-    t2: '15 jours · accompagné', h2: 'Un espace d\'essai à votre nom',
-    d2: 'Une visio pour cerner vos besoins, puis nous vous ouvrons un espace personnalisé, avec des modules adaptés à vos métiers. Vous y invitez quelques salariés et suivez les résultats en tant que responsable de projet.',
-    c2: 'Réserver une visio' },
-  en: { head: 'Two ways to try ScanUp, for free', sub: 'No credit card, no commitment.',
+    t2: 'Entreprises · accompagné', h2: 'Un espace d\'essai à votre nom',
+    d2: 'Une visio pour cerner vos besoins, puis nous vous ouvrons un espace personnalisé, avec des modules adaptés à vos métiers. Vous y invitez 5 salariés testeurs, nos experts analysent leurs dépistages et vous suivez les résultats en tant que responsable de projet.',
+    c2: 'Réserver une visio',
+    t3: 'SPSTI, cabinets, assureurs · sans limite de durée', h3: 'Un accès évaluateur à votre nom',
+    d3: 'Vous réalisez vous-même les analyses, comme évaluateur : 5 salariés dépistés par mois, 10 modules prêts à l\'emploi (TMS et RPS) et des gabarits de rapport à adapter.',
+    c3: 'Demander mon accès évaluateur' },
+  en: { head: 'Three ways to try ScanUp, for free', sub: 'No credit card, no commitment.',
     t1: 'Instant · 10 minutes', h1: 'Try it as an employee',
     d1: 'Go through the employee journey: choose your job, answer the questionnaire, record an audio testimony and film a work situation. You receive your link by email.',
     c1: 'Try ScanUp for free',
-    t2: '15 days · with our support', h2: 'A trial space in your name',
-    d2: 'A video call to understand your needs, then we open a personalised space with modules suited to your jobs. You invite a few employees and follow the results as project lead.',
-    c2: 'Book a video call' },
-  de: { head: 'Zwei Wege, ScanUp kostenlos zu testen', sub: 'Ohne Kreditkarte, ohne Verpflichtung.',
+    t2: 'Companies · with our support', h2: 'A trial space in your name',
+    d2: 'A video call to understand your needs, then we open a personalised space with modules suited to your jobs. You invite 5 test employees, our experts analyse their screenings and you follow the results as project lead.',
+    c2: 'Book a video call',
+    t3: 'Health services, consultancies, insurers · no time limit', h3: 'An evaluator access in your name',
+    d3: 'You carry out the analyses yourself, as evaluator: 5 employees screened per month, 10 ready-to-use modules (MSD and psychosocial risks) and report templates to adapt.',
+    c3: 'Request my evaluator access' },
+  de: { head: 'Drei Wege, ScanUp kostenlos zu testen', sub: 'Ohne Kreditkarte, ohne Verpflichtung.',
     t1: 'Sofort · 10 Minuten', h1: 'Als Mitarbeitende testen',
     d1: 'Durchlaufen Sie den Ablauf der Mitarbeitenden: Beruf wählen, Fragebogen ausfüllen, Audio-Statement aufnehmen und eine Arbeitssituation filmen. Den Link erhalten Sie per E-Mail.',
     c1: 'ScanUp kostenlos testen',
-    t2: '15 Tage · begleitet', h2: 'Ein Testbereich auf Ihren Namen',
-    d2: 'Ein Videogespräch zu Ihrem Bedarf, dann richten wir Ihnen einen persönlichen Bereich mit passenden Modulen ein. Sie laden einige Mitarbeitende ein und verfolgen die Ergebnisse als Projektverantwortliche.',
-    c2: 'Videogespräch buchen' },
-  it: { head: 'Due modi per provare ScanUp, gratis', sub: 'Senza carta di credito, senza impegno.',
+    t2: 'Unternehmen · begleitet', h2: 'Ein Testbereich auf Ihren Namen',
+    d2: 'Ein Videogespräch zu Ihrem Bedarf, dann richten wir Ihnen einen persönlichen Bereich mit passenden Modulen ein. Sie laden 5 Test-Mitarbeitende ein, unsere Experten werten ihre Screenings aus und Sie verfolgen die Ergebnisse als Projektverantwortliche.',
+    c2: 'Videogespräch buchen',
+    t3: 'Arbeitsmedizinische Dienste, Beratungen, Versicherer · ohne zeitliche Begrenzung', h3: 'Ein Bewertungszugang auf Ihren Namen',
+    d3: 'Sie führen die Auswertungen selbst durch, als bewertende Person: 5 gescreente Mitarbeitende pro Monat, 10 einsatzbereite Module (MSE und psychosoziale Risiken) und anpassbare Berichtsvorlagen.',
+    c3: 'Bewertungszugang anfragen' },
+  it: { head: 'Tre modi per provare ScanUp, gratis', sub: 'Senza carta di credito, senza impegno.',
     t1: 'Subito · 10 minuti', h1: 'Provare come un collaboratore',
     d1: 'Vivete il percorso di un collaboratore: scegliete il mestiere, rispondete al questionario, registrate una testimonianza audio e filmate una situazione di lavoro. Ricevete il link per e-mail.',
     c1: 'Prova ScanUp gratis',
-    t2: '15 giorni · accompagnati', h2: 'Uno spazio di prova a vostro nome',
-    d2: 'Una videochiamata per capire le vostre esigenze, poi vi apriamo uno spazio personalizzato con moduli adatti ai vostri mestieri. Invitate alcuni collaboratori e seguite i risultati come responsabili di progetto.',
-    c2: 'Prenota una videochiamata' },
-  es: { head: 'Dos formas de probar ScanUp, gratis', sub: 'Sin tarjeta bancaria, sin compromiso.',
+    t2: 'Aziende · accompagnati', h2: 'Uno spazio di prova a vostro nome',
+    d2: 'Una videochiamata per capire le vostre esigenze, poi vi apriamo uno spazio personalizzato con moduli adatti ai vostri mestieri. Invitate 5 collaboratori tester, i nostri esperti analizzano i loro screening e seguite i risultati come responsabili di progetto.',
+    c2: 'Prenota una videochiamata',
+    t3: 'Servizi di medicina del lavoro, studi, assicuratori · senza limiti di durata', h3: 'Un accesso valutatore a vostro nome',
+    d3: 'Realizzate voi stessi le analisi, come valutatori: 5 collaboratori sottoposti a screening al mese, 10 moduli pronti all\'uso (DMS e rischi psicosociali) e modelli di rapporto da adattare.',
+    c3: 'Richiedi il mio accesso valutatore' },
+  es: { head: 'Tres formas de probar ScanUp, gratis', sub: 'Sin tarjeta bancaria, sin compromiso.',
     t1: 'Inmediato · 10 minutos', h1: 'Probar como un empleado',
     d1: 'Viva el recorrido de un empleado: elija su oficio, responda al cuestionario, grabe un testimonio de audio y grabe una situación de trabajo. Recibe su enlace por correo.',
     c1: 'Probar ScanUp gratis',
-    t2: '15 días · acompañado', h2: 'Un espacio de prueba a su nombre',
-    d2: 'Una videollamada para entender sus necesidades y, después, le abrimos un espacio personalizado con módulos adaptados a sus oficios. Invita a algunos empleados y sigue los resultados como responsable de proyecto.',
-    c2: 'Reservar una videollamada' },
-  pt: { head: 'Duas formas de experimentar a ScanUp, grátis', sub: 'Sem cartão bancário, sem compromisso.',
+    t2: 'Empresas · acompañado', h2: 'Un espacio de prueba a su nombre',
+    d2: 'Una videollamada para entender sus necesidades y, después, le abrimos un espacio personalizado con módulos adaptados a sus oficios. Invita a 5 empleados de prueba, nuestros expertos analizan sus cribados y usted sigue los resultados como responsable de proyecto.',
+    c2: 'Reservar una videollamada',
+    t3: 'Servicios de salud laboral, consultoras, aseguradoras · sin límite de duración', h3: 'Un acceso de evaluador a su nombre',
+    d3: 'Usted mismo realiza los análisis, como evaluador: 5 empleados cribados al mes, 10 módulos listos para usar (TME y riesgos psicosociales) y plantillas de informe adaptables.',
+    c3: 'Solicitar mi acceso de evaluador' },
+  pt: { head: 'Três formas de experimentar a ScanUp, grátis', sub: 'Sem cartão bancário, sem compromisso.',
     t1: 'Imediato · 10 minutos', h1: 'Experimentar como um colaborador',
     d1: 'Viva o percurso de um colaborador: escolha a profissão, responda ao questionário, grave um testemunho áudio e filme uma situação de trabalho. Recebe o link por e-mail.',
     c1: 'Testar a ScanUp grátis',
-    t2: '15 dias · acompanhado', h2: 'Um espaço de teste em seu nome',
-    d2: 'Uma videochamada para perceber as suas necessidades e, depois, abrimos um espaço personalizado com módulos adaptados às suas profissões. Convida alguns colaboradores e acompanha os resultados como responsável de projeto.',
-    c2: 'Marcar uma videochamada' },
+    t2: 'Empresas · acompanhado', h2: 'Um espaço de teste em seu nome',
+    d2: 'Uma videochamada para perceber as suas necessidades e, depois, abrimos um espaço personalizado com módulos adaptados às suas profissões. Convida 5 colaboradores de teste, os nossos especialistas analisam os seus rastreios e acompanha os resultados como responsável de projeto.',
+    c2: 'Marcar uma videochamada',
+    t3: 'Serviços de saúde no trabalho, consultoras, seguradoras · sem limite de duração', h3: 'Um acesso de avaliador em seu nome',
+    d3: 'Realiza as análises por si próprio, como avaliador: 5 colaboradores rastreados por mês, 10 módulos prontos a usar (LME e riscos psicossociais) e modelos de relatório a adaptar.',
+    c3: 'Pedir o meu acesso de avaliador' },
 };
 
 export default function TarifsPage() {
@@ -136,10 +156,11 @@ export default function TarifsPage() {
           <p className="text-[13px] text-scanup-graytext">{es.sub}</p>
         </div>
       </div>
-      <div className="grid md:grid-cols-2 gap-4">
+      <div className="grid md:grid-cols-3 gap-4">
         {[
           { Icon: Smartphone, tag: es.t1, title: es.h1, desc: es.d1, cta: es.c1, go: goEssai, primary: true },
           { Icon: Video, tag: es.t2, title: es.h2, desc: es.d2, cta: es.c2, go: goVisio, primary: false },
+          { Icon: ClipboardCheck, tag: es.t3, title: es.h3, desc: es.d3, cta: es.c3, go: allerAccesGratuit, primary: false },
         ].map(({ Icon, tag, title, desc, cta, go, primary }) => (
           <div key={title} className="flex flex-col rounded-xl bg-white border border-black/[0.06] p-5">
             <div className="flex items-center gap-2.5 mb-3">
@@ -391,6 +412,8 @@ export default function TarifsPage() {
           </div>
         </div>
       </section>
+
+      <AccesGratuitEvaluateur page="/tarifs" />
 
       {/* ── CTA ──────────────────────────────────────────────── */}
       <section className="py-20 px-6 bg-scanup-navy relative overflow-hidden">

@@ -64,7 +64,7 @@ const FR: Textes = {
     "10 modules prêts à l'emploi (TMS et RPS), que vous pouvez modifier",
     "Des gabarits de rapport collectif, individuel et d'étude de situation de travail, à adapter",
     "Un compte évaluateur à votre nom, et un lien d'inscription à transmettre à vos salariés",
-    "La vidéo du salarié est traitée sur son téléphone avant floutage",
+    "Les angles de posture sont mesurés sur le téléphone du salarié, puis la vidéo est floutée",
   ],
   champs: {
     prenom: 'Prénom',
@@ -110,7 +110,7 @@ const EN: Textes = {
     '10 ready-to-use modules (MSD and psychosocial risks) that you can edit',
     'Collective, individual and work situation study report templates to adapt',
     'An evaluator account in your name, and a registration link to share with your employees',
-    "The employee's video is processed on their phone before blurring",
+    "Posture angles are measured on the employee's phone, then the video is blurred",
   ],
   champs: {
     prenom: 'First name',
@@ -147,7 +147,7 @@ const DE: Textes = {
     '10 einsatzbereite Module (Muskel-Skelett-Erkrankungen und psychosoziale Risiken), die Sie anpassen können',
     'Berichtsvorlagen (kollektiv, individuell, Arbeitssituationsanalyse) zum Anpassen',
     'Ein Bewertungskonto auf Ihren Namen und ein Anmeldelink für Ihre Mitarbeitenden',
-    'Das Video wird vor der Verpixelung auf dem Telefon der Mitarbeitenden verarbeitet',
+    'Die Haltungswinkel werden auf dem Telefon der Mitarbeitenden gemessen, danach wird das Video verpixelt',
   ],
   champs: {
     prenom: 'Vorname',

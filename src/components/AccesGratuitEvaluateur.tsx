@@ -12,11 +12,12 @@ import { Link as LocalizedLink } from '../i18n/Link';
  * Fonctionnement (15/12/2026) : l'équipe garde le compte admin et le responsable
  * de projet (alias Gmail) ; l'internaute reçoit uniquement un compte évaluateur
  * et le lien d'auto-inscription à transmettre à ses salariés.
- * La demande part par Web3Forms (même clé que la page Aide) : l'équipe est
+ * La demande part par Web3Forms (clé dédiée, distincte de la page Aide) : l'équipe est
  * prévenue par e-mail et ouvre l'espace à la main.
  */
 
-const WEB3FORMS_KEY = '19385c98-ba2c-4ac6-a6d8-0090c5416c33';
+// Clé Web3Forms dédiée, créée le 15/12/2026 avec laure.dellamonica@360skillvue.com
+const WEB3FORMS_KEY = 'a17554df-c3ea-4a91-a1e5-9f586b13a235';
 export const ACCES_GRATUIT_ANCRE = 'acces-gratuit';
 
 type Textes = {

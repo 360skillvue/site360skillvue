@@ -34,11 +34,13 @@ type Textes = {
     nom: string;
     email: string;
     structure: string;
+    pays: string;
     metier: string;
     telephone: string;
     message: string;
   };
   metiers: string[];
+  paysListe: string[];
   aideEmail: string;
   consentement: string;
   envoyer: string;
@@ -71,6 +73,7 @@ const FR: Textes = {
     nom: 'Nom',
     email: "E-mail de l'évaluateur",
     structure: 'Structure (service, cabinet, entreprise)',
+    pays: 'Pays',
     metier: 'Votre métier',
     telephone: 'Téléphone (facultatif)',
     message: 'Votre projet en quelques mots (facultatif)',
@@ -83,6 +86,7 @@ const FR: Textes = {
     'IPRP',
     'Autre',
   ],
+  paysListe: ['France', 'Suisse'],
   aideEmail: "La personne qui analysera les dépistages : elle reçoit son compte évaluateur à cette adresse.",
   consentement:
     "J'accepte que 360SkillVue utilise ces informations pour ouvrir mon espace et me contacter à ce sujet.",
@@ -117,11 +121,13 @@ const EN: Textes = {
     nom: 'Last name',
     email: 'Email of the evaluator',
     structure: 'Organisation (service, firm, company)',
+    pays: 'Country',
     metier: 'Your profession',
     telephone: 'Phone (optional)',
     message: 'Your project in a few words (optional)',
   },
   metiers: ['Ergonomist', 'Occupational psychologist', 'Occupational physician', 'Occupational health nurse', 'Prevention specialist', 'Other'],
+  paysListe: ['France', 'Switzerland'],
   aideEmail: 'The person who will analyse the screenings: their evaluator account is sent to this address.',
   consentement: '360SkillVue may use this information to open my workspace and contact me about it.',
   envoyer: 'Request my free access',
@@ -154,11 +160,13 @@ const DE: Textes = {
     nom: 'Name',
     email: 'E-Mail der bewertenden Person',
     structure: 'Organisation (Dienst, Büro, Unternehmen)',
+    pays: 'Land',
     metier: 'Ihr Beruf',
     telephone: 'Telefon (optional)',
     message: 'Ihr Vorhaben in wenigen Worten (optional)',
   },
   metiers: ['Ergonomin / Ergonom', 'Arbeitspsychologin / Arbeitspsychologe', 'Arbeitsärztin / Arbeitsarzt', 'Pflegefachperson Arbeitsmedizin', 'Sicherheitsfachperson', 'Andere'],
+  paysListe: ['Frankreich', 'Schweiz'],
   aideEmail: 'Die Person, die die Screenings analysiert: Sie erhält ihr Bewertungskonto an diese Adresse.',
   consentement: '360SkillVue darf diese Angaben nutzen, um meinen Bereich einzurichten und mich dazu zu kontaktieren.',
   envoyer: 'Kostenlosen Zugang anfordern',
@@ -180,7 +188,7 @@ export function allerAccesGratuit() {
   document.getElementById(ACCES_GRATUIT_ANCRE)?.scrollIntoView({ behavior: 'smooth' });
 }
 
-const VIDE = { prenom: '', nom: '', email: '', structure: '', metier: '', telephone: '', message: '', accord: false };
+const VIDE = { prenom: '', nom: '', email: '', structure: '', pays: '', metier: '', telephone: '', message: '', accord: false };
 
 export default function AccesGratuitEvaluateur({ page }: { page: string }) {
   const t = useTextesAccesGratuit();
@@ -215,6 +223,7 @@ export default function AccesGratuitEvaluateur({ page }: { page: string }) {
             `Évaluateur : ${form.prenom} ${form.nom}`,
             `E-mail de l'évaluateur : ${form.email}`,
             `Structure : ${form.structure}`,
+            `Pays : ${form.pays}`,
             `Métier : ${form.metier}`,
             `Téléphone : ${form.telephone || 'non renseigné'}`,
             `Projet : ${form.message || 'non renseigné'}`,
@@ -299,9 +308,20 @@ export default function AccesGratuitEvaluateur({ page }: { page: string }) {
                 <input id="ag-email" name="email" type="email" required value={form.email} onChange={maj} className={champ} />
                 <p className="text-[12px] text-scanup-graytext mt-1.5">{t.aideEmail}</p>
               </div>
-              <div>
-                <label className={etiquette} htmlFor="ag-structure">{t.champs.structure}</label>
-                <input id="ag-structure" name="structure" required value={form.structure} onChange={maj} className={champ} />
+              <div className="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label className={etiquette} htmlFor="ag-structure">{t.champs.structure}</label>
+                  <input id="ag-structure" name="structure" required value={form.structure} onChange={maj} className={champ} />
+                </div>
+                <div>
+                  <label className={etiquette} htmlFor="ag-pays">{t.champs.pays}</label>
+                  <select id="ag-pays" name="pays" required value={form.pays} onChange={maj} className={champ}>
+                    <option value="" disabled />
+                    {t.paysListe.map((p, i) => (
+                      <option key={p} value={i === 0 ? 'France' : 'Suisse'}>{p}</option>
+                    ))}
+                  </select>
+                </div>
               </div>
               <div className="grid sm:grid-cols-2 gap-4">
                 <div>

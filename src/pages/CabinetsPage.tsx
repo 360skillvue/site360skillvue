@@ -70,7 +70,7 @@ const TEXTS: Record<Lang, Texts> = {
     heroSubtitle:
       "ScanUp est l'outil que vos ergonomes et vos psychologues du travail utilisent pour atteindre tous les salariés d'un client, y compris ceux que le présentiel ne touche jamais. Ils créent leurs modules, analysent eux-mêmes les situations et repèrent les signaux faibles. Vous gardez l'expertise et le terrain ; ScanUp vous dit où aller.",
     heroCta: 'Demander une démonstration',
-    heroNote: "Essai gratuit de 15 jours dans votre propre espace, avec des modules modèles prêts à l'emploi.",
+    heroNote: "5 salariés dépistés par mois, sans limite de durée, dans votre propre espace, avec 10 modules prêts à l'emploi.",
     usagesLabel: 'Trois usages',
     usagesTitle: 'Ce que vos experts en font',
     usages: [
@@ -223,7 +223,7 @@ const TEXTS: Record<Lang, Texts> = {
     heroTitleHighlight: "where you are needed",
     heroSubtitle: "ScanUp is the tool your ergonomists and occupational psychologists use to reach every employee of a client, including those on-site work never reaches. They build their modules, analyse the situations themselves and pick up weak signals. You keep the expertise and the field work; ScanUp tells you where to go.",
     heroCta: "Request a demo",
-    heroNote: "15-day free trial in your own space, with ready-to-use template modules.",
+    heroNote: "5 employees screened per month, with no time limit, in your own space, with 10 ready-to-use modules.",
     usagesLabel: "Three uses",
     usagesTitle: "What your experts do with it",
     usages: [
@@ -291,7 +291,7 @@ const TEXTS: Record<Lang, Texts> = {
     heroTitleHighlight: "wo Sie gebraucht werden",
     heroSubtitle: "ScanUp ist das Werkzeug, mit dem Ihre Fachleute für Ergonomie und Arbeitspsychologie alle Mitarbeitenden eines Kunden erreichen, auch jene, die Einsätze vor Ort nie erreichen. Sie erstellen ihre Module, analysieren die Situationen selbst und erkennen schwache Signale. Expertise und Feldarbeit bleiben bei Ihnen; ScanUp zeigt Ihnen, wohin Sie gehen sollten.",
     heroCta: "Demo anfragen",
-    heroNote: "15 Tage kostenlos testen, in Ihrem eigenen Bereich, mit sofort einsetzbaren Mustermodulen.",
+    heroNote: "5 gescreente Mitarbeitende pro Monat, ohne zeitliche Begrenzung, in Ihrem eigenen Bereich, mit 10 einsatzbereiten Modulen.",
     usagesLabel: "Drei Einsätze",
     usagesTitle: "Was Ihre Fachleute damit machen",
     usages: [
@@ -359,7 +359,7 @@ const TEXTS: Record<Lang, Texts> = {
     heroTitleHighlight: "dove siete utili",
     heroSubtitle: "ScanUp è lo strumento che i vostri ergonomi e psicologi del lavoro usano per raggiungere tutti i dipendenti di un cliente, compresi quelli che l'intervento in presenza non raggiunge mai. Creano i loro moduli, analizzano loro stessi le situazioni e colgono i segnali deboli. Voi mantenete l'esperienza e il campo; ScanUp vi dice dove andare.",
     heroCta: "Richiedere una dimostrazione",
-    heroNote: "Prova gratuita di 15 giorni nel vostro spazio, con moduli modello pronti all'uso.",
+    heroNote: "5 collaboratori sottoposti a screening al mese, senza limiti di durata, nel vostro spazio, con 10 moduli pronti all'uso.",
     usagesLabel: "Tre usi",
     usagesTitle: "Che cosa ne fanno i vostri esperti",
     usages: [
@@ -427,7 +427,7 @@ const TEXTS: Record<Lang, Texts> = {
     heroTitleHighlight: "donde es útil",
     heroSubtitle: "ScanUp es la herramienta que sus ergónomos y psicólogos del trabajo utilizan para llegar a todos los empleados de un cliente, incluidos los que la intervención presencial nunca alcanza. Crean sus módulos, analizan ellos mismos las situaciones y detectan las señales débiles. Usted conserva la experiencia y el terreno; ScanUp le indica adónde ir.",
     heroCta: "Solicitar una demostración",
-    heroNote: "Prueba gratuita de 15 días en su propio espacio, con módulos modelo listos para usar.",
+    heroNote: "5 empleados cribados al mes, sin límite de duración, en su propio espacio, con 10 módulos listos para usar.",
     usagesLabel: "Tres usos",
     usagesTitle: "Lo que hacen sus expertos con ella",
     usages: [
@@ -495,7 +495,7 @@ const TEXTS: Record<Lang, Texts> = {
     heroTitleHighlight: "onde é útil",
     heroSubtitle: "O ScanUp é a ferramenta que os seus ergonomistas e psicólogos do trabalho utilizam para chegar a todos os colaboradores de um cliente, incluindo aqueles que a intervenção presencial nunca alcança. Criam os seus módulos, analisam eles próprios as situações e identificam os sinais fracos. Fica com a especialização e o terreno; o ScanUp diz-lhe onde ir.",
     heroCta: "Pedir uma demonstração",
-    heroNote: "Teste gratuito de 15 dias no seu próprio espaço, com módulos modelo prontos a usar.",
+    heroNote: "5 colaboradores rastreados por mês, sem limite de duração, no seu próprio espaço, com 10 módulos prontos a usar.",
     usagesLabel: "Três utilizações",
     usagesTitle: "O que os seus especialistas fazem com ela",
     usages: [

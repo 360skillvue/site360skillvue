@@ -18,6 +18,7 @@ import PageMeta from '../components/PageMeta';
 import AnalysePosturale from '../components/AnalysePosturale';
 import ErgonomeDistance from '../components/ErgonomeDistance';
 import TeleconsultationSpsti from '../components/TeleconsultationSpsti';
+import AccesGratuitEvaluateur, { allerAccesGratuit, useTextesAccesGratuit } from '../components/AccesGratuitEvaluateur';
 
 const FadeIn: React.FC<{ children: React.ReactNode, delay?: number, className?: string }> = ({ children, delay = 0, className = "" }) => (
   <motion.div
@@ -37,6 +38,7 @@ export default function SPSTIPage() {
   const navigate = useNavigate();
 
   const allerContact = () => navigate('/aide-support');
+  const accesGratuit = useTextesAccesGratuit();
 
   return (
     <div className="min-h-screen font-sans text-scanup-navy bg-scanup-white selection:bg-scanup-warning/20">
@@ -70,10 +72,10 @@ export default function SPSTIPage() {
                 <motion.button
                   whileHover={{ scale: 1.02 }}
                   whileTap={{ scale: 0.98 }}
-                  onClick={allerContact}
+                  onClick={allerAccesGratuit}
                   className="bg-scanup-warning text-scanup-navy px-8 py-4 rounded-[10px] font-medium hover:bg-amber-500 transition-colors flex items-center justify-center gap-2 shadow-xl shadow-scanup-warning/20 group"
                 >
-                  {t.spsti.heroCtaDemo}
+                  {accesGratuit.bouton}
                   <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
                 </motion.button>
               </div>
@@ -200,10 +202,10 @@ export default function SPSTIPage() {
                   <h3 className="text-[20px] font-bold mb-4 text-scanup-navy">{m.title}</h3>
                   <p className="text-[15px] text-scanup-graytext leading-relaxed flex-grow">{m.desc}</p>
                   <button
-                    onClick={allerContact}
+                    onClick={i === 0 ? allerAccesGratuit : allerContact}
                     className="mt-6 inline-flex items-center gap-2 text-[14px] font-semibold text-scanup-blue hover:gap-3 transition-all duration-300 self-start"
                   >
-                    {m.cta}
+                    {i === 0 ? accesGratuit.bouton : m.cta}
                     <ArrowRight size={16} />
                   </button>
                 </div>
@@ -235,6 +237,8 @@ export default function SPSTIPage() {
         </div>
       </section>
 
+      <AccesGratuitEvaluateur page="/spsti" />
+
       {/* ─── CTA ───────────────────────────────────────────────── */}
       <section className="py-24">
         <div className="max-w-3xl mx-auto px-6 text-center">
@@ -243,10 +247,10 @@ export default function SPSTIPage() {
             <motion.button
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
-              onClick={allerContact}
+              onClick={allerAccesGratuit}
               className="bg-scanup-warning text-scanup-navy px-8 py-4 rounded-[10px] font-medium hover:bg-amber-500 transition-colors inline-flex items-center gap-2 shadow-xl shadow-scanup-warning/20 group"
             >
-              {t.spsti.ctaButton}
+              {accesGratuit.bouton}
               <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
             </motion.button>
             <p className="mt-8 text-[15px] text-scanup-graytext flex items-center justify-center gap-2">

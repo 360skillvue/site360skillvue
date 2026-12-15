@@ -8,6 +8,7 @@ import PageMeta from '../components/PageMeta';
 import AnalysePosturale from '../components/AnalysePosturale';
 import ErgonomeDistance from '../components/ErgonomeDistance';
 import TeleconsultationSpsti from '../components/TeleconsultationSpsti';
+import AccesGratuitEvaluateur, { allerAccesGratuit, useTextesAccesGratuit } from '../components/AccesGratuitEvaluateur';
 import { useLanguage, type Lang } from '../i18n';
 
 /**
@@ -578,6 +579,7 @@ export default function CabinetsPage() {
   const t = TEXTS[lang] ?? TEXTS.fr;
   const navigate = useNavigate();
   const allerContact = () => navigate('/aide-support');
+  const accesGratuit = useTextesAccesGratuit();
 
   return (
     <div className="min-h-screen font-sans text-scanup-navy bg-scanup-white selection:bg-scanup-blue/20">
@@ -600,10 +602,10 @@ export default function CabinetsPage() {
             <motion.button
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
-              onClick={allerContact}
+              onClick={allerAccesGratuit}
               className="inline-flex items-center gap-2 bg-scanup-blue text-white px-8 py-4 rounded-[10px] font-semibold hover:brightness-110 transition-all group"
             >
-              {t.heroCta}
+              {accesGratuit.bouton}
               <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
             </motion.button>
             <p className="text-[13px] text-scanup-graytext mt-5">{t.heroNote}</p>
@@ -791,6 +793,8 @@ export default function CabinetsPage() {
           </div>
         </section>
       )}
+
+      <AccesGratuitEvaluateur page="/cabinets-sante-travail" />
 
       {/* ─── CTA ───────────────────────────────────────────────── */}
       <section className="px-6 py-20 bg-white">

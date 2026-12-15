@@ -6,6 +6,7 @@ import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import { useLanguage } from '../i18n';
 import PageMeta from '../components/PageMeta';
+import AccesGratuitEvaluateur, { allerAccesGratuit, useTextesAccesGratuit } from '../components/AccesGratuitEvaluateur';
 
 const FadeIn: React.FC<{ children: React.ReactNode; delay?: number; className?: string }> = ({ children, delay = 0, className = '' }) => (
   <motion.div
@@ -25,6 +26,7 @@ export default function AssureursPage() {
   const { t } = useLanguage();
   const navigate = useNavigate();
   const ta = t.assureurs as any;
+  const accesGratuit = useTextesAccesGratuit();
 
   return (
     <div className="min-h-screen font-sans text-scanup-navy bg-white selection:bg-scanup-blue/20">
@@ -53,10 +55,10 @@ export default function AssureursPage() {
               <p className="text-[18px] text-scanup-graytext mb-10 leading-[1.6] max-w-lg">{ta.heroSubtitle}</p>
               <motion.button
                 whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}
-                onClick={() => navigate('/aide-support')}
+                onClick={allerAccesGratuit}
                 className="bg-scanup-blue text-white px-8 py-4 rounded-[10px] font-medium hover:bg-blue-700 transition-colors flex items-center gap-2 shadow-xl shadow-scanup-blue/20 group"
               >
-                {ta.heroCtaDemo}
+                {accesGratuit.bouton}
                 <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
               </motion.button>
             </FadeIn>
@@ -253,6 +255,8 @@ export default function AssureursPage() {
         </div>
       </section>
 
+      <AccesGratuitEvaluateur page="/assureurs-mutuelles" />
+
       {/* ── CTA ────────────────────────────────────────────────────── */}
       <section className="bg-scanup-navy py-24 text-center">
         <div className="max-w-2xl mx-auto px-6">
@@ -262,10 +266,10 @@ export default function AssureursPage() {
             <p className="text-[15px] text-white/50 mb-10 leading-relaxed">{ta.ctaSubtitle}</p>
             <motion.button
               whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}
-              onClick={() => navigate('/aide-support')}
+              onClick={allerAccesGratuit}
               className="bg-scanup-blue text-white px-10 py-4 rounded-[10px] font-medium hover:bg-blue-600 transition-colors shadow-xl shadow-scanup-blue/30 text-[16px]"
             >
-              {ta.ctaButton}
+              {accesGratuit.bouton}
             </motion.button>
             <div className="mt-8 text-white/40 flex items-center justify-center gap-2 text-sm">
               <Mail size={14} />

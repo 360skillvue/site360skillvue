@@ -7,7 +7,7 @@ import { Link as LocalizedLink } from '../i18n/Link';
 /**
  * Accès gratuit évaluateur (décision de Laure du 15/12/2026).
  * Pour les ergonomes, psychologues et professionnels des SPST qui évaluent
- * eux-mêmes : 5 salariés dépistés par mois, sans limite de durée, 10 modules
+ * eux-mêmes : 5 salariés dépistés par mois, sans limite de durée, 11 modules
  * prêts à l'emploi modifiables, gabarits de rapport. Aucun tarif affiché.
  * Fonctionnement (15/12/2026) : l'équipe garde le compte admin et le responsable
  * de projet (alias Gmail) ; l'internaute reçoit uniquement un compte évaluateur
@@ -63,7 +63,7 @@ const FR: Textes = {
   entrepriseLien: "Voir l'essai côté salarié",
   points: [
     "5 salariés dépistés par mois, sans limite de durée",
-    "10 modules prêts à l'emploi (TMS et RPS), que vous pouvez modifier",
+    "11 modules prêts à l'emploi (10 TMS et 1 RPS), que vous pouvez modifier",
     "Des gabarits de rapport collectif, individuel et d'étude de situation de travail, à adapter",
     "Un compte évaluateur à votre nom, et un lien d'inscription à transmettre à vos salariés",
     "Les angles de posture sont mesurés sur le téléphone du salarié, puis la vidéo est floutée",
@@ -94,7 +94,7 @@ const FR: Textes = {
   envoi: 'Envoi en cours…',
   merciTitre: 'Demande bien reçue',
   merciTexte:
-    "Nous préparons votre espace avec les 10 modules prêts à l'emploi, puis nous vous envoyons par e-mail votre compte évaluateur et le lien d'inscription à transmettre à vos salariés.",
+    "Nous préparons votre espace avec les 11 modules prêts à l'emploi, puis nous vous envoyons par e-mail votre compte évaluateur et le lien d'inscription à transmettre à vos salariés.",
   erreur: "L'envoi n'a pas abouti. Réessayez ou écrivez à hello@360skillvue.com.",
 };
 
@@ -111,7 +111,7 @@ const EN: Textes = {
   entrepriseLien: 'See the employee-side trial',
   points: [
     '5 employees screened per month, with no time limit',
-    '10 ready-to-use modules (MSD and psychosocial risks) that you can edit',
+    '11 ready-to-use modules (10 MSD and 1 psychosocial risks) that you can edit',
     'Collective, individual and work situation study report templates to adapt',
     'An evaluator account in your name, and a registration link to share with your employees',
     "Posture angles are measured on the employee's phone, then the video is blurred",
@@ -133,7 +133,7 @@ const EN: Textes = {
   envoyer: 'Request my free access',
   envoi: 'Sending…',
   merciTitre: 'Request received',
-  merciTexte: 'We set up your workspace with the 10 ready-to-use modules, then email you your evaluator account and the registration link to share with your employees.',
+  merciTexte: 'We set up your workspace with the 11 ready-to-use modules, then email you your evaluator account and the registration link to share with your employees.',
   erreur: 'Sending failed. Please try again or write to hello@360skillvue.com.',
 };
 
@@ -150,7 +150,7 @@ const DE: Textes = {
   entrepriseLien: 'Test aus Sicht der Mitarbeitenden ansehen',
   points: [
     '5 gescreente Mitarbeitende pro Monat, ohne zeitliche Begrenzung',
-    '10 einsatzbereite Module (Muskel-Skelett-Erkrankungen und psychosoziale Risiken), die Sie anpassen können',
+    '11 einsatzbereite Module (10 zu Muskel-Skelett-Erkrankungen, 1 zu psychosozialen Risiken), die Sie anpassen können',
     'Berichtsvorlagen (kollektiv, individuell, Arbeitssituationsanalyse) zum Anpassen',
     'Ein Bewertungskonto auf Ihren Namen und ein Anmeldelink für Ihre Mitarbeitenden',
     'Die Haltungswinkel werden auf dem Telefon der Mitarbeitenden gemessen, danach wird das Video verpixelt',
@@ -172,7 +172,7 @@ const DE: Textes = {
   envoyer: 'Kostenlosen Zugang anfordern',
   envoi: 'Wird gesendet…',
   merciTitre: 'Anfrage erhalten',
-  merciTexte: 'Wir richten Ihren Bereich mit den 10 einsatzbereiten Modulen ein und senden Ihnen dann Ihr Bewertungskonto und den Anmeldelink für Ihre Mitarbeitenden per E-Mail.',
+  merciTexte: 'Wir richten Ihren Bereich mit den 11 einsatzbereiten Modulen ein und senden Ihnen dann Ihr Bewertungskonto und den Anmeldelink für Ihre Mitarbeitenden per E-Mail.',
   erreur: 'Das Senden ist fehlgeschlagen. Bitte erneut versuchen oder an hello@360skillvue.com schreiben.',
 };
 
@@ -228,7 +228,7 @@ export default function AccesGratuitEvaluateur({ page }: { page: string }) {
             `Téléphone : ${form.telephone || 'non renseigné'}`,
             `Projet : ${form.message || 'non renseigné'}`,
             '',
-            'À faire (manuel) : créer le cabinet (admin sur alias Gmail), l\'organisation cliente (responsable de projet sur alias Gmail) et l\'organisation évaluatrice ; créer le compte évaluateur de cette personne et l\'affecter aux 10 modules ; mettre les modules à disposition avec une seule session ouverte ; attribuer 5 crédits ; envoyer le compte et le lien d\'auto-inscription.',
+            'À faire (manuel) : créer le cabinet (admin sur alias Gmail), l\'organisation cliente (responsable de projet sur alias Gmail) et l\'organisation évaluatrice ; créer le compte évaluateur de cette personne et l\'affecter aux 11 modules ; mettre les modules à disposition avec une seule session ouverte ; attribuer 5 crédits ; envoyer le compte et le lien d\'auto-inscription.',
           ].join('\n'),
         }),
       });

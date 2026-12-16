@@ -8,7 +8,7 @@ import { Link as LocalizedLink } from '../i18n/Link';
  * Accès gratuit évaluateur (décision de Laure du 15/12/2026).
  * Pour les ergonomes, psychologues et professionnels des SPST qui évaluent
  * eux-mêmes : 5 salariés dépistés, valables 1 mois, 11 modules
- * prêts à l'emploi modifiables, gabarits de rapport. Aucun tarif affiché.
+ * prêts à l'emploi modifiables (sans gabarits de rapport). Aucun tarif affiché.
  * Fonctionnement (15/12/2026) : l'équipe garde le compte admin et le responsable
  * de projet (alias Gmail) ; l'internaute reçoit uniquement un compte évaluateur
  * et le lien d'auto-inscription à transmettre à ses salariés.
@@ -65,7 +65,6 @@ const FR: Textes = {
   points: [
     "5 salariés dépistés, gratuitement pendant 1 mois",
     "11 modules prêts à l'emploi (10 TMS et 1 RPS), que vous pouvez modifier",
-    "Des gabarits de rapport collectif, individuel et d'étude de situation de travail, à adapter",
     "Un compte évaluateur à votre nom, et un lien d'inscription à transmettre à vos salariés",
     "Les angles de posture sont mesurés sur le téléphone du salarié, puis la vidéo est floutée",
   ],
@@ -113,7 +112,6 @@ const EN: Textes = {
   points: [
     '5 employees screened, free for 1 month',
     '11 ready-to-use modules (10 MSD and 1 psychosocial risks) that you can edit',
-    'Collective, individual and work situation study report templates to adapt',
     'An evaluator account in your name, and a registration link to share with your employees',
     "Posture angles are measured on the employee's phone, then the video is blurred",
   ],
@@ -152,7 +150,6 @@ const DE: Textes = {
   points: [
     '5 gescreente Mitarbeitende, 1 Monat lang kostenlos',
     '11 einsatzbereite Module (10 zu Muskel-Skelett-Erkrankungen, 1 zu psychosozialen Risiken), die Sie anpassen können',
-    'Berichtsvorlagen (kollektiv, individuell, Arbeitssituationsanalyse) zum Anpassen',
     'Ein Bewertungskonto auf Ihren Namen und ein Anmeldelink für Ihre Mitarbeitenden',
     'Die Haltungswinkel werden auf dem Telefon der Mitarbeitenden gemessen, danach wird das Video verpixelt',
   ],

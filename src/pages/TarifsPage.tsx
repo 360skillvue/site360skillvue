@@ -83,7 +83,7 @@ const ESSAIS: Record<Lang, EssaiTexts> = {
     d2: 'Une visio pour cerner vos besoins, puis nous vous ouvrons un espace personnalisé, avec des modules adaptés à vos métiers. Vous y invitez 5 salariés testeurs, nos experts analysent leurs dépistages et vous suivez les résultats en tant que responsable de projet.',
     c2: 'Réserver une visio',
     t3: 'SPSTI, cabinets, assureurs · gratuit', h3: 'Un accès évaluateur à votre nom',
-    d3: 'Vous réalisez vous-même les analyses, comme évaluateur : 5 salariés dépistés par mois et 11 modules prêts à l\'emploi (10 TMS et 1 RPS). Sans limite de durée pour toute demande faite jusqu'au 31 janvier 2027 inclus, puis accès gratuit pendant 1 mois.',
+    d3: 'Vous réalisez vous-même les analyses, comme évaluateur : 5 salariés dépistés par mois et 11 modules prêts à l\'emploi (10 TMS et 1 RPS). Sans limite de durée pour toute demande faite jusqu\'au 31 janvier 2027 inclus, puis accès gratuit pendant 1 mois.',
     c3: 'Demander mon accès évaluateur' },
   en: { head: 'Three ways to try ScanUp, for free', sub: 'No credit card, no commitment.',
     t1: 'Instant · 10 minutes', h1: 'Try it as an employee',

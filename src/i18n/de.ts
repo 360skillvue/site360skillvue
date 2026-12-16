@@ -650,7 +650,7 @@ export const de = {
     step3Title: "Der individuelle Bericht",
     step3Subtitle: "Ein individueller Bericht, adressiert an den Arbeitsmediziner oder die Pflegefachperson",
     options: [
-      { name: "MSE-Präventionsaktionsplan", price: "Auf Anfrage", sub: "Gestaffelter Preis je nach Anzahl Mitarbeitender", desc: "Ein Blatt pro Arbeitsplatz und eine Übersicht der prioritären Massnahmen, unabhängig von der Rückmeldung an die Mitarbeitenden.", tag: "" },
+      { name: "MSE-Präventionsaktionsplan", price: "Auf Anfrage", sub: "Gestaffelter Preis je nach Anzahl Mitarbeitender", desc: "Ein Arbeitsplatzblatt und eine Arbeitsplatzbewertung für jeden Arbeitsplatz sowie ein Massnahmenplan mit den prioritären Massnahmen, unabhängig von der Rückmeldung an die Mitarbeitenden.", tag: "" },
       { name: "PSR-Präventionsaktionsplan", price: "Auf Anfrage", sub: "Gestaffelter Preis je nach Anzahl Mitarbeitender", desc: "Präsentation pro Abteilung oder Team und prioritäre Massnahmen, mit Telekonsultation. Ohne Telekonsultation: Risikokartierung.", tag: "" },
       { name: "Individueller MSE-Bericht", price: "Auf Anfrage", sub: "pro Bericht, einzeln oder im Volumen", desc: "Analyse der Arbeitssituation aus der Ferne durch eine Ergonomin, anhand der Videos der Person: Risikofaktoren, Handlungsspielräume, priorisierte Empfehlungen.", tag: "" },
       { name: "Individueller PSR-Bericht", price: "Auf Anfrage", sub: "pro Bericht, einzeln oder im Volumen", desc: "Analyse der Arbeitsorganisation und der psychosozialen Faktoren aus der Ferne, im Gespräch mit einer Psychologin: Ressourcen, Warnsignale, priorisierte Empfehlungen.", tag: "" },

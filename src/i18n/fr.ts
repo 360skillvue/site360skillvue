@@ -663,7 +663,7 @@ export const fr = {
     step3Title: "Le rapport individuel",
     step3Subtitle: "Un rapport individuel, adressé au médecin ou à l'infirmier du travail",
     options: [
-      { name: "Plan d'action de prévention TMS", price: "Sur devis", sub: "Tarif dégressif selon le nombre de collaborateurs", desc: "Une fiche par poste de travail et une synthèse des actions prioritaires, quel que soit le retour au salarié.", tag: "" },
+      { name: "Plan d'action de prévention TMS", price: "Sur devis", sub: "Tarif dégressif selon le nombre de collaborateurs", desc: "Une fiche de poste et une évaluation du poste de travail pour chaque poste, et un plan d'action avec les actions prioritaires, quel que soit le retour au salarié.", tag: "" },
       { name: "Plan d'action de prévention RPS", price: "Sur devis", sub: "Tarif dégressif selon le nombre de collaborateurs", desc: "Restitution par service ou par équipe et actions prioritaires, avec téléconsultation. Sans téléconsultation : cartographie des risques.", tag: "" },
       { name: "Rapport individuel TMS", price: "Sur devis", sub: "par rapport, à l'unité ou en volume", desc: "Étude de situation de travail à distance par un ergonome, à partir des vidéos du salarié : facteurs de risque, marges de manœuvre, préconisations hiérarchisées.", tag: "" },
       { name: "Rapport individuel RPS", price: "Sur devis", sub: "par rapport, à l'unité ou en volume", desc: "Analyse à distance de l'organisation du travail et des facteurs psychosociaux, en entretien avec un psychologue : points d'appui, signaux d'alerte, préconisations hiérarchisées.", tag: "" },

@@ -650,7 +650,7 @@ export const it = {
     step3Title: "Il rapporto individuale",
     step3Subtitle: "Una relazione individuale, indirizzata al medico o all'infermiere del lavoro",
     options: [
-      { name: "Piano d'azione di prevenzione DMS", price: "Su preventivo", sub: "Prezzo decrescente in base al numero di collaboratori", desc: "Una scheda per postazione di lavoro e una sintesi delle azioni prioritarie, qualunque sia il riscontro al collaboratore.", tag: "" },
+      { name: "Piano d'azione di prevenzione DMS", price: "Su preventivo", sub: "Prezzo decrescente in base al numero di collaboratori", desc: "Una scheda del posto e una valutazione del posto di lavoro per ogni postazione, e un piano d'azione con le azioni prioritarie, qualunque sia il riscontro al collaboratore.", tag: "" },
       { name: "Piano d'azione di prevenzione RPS", price: "Su preventivo", sub: "Prezzo decrescente in base al numero di collaboratori", desc: "Restituzione per reparto o per team e azioni prioritarie, con teleconsulto. Senza teleconsulto: mappatura dei rischi.", tag: "" },
       { name: "Rapporto individuale DMS", price: "Su richiesta", sub: "per rapporto, singolo o in volume", desc: "Studio della situazione di lavoro a distanza da parte di un ergonomo, a partire dai video del collaboratore: fattori di rischio, margini di manovra, raccomandazioni in ordine di priorità.", tag: "" },
       { name: "Rapporto individuale RPS", price: "Su richiesta", sub: "per rapporto, singolo o in volume", desc: "Analisi a distanza dell'organizzazione del lavoro e dei fattori psicosociali, in colloquio con uno psicologo: risorse, segnali d'allarme, raccomandazioni in ordine di priorità.", tag: "" },

@@ -650,7 +650,7 @@ export const pt = {
     step3Title: "O relatório individual",
     step3Subtitle: "Um relatório individual, dirigido ao médico ou ao enfermeiro do trabalho",
     options: [
-      { name: "Plano de ação de prevenção de LME", price: "Sob orçamento", sub: "Preço degressivo consoante o número de colaboradores", desc: "Uma ficha por posto de trabalho e uma síntese das ações prioritárias, qualquer que seja o retorno ao colaborador.", tag: "" },
+      { name: "Plano de ação de prevenção de LME", price: "Sob orçamento", sub: "Preço degressivo consoante o número de colaboradores", desc: "Uma ficha de posto e uma avaliação do posto de trabalho para cada posto, e um plano de ação com as ações prioritárias, qualquer que seja o retorno ao colaborador.", tag: "" },
       { name: "Plano de ação de prevenção de RPS", price: "Sob orçamento", sub: "Preço degressivo consoante o número de colaboradores", desc: "Restituição por serviço ou por equipa e ações prioritárias, com teleconsulta. Sem teleconsulta: cartografia de riscos.", tag: "" },
       { name: "Relatório individual LME", price: "Sob consulta", sub: "por relatório, à unidade ou em volume", desc: "Estudo da situação de trabalho à distância por um ergonomista, a partir dos vídeos do colaborador: fatores de risco, margens de manobra, recomendações hierarquizadas.", tag: "" },
       { name: "Relatório individual RPS", price: "Sob consulta", sub: "por relatório, à unidade ou em volume", desc: "Análise à distância da organização do trabalho e dos fatores psicossociais, em entrevista com um psicólogo: pontos de apoio, sinais de alerta, recomendações hierarquizadas.", tag: "" },

@@ -650,7 +650,7 @@ export const es = {
     step3Title: "El informe individual",
     step3Subtitle: "Un informe individual, dirigido al médico o a la enfermera del trabajo",
     options: [
-      { name: "Plan de acción preventiva de TME", price: "Bajo presupuesto", sub: "Precio decreciente según el número de empleados", desc: "Una ficha por puesto de trabajo y una síntesis de las acciones prioritarias, sea cual sea el retorno al empleado.", tag: "" },
+      { name: "Plan de acción preventiva de TME", price: "Bajo presupuesto", sub: "Precio decreciente según el número de empleados", desc: "Una ficha de puesto y una evaluación del puesto de trabajo para cada puesto, y un plan de acción con las acciones prioritarias, sea cual sea el retorno al empleado.", tag: "" },
       { name: "Plan de acción preventiva de RPS", price: "Bajo presupuesto", sub: "Precio decreciente según el número de empleados", desc: "Restitución por servicio o por equipo y acciones prioritarias, con teleconsulta. Sin teleconsulta: cartografía de riesgos.", tag: "" },
       { name: "Informe individual de TME", price: "Bajo presupuesto", sub: "por informe, por unidad o en volumen", desc: "Estudio de la situación de trabajo a distancia por un ergónomo, a partir de los vídeos del empleado: factores de riesgo, márgenes de maniobra, recomendaciones jerarquizadas.", tag: "" },
       { name: "Informe individual de RPS", price: "Bajo presupuesto", sub: "por informe, por unidad o en volumen", desc: "Análisis a distancia de la organización del trabajo y de los factores psicosociales, en entrevista con un psicólogo: puntos de apoyo, señales de alerta, recomendaciones jerarquizadas.", tag: "" },

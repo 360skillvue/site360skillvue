@@ -650,7 +650,7 @@ export const en = {
     step3Title: "The individual report",
     step3Subtitle: "An individual report, sent to the occupational physician or nurse",
     options: [
-      { name: "MSD prevention action plan", price: "On quote", sub: "Tiered pricing based on headcount", desc: "One sheet per workstation and a summary of priority actions, regardless of the feedback to employees.", tag: "" },
+      { name: "MSD prevention action plan", price: "On quote", sub: "Tiered pricing based on headcount", desc: "A job sheet and a workstation assessment for each workstation, and an action plan with priority actions, regardless of the feedback to employees.", tag: "" },
       { name: "PSR prevention action plan", price: "On quote", sub: "Tiered pricing based on headcount", desc: "Debrief by department or team and priority actions, with teleconsultation. Without teleconsultation: risk map.", tag: "" },
       { name: "Individual MSD report", price: "On request", sub: "per report, individually or in volume", desc: "Remote work situation study by an ergonomist, based on the employee's videos: risk factors, room for manoeuvre, prioritised recommendations.", tag: "" },
       { name: "Individual PSR report", price: "On request", sub: "per report, individually or in volume", desc: "Remote analysis of work organisation and psychosocial factors, through an interview with a psychologist: resources, warning signs, prioritised recommendations.", tag: "" },

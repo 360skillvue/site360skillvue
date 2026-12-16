@@ -64,7 +64,7 @@ const FR: Textes = {
   entreprise: "Cet accès vous fait tester ScanUp côté évaluateur. Pour découvrir ce que vit le salarié qui fait son dépistage, il existe aussi un essai côté salarié.",
   entrepriseLien: "Voir l'essai côté salarié",
   points: [
-    "5 salariés dépistés par mois, gratuitement et sans limite de durée pour toute demande faite avant le 31 janvier 2027 (ensuite, accès gratuit pendant 1 mois)",
+    "5 salariés dépistés par mois, gratuitement et sans limite de durée pour toute demande faite jusqu'au 31 janvier 2027 inclus (ensuite, accès gratuit pendant 1 mois)",
     "11 modules prêts à l'emploi (10 TMS et 1 RPS), que vous pouvez modifier",
     "Un compte évaluateur à votre nom, et un lien d'inscription à transmettre à vos salariés",
     "Les angles de posture sont mesurés sur le téléphone du salarié, puis la vidéo est floutée",
@@ -111,7 +111,7 @@ const EN: Textes = {
   entreprise: 'This access lets you test ScanUp from the evaluator side. To see what the employee experiences during the screening, there is also an employee-side trial.',
   entrepriseLien: 'See the employee-side trial',
   points: [
-    '5 employees screened per month, free of charge with no time limit for any request made before 31 January 2027 (after that date, free access for 1 month)',
+    '5 employees screened per month, free of charge with no time limit for any request made up to and including 31 January 2027 (after that date, free access for 1 month)',
     '11 ready-to-use modules (10 MSD and 1 psychosocial risks) that you can edit',
     'An evaluator account in your name, and a registration link to share with your employees',
     "Posture angles are measured on the employee's phone, then the video is blurred",
@@ -149,7 +149,7 @@ const DE: Textes = {
   entreprise: 'Mit diesem Zugang testen Sie ScanUp aus Sicht der bewertenden Person. Um zu erleben, was die Mitarbeitenden beim Screening sehen, gibt es zusätzlich einen Test aus Sicht der Mitarbeitenden.',
   entrepriseLien: 'Test aus Sicht der Mitarbeitenden ansehen',
   points: [
-    '5 gescreente Mitarbeitende pro Monat, kostenlos und zeitlich unbegrenzt für jede Anfrage vor dem 31. Januar 2027 (danach 1 Monat kostenloser Zugang)',
+    '5 gescreente Mitarbeitende pro Monat, kostenlos und zeitlich unbegrenzt für jede Anfrage bis einschließlich 31. Januar 2027 (danach 1 Monat kostenloser Zugang)',
     '11 einsatzbereite Module (10 zu Muskel-Skelett-Erkrankungen, 1 zu psychosozialen Risiken), die Sie anpassen können',
     'Ein Bewertungskonto auf Ihren Namen und ein Anmeldelink für Ihre Mitarbeitenden',
     'Die Haltungswinkel werden auf dem Telefon der Mitarbeitenden gemessen, danach wird das Video verpixelt',

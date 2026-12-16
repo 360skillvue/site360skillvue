@@ -70,7 +70,7 @@ const TEXTS: Record<Lang, Texts> = {
     heroSubtitle:
       "ScanUp est l'outil que vos ergonomes et vos psychologues du travail utilisent pour atteindre tous les salariés d'un client, y compris ceux que le présentiel ne touche jamais. Ils créent leurs modules, analysent eux-mêmes les situations et repèrent les signaux faibles. Vous gardez l'expertise et le terrain ; ScanUp vous dit où aller.",
     heroCta: 'Demander une démonstration',
-    heroNote: "5 salariés dépistés gratuitement pendant 1 mois, dans votre propre espace, avec 11 modules prêts à l'emploi.",
+    heroNote: "5 salariés dépistés par mois, gratuitement, dans votre propre espace, avec 11 modules prêts à l'emploi. Sans limite de durée pour toute demande faite avant le 31 janvier 2027, puis accès gratuit pendant 1 mois.",
     usagesLabel: 'Trois usages',
     usagesTitle: 'Ce que vos experts en font',
     usages: [
@@ -223,7 +223,7 @@ const TEXTS: Record<Lang, Texts> = {
     heroTitleHighlight: "where you are needed",
     heroSubtitle: "ScanUp is the tool your ergonomists and occupational psychologists use to reach every employee of a client, including those on-site work never reaches. They build their modules, analyse the situations themselves and pick up weak signals. You keep the expertise and the field work; ScanUp tells you where to go.",
     heroCta: "Request a demo",
-    heroNote: "5 employees screened free of charge for 1 month, in your own space, with 11 ready-to-use modules.",
+    heroNote: "5 employees screened per month, free of charge, in your own space, with 11 ready-to-use modules. No time limit for any request made before 31 January 2027, then free access for 1 month.",
     usagesLabel: "Three uses",
     usagesTitle: "What your experts do with it",
     usages: [
@@ -291,7 +291,7 @@ const TEXTS: Record<Lang, Texts> = {
     heroTitleHighlight: "wo Sie gebraucht werden",
     heroSubtitle: "ScanUp ist das Werkzeug, mit dem Ihre Fachleute für Ergonomie und Arbeitspsychologie alle Mitarbeitenden eines Kunden erreichen, auch jene, die Einsätze vor Ort nie erreichen. Sie erstellen ihre Module, analysieren die Situationen selbst und erkennen schwache Signale. Expertise und Feldarbeit bleiben bei Ihnen; ScanUp zeigt Ihnen, wohin Sie gehen sollten.",
     heroCta: "Demo anfragen",
-    heroNote: "5 gescreente Mitarbeitende, 1 Monat lang kostenlos, in Ihrem eigenen Bereich, mit 11 einsatzbereiten Modulen.",
+    heroNote: "5 gescreente Mitarbeitende pro Monat, kostenlos, in Ihrem eigenen Bereich, mit 11 einsatzbereiten Modulen. Zeitlich unbegrenzt für jede Anfrage vor dem 31. Januar 2027, danach 1 Monat kostenloser Zugang.",
     usagesLabel: "Drei Einsätze",
     usagesTitle: "Was Ihre Fachleute damit machen",
     usages: [

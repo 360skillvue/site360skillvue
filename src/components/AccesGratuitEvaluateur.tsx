@@ -7,7 +7,7 @@ import { Link as LocalizedLink } from '../i18n/Link';
 /**
  * Accès gratuit évaluateur (décision de Laure du 15/12/2026).
  * Pour les ergonomes, psychologues et professionnels des SPST qui évaluent
- * eux-mêmes : 5 salariés dépistés par mois, sans limite de durée, 11 modules
+ * eux-mêmes : 5 salariés dépistés, valables 1 mois, 11 modules
  * prêts à l'emploi modifiables, gabarits de rapport. Aucun tarif affiché.
  * Fonctionnement (15/12/2026) : l'équipe garde le compte admin et le responsable
  * de projet (alias Gmail) ; l'internaute reçoit uniquement un compte évaluateur
@@ -63,7 +63,7 @@ const FR: Textes = {
   entreprise: "Cet accès vous fait tester ScanUp côté évaluateur. Pour découvrir ce que vit le salarié qui fait son dépistage, il existe aussi un essai côté salarié.",
   entrepriseLien: "Voir l'essai côté salarié",
   points: [
-    "5 salariés dépistés par mois, sans limite de durée",
+    "5 salariés dépistés, gratuitement pendant 1 mois",
     "11 modules prêts à l'emploi (10 TMS et 1 RPS), que vous pouvez modifier",
     "Des gabarits de rapport collectif, individuel et d'étude de situation de travail, à adapter",
     "Un compte évaluateur à votre nom, et un lien d'inscription à transmettre à vos salariés",
@@ -111,7 +111,7 @@ const EN: Textes = {
   entreprise: 'This access lets you test ScanUp from the evaluator side. To see what the employee experiences during the screening, there is also an employee-side trial.',
   entrepriseLien: 'See the employee-side trial',
   points: [
-    '5 employees screened per month, with no time limit',
+    '5 employees screened, free for 1 month',
     '11 ready-to-use modules (10 MSD and 1 psychosocial risks) that you can edit',
     'Collective, individual and work situation study report templates to adapt',
     'An evaluator account in your name, and a registration link to share with your employees',
@@ -150,7 +150,7 @@ const DE: Textes = {
   entreprise: 'Mit diesem Zugang testen Sie ScanUp aus Sicht der bewertenden Person. Um zu erleben, was die Mitarbeitenden beim Screening sehen, gibt es zusätzlich einen Test aus Sicht der Mitarbeitenden.',
   entrepriseLien: 'Test aus Sicht der Mitarbeitenden ansehen',
   points: [
-    '5 gescreente Mitarbeitende pro Monat, ohne zeitliche Begrenzung',
+    '5 gescreente Mitarbeitende, 1 Monat lang kostenlos',
     '11 einsatzbereite Module (10 zu Muskel-Skelett-Erkrankungen, 1 zu psychosozialen Risiken), die Sie anpassen können',
     'Berichtsvorlagen (kollektiv, individuell, Arbeitssituationsanalyse) zum Anpassen',
     'Ein Bewertungskonto auf Ihren Namen und ein Anmeldelink für Ihre Mitarbeitenden',
@@ -219,7 +219,7 @@ export default function AccesGratuitEvaluateur({ page }: { page: string }) {
           name: `${form.prenom} ${form.nom}`,
           email: form.email,
           message: [
-            'Nouvelle demande d\'accès gratuit évaluateur (5 crédits par mois).',
+            'Nouvelle demande d\'accès gratuit évaluateur (5 crédits valables 1 mois).',
             `Page : ${page}`,
             `Évaluateur : ${form.prenom} ${form.nom}`,
             `E-mail de l'évaluateur : ${form.email}`,
@@ -229,7 +229,7 @@ export default function AccesGratuitEvaluateur({ page }: { page: string }) {
             `Téléphone : ${form.telephone || 'non renseigné'}`,
             `Projet : ${form.message || 'non renseigné'}`,
             '',
-            'À faire (manuel), dans le cabinet partagé n° 245 « Accès gratuit évaluateur (test) » : supprimer son éventuel ancien compte opérateur ; créer l\'organisation cliente « Prénom Nom (accès gratuit) » et l\'organisation évaluatrice « Évaluateurs Prénom Nom », puis rattacher la cliente à l\'évaluatrice ; créer un chef des évaluateurs sur un alias Gmail de Laure et le compte évaluateur de cette personne (jamais chef) ; attribuer 5 crédits ; créer le lien d\'auto-inscription ; envoyer le compte et le lien (vignettes à QR code sur demande) ; créer l\'affaire dans le CRM (pipeline Distributeurs, étape « Essai du cabinet test »).',
+            'À faire (manuel), dans le cabinet partagé n° 245 « Accès gratuit évaluateur (test) » : supprimer son éventuel ancien compte opérateur ; créer l\'organisation cliente « Prénom Nom (accès gratuit) » et l\'organisation évaluatrice « Évaluateurs Prénom Nom », puis rattacher la cliente à l\'évaluatrice ; créer un chef des évaluateurs sur un alias Gmail de Laure et le compte évaluateur de cette personne (jamais chef) ; attribuer 5 crédits valables 1 mois (expiration à la date du jour + 1 mois, pas de recharge) ; créer le lien d\'auto-inscription ; envoyer le compte et le lien (vignettes à QR code sur demande) ; créer l\'affaire dans le CRM (pipeline Distributeurs, étape « Essai du cabinet test »).',
           ].join('\n'),
         }),
       });

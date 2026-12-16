@@ -229,7 +229,7 @@ export default function AccesGratuitEvaluateur({ page }: { page: string }) {
             `Téléphone : ${form.telephone || 'non renseigné'}`,
             `Projet : ${form.message || 'non renseigné'}`,
             '',
-            'À faire (manuel) : créer le cabinet (admin sur alias Gmail), l\'organisation cliente (responsable de projet sur alias Gmail) et l\'organisation évaluatrice ; créer le compte évaluateur de cette personne et l\'affecter aux 11 modules ; mettre les modules à disposition avec une seule session ouverte ; attribuer 5 crédits ; envoyer le compte et le lien d\'auto-inscription.',
+            'À faire (manuel), dans le cabinet partagé n° 245 « Accès gratuit évaluateur (test) » : supprimer son éventuel ancien compte opérateur ; créer l\'organisation cliente « Prénom Nom (accès gratuit) » et l\'organisation évaluatrice « Évaluateurs Prénom Nom », puis rattacher la cliente à l\'évaluatrice ; créer un chef des évaluateurs sur un alias Gmail de Laure et le compte évaluateur de cette personne (jamais chef) ; attribuer 5 crédits ; créer le lien d\'auto-inscription ; envoyer le compte et le lien (vignettes à QR code sur demande) ; créer l\'affaire dans le CRM (pipeline Distributeurs, étape « Essai du cabinet test »).',
           ].join('\n'),
         }),
       });

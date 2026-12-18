@@ -583,7 +583,7 @@ export default function CabinetsPage() {
 
   return (
     <div className="min-h-screen font-sans text-scanup-navy bg-scanup-white selection:bg-scanup-blue/20">
-      <PageMeta title={t.metaTitle} description={t.metaDescription} path="/cabinets-sante-travail" />
+      <PageMeta title={t.metaTitle} description={t.metaDescription} path="/cabinets-sante-travail" ogImage="https://360skillvue.com/og-cabinets.png" />
       <Navbar />
 
       {/* ─── HERO ──────────────────────────────────────────────── */}

@@ -30,6 +30,7 @@ export default function RevueDePressePage() {
         title={rp.metaTitle}
         description={rp.metaDescription}
         path="/revue-de-presse"
+        ogImage="https://360skillvue.com/og-revue-de-presse.png"
       />
       <Navbar />
 

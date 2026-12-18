@@ -17,7 +17,8 @@ const SECTIONS = [
   {
     title: '2. Données collectées',
     paragraphs: [
-      'Dans le cadre de l\'utilisation du site et de la plateforme ScanUp, 360SkillVue Sàrl peut collecter les données suivantes :',
+      'Pour le site 360skillvue.com, 360SkillVue Sàrl est responsable du traitement. Pour les données des salariés traitées dans la plateforme ScanUp, l\'employeur est responsable du traitement et 360SkillVue agit comme sous-traitant, dans les conditions de l\'accord de traitement des données (DPA) publié sur scanup.360skillvue.com/dpa.',
+      'Les données suivantes peuvent être collectées :',
     ],
     list: [
       'Données d\'identification : nom, prénom, adresse e-mail professionnelle',
@@ -32,7 +33,7 @@ const SECTIONS = [
       'Les données collectées sont utilisées aux fins suivantes :',
     ],
     list: [
-      'Fourniture et amélioration de la plateforme ScanUp',
+      'Fourniture de la plateforme ScanUp',
       'Génération de bilans individuels, remis au salarié et aux professionnels qui l\'accompagnent, et de résultats collectifs agrégés pour l\'employeur, jamais pour un groupe de moins de cinq personnes',
       'Gestion des demandes de contact et de support',
       'Respect des obligations légales (LPD, RGPD)',
@@ -41,14 +42,14 @@ const SECTIONS = [
   {
     title: '4. Base légale du traitement',
     paragraphs: [
-      'Le traitement des données repose sur les bases légales suivantes : consentement de l\'utilisateur, exécution d\'un contrat, respect d\'obligations légales, et intérêt légitime de 360SkillVue Sàrl dans le cadre de l\'amélioration de ses services.',
+      'Le traitement des données repose sur les bases légales suivantes : consentement de l\'utilisateur, exécution d\'un contrat et respect d\'obligations légales. Les données des salariés ne sont utilisées ni pour améliorer nos outils, ni à des fins statistiques ou commerciales, même sous forme agrégée ou anonymisée.',
     ],
   },
   {
     title: '5. Durée de conservation',
     paragraphs: [
       'Les vidéos et les témoignages audio recueillis lors des dépistages sont supprimés au bout de 30 jours. Le dossier de dépistage (réponses, mesures, analyses, résultat) est supprimé 2 ans après l\'inscription au module, puis le compte est anonymisé. Le détail figure dans la politique de confidentialité de la plateforme ScanUp, accessible depuis scanup.360skillvue.com.',
-      'Les autres données personnelles (compte, coordonnées, échanges) sont conservées pour la durée strictement nécessaire à l\'accomplissement des finalités décrites ci-dessus, et au maximum pendant 3 ans après la dernière interaction avec le service. Les données anonymisées peuvent être conservées à des fins statistiques.',
+      'Les autres données personnelles (compte, coordonnées, échanges) sont conservées pour la durée strictement nécessaire à l\'accomplissement des finalités décrites ci-dessus, et au maximum pendant 3 ans après la dernière interaction avec le service.',
     ],
   },
   {
@@ -89,7 +90,7 @@ const SECTIONS = [
     title: '10. Transferts internationaux',
     paragraphs: [
       'Les données de la plateforme ScanUp sont hébergées en France (Union européenne), ou en Suisse à la demande d\'un client suisse ; la Suisse bénéficie d\'une décision d\'adéquation de la Commission européenne.',
-      'Le site vitrine et l\'interface de ScanUp sont servis par Vercel, société établie aux États-Unis, qui ne reçoit que des données techniques de connexion (adresse IP, navigateur). Si vous l\'acceptez dans le bandeau des cookies, la mesure d\'audience est assurée par Google Analytics (Google, États-Unis). La prise de rendez-vous de la page Aide passe par Calendly (États-Unis), qui reçoit les nom, adresse électronique et créneau choisis. Ces transferts sont encadrés par les clauses contractuelles types et, le cas échéant, le Data Privacy Framework. Les réponses, vidéos et résultats des salariés ne transitent que par nos serveurs chez OVHcloud.',
+      'Le site vitrine est servi par Vercel, société établie aux États-Unis, qui ne reçoit que des données techniques de connexion (adresse IP, navigateur). L\'interface de ScanUp est hébergée chez OVHcloud, en France. Si vous l\'acceptez dans le bandeau des cookies, la mesure d\'audience est assurée par Google Analytics (Google, États-Unis). La prise de rendez-vous de la page Aide passe par Calendly (États-Unis), qui reçoit les nom, adresse électronique et créneau choisis. Ces transferts sont encadrés par les clauses contractuelles types et, le cas échéant, le Data Privacy Framework. Les réponses, vidéos et résultats des salariés ne transitent que par nos serveurs chez OVHcloud.',
     ],
   },
   {

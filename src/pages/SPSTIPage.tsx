@@ -46,6 +46,7 @@ export default function SPSTIPage() {
         title={t.spsti.metaTitle}
         description={t.spsti.metaDescription}
         path="/spsti"
+        ogImage="https://360skillvue.com/og-spst.png"
       />
       <Navbar />
 

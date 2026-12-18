@@ -192,7 +192,7 @@ export const it = {
       },
       {
         q: 'Quanto costa ScanUp?',
-        a: 'I prezzi sono stabiliti su preventivo in base all\'organico e ai moduli scelti. Una prova gratuita è disponibile senza impegno. Contattateci per una proposta personalizzata.',
+        a: 'I prezzi per collaboratore sono pubblici: screening da 20 € + IVA per collaboratore, 40 € + IVA con il teleconsulto o il coaching video. Le relazioni individuali e collettive sono su preventivo. Una prova gratuita è disponibile senza impegno.',
       },
       {
         q: 'Quanto tempo richiede l\'implementazione?',
@@ -204,7 +204,7 @@ export const it = {
       },
       {
         q: 'Come contattare il supporto?',
-        a: 'Via email a hello@360skillvue.com o telefonicamente al +33 4 50 27 91 02, dal lunedì al venerdì dalle 9 alle 18. I clienti premium beneficiano di un accesso prioritario.',
+        a: 'Via email a hello@360skillvue.com o telefonicamente al +33 4 50 27 91 02, dal lunedì al venerdì dalle 9 alle 18.',
       },
     ],
     contactBadge: 'Contatto',

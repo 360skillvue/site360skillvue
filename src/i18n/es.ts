@@ -192,7 +192,7 @@ export const es = {
       },
       {
         q: '¿Cuánto cuesta ScanUp?',
-        a: 'La tarifa se establece mediante presupuesto según la plantilla y los módulos elegidos. Existe una prueba gratuita sin compromiso. Contáctenos para una propuesta personalizada.',
+        a: 'Las tarifas por empleado son públicas: cribado desde 20 € sin IVA por empleado, 40 € sin IVA con la teleconsulta o el coaching en vídeo. Los informes individuales y colectivos se establecen mediante presupuesto. Existe una prueba gratuita sin compromiso.',
       },
       {
         q: '¿Cuánto tiempo lleva la puesta en marcha?',
@@ -204,7 +204,7 @@ export const es = {
       },
       {
         q: '¿Cómo contacto con el soporte?',
-        a: 'Por correo electrónico en hello@360skillvue.com o por teléfono en el +33 4 50 27 91 02, de lunes a viernes de 9:00 a 18:00. Los clientes Premium disponen de acceso prioritario.',
+        a: 'Por correo electrónico en hello@360skillvue.com o por teléfono en el +33 4 50 27 91 02, de lunes a viernes de 9:00 a 18:00.',
       },
     ],
     contactBadge: 'Contacto',

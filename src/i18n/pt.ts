@@ -192,7 +192,7 @@ export const pt = {
       },
       {
         q: 'Quanto custa o ScanUp?',
-        a: 'Os preços são definidos sob orçamento, de acordo com o número de colaboradores e os módulos escolhidos. Está disponível um teste gratuito sem compromisso. Contacte-nos para uma proposta personalizada.',
+        a: 'Os preços por colaborador são públicos: rastreio desde 20 € sem IVA por colaborador, 40 € sem IVA com a teleconsulta ou o coaching em vídeo. Os relatórios individuais e coletivos são definidos sob orçamento. Está disponível um teste gratuito sem compromisso.',
       },
       {
         q: 'Quanto tempo demora a implementação?',
@@ -204,7 +204,7 @@ export const pt = {
       },
       {
         q: 'Como contactar o apoio ao cliente?',
-        a: 'Por e-mail para hello@360skillvue.com ou por telefone para o +33 4 50 27 91 02, de segunda a sexta-feira, das 9h às 18h. Os clientes premium beneficiam de acesso prioritário.',
+        a: 'Por e-mail para hello@360skillvue.com ou por telefone para o +33 4 50 27 91 02, de segunda a sexta-feira, das 9h às 18h.',
       },
     ],
     contactBadge: 'Contacto',

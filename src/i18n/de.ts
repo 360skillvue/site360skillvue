@@ -192,7 +192,7 @@ export const de = {
       },
       {
         q: 'Was kostet ScanUp?',
-        a: 'Die Preisgestaltung erfolgt auf Anfrage, basierend auf Mitarbeiterzahl und gewählten Modulen. Eine kostenlose Testphase ist ohne Verpflichtung verfügbar. Kontaktieren Sie uns für ein individuelles Angebot.',
+        a: 'Die Preise pro Mitarbeitendem sind öffentlich: Screening ab 20 € zzgl. MwSt. pro Mitarbeitendem, 40 € zzgl. MwSt. mit Telekonsultation oder Video-Coaching. Individuelle und kollektive Berichte werden auf Anfrage angeboten. Eine kostenlose Testphase ist ohne Verpflichtung verfügbar.',
       },
       {
         q: 'Wie lange dauert die Einrichtung?',
@@ -204,7 +204,7 @@ export const de = {
       },
       {
         q: 'Wie kontaktiere ich den Support?',
-        a: 'Per E-Mail an hello@360skillvue.com oder telefonisch unter +33 4 50 27 91 02, Montag bis Freitag von 9 bis 18 Uhr. Premium-Kunden profitieren von einem bevorzugten Zugang.',
+        a: 'Per E-Mail an hello@360skillvue.com oder telefonisch unter +33 4 50 27 91 02, Montag bis Freitag von 9 bis 18 Uhr.',
       },
     ],
     contactBadge: 'Kontakt',

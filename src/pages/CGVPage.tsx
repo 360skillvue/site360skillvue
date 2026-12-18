@@ -75,7 +75,7 @@ const SECTIONS = [
     title: '9. Durée et résiliation',
     paragraphs: [
       "Le contrat prend fin à l'issue de la session et de la remise des livrables commandés, sauf durée différente prévue au devis.",
-      "En cas de manquement grave aux CGU ou aux CGV non remédié dans un délai de 15 jours suivant mise en demeure, le Vendeur se réserve le droit de suspendre ou résilier le contrat sans indemnité.",
+      "En cas de manquement grave aux présentes CGV non remédié dans un délai de 15 jours suivant mise en demeure, le Vendeur se réserve le droit de suspendre ou résilier le contrat sans indemnité.",
     ],
   },
   {

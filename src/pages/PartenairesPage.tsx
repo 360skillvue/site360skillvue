@@ -533,6 +533,7 @@ export default function PartenairesPage() {
         title={t.meta.partenaires.title}
         description={t.meta.partenaires.description}
         path="/partenaires"
+        ogImage="https://360skillvue.com/og-partenaires.png"
       />
 
       <Navbar />

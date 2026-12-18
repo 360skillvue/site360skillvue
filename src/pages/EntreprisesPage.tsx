@@ -69,6 +69,7 @@ export default function EntreprisesPage() {
         title={t.meta.entreprises.title}
         description={t.meta.entreprises.description}
         path="/entreprises-drh"
+        ogImage="https://360skillvue.com/og-entreprises.png"
         schema={{
           '@context': 'https://schema.org',
           '@type': 'FAQPage',

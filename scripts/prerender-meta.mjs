@@ -50,19 +50,19 @@ const ESSAI_META = {
 
 const ROUTES = [
   { path: '/',                               pick: t => t.meta.home },
-  { path: '/entreprises-drh',                pick: t => t.meta.entreprises },
-  { path: '/assureurs-mutuelles',            pick: t => t.meta.assureurs },
+  { path: '/entreprises-drh',                pick: t => t.meta.entreprises, ogImage: '/og-entreprises.png' },
+  { path: '/assureurs-mutuelles',            pick: t => t.meta.assureurs, ogImage: '/og-assureurs.png' },
   { path: '/spsti',                          pick: t => ({ title: t.spsti.metaTitle, description: t.spsti.metaDescription }), ogImage: '/og-spst.png' },
-  { path: '/cabinets-sante-travail',         pick: (t, lang) => CABINETS_META[lang] },
-  { path: '/partenaires',                    pick: t => t.meta.partenaires },
-  { path: '/aide-support',                   pick: t => t.meta.aide },
+  { path: '/cabinets-sante-travail',         pick: (t, lang) => CABINETS_META[lang], ogImage: '/og-cabinets.png' },
+  { path: '/partenaires',                    pick: t => t.meta.partenaires, ogImage: '/og-partenaires.png' },
+  { path: '/aide-support',                   pick: t => t.meta.aide, ogImage: '/og-aide.png' },
   { path: '/tarifs',                         pick: t => t.meta.tarifs, ogImage: '/og-tarifs.png' },
   { path: '/mentions-legales',               pick: t => t.meta.mentions, noindexTranslations: true },
   { path: '/cgu',                            pick: t => t.meta.cgu, noindexTranslations: true },
   { path: '/cgv',                            pick: t => t.meta.cgv, noindexTranslations: true },
   { path: '/politique-confidentialite',      pick: t => t.meta.confidentialite, noindexTranslations: true },
-  { path: '/a-propos',                       pick: t => t.meta.apropos },
-  { path: '/revue-de-presse',                pick: t => ({ title: t.revueDePresse.metaTitle, description: t.revueDePresse.metaDescription }) },
+  { path: '/a-propos',                       pick: t => t.meta.apropos, ogImage: '/og-a-propos.png' },
+  { path: '/revue-de-presse',                pick: t => ({ title: t.revueDePresse.metaTitle, description: t.revueDePresse.metaDescription }), ogImage: '/og-revue-de-presse.png' },
   { path: '/essai-gratuit',                  pick: (t, lang) => ESSAI_META[lang], ogImage: '/og-essai-audio-video.png' },
 ];
 

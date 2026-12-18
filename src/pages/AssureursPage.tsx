@@ -34,6 +34,7 @@ export default function AssureursPage() {
         title={t.meta.assureurs.title}
         description={t.meta.assureurs.description}
         path="/assureurs-mutuelles"
+        ogImage="https://360skillvue.com/og-assureurs.png"
       />
       <Navbar />
 

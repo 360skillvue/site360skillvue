@@ -34,6 +34,7 @@ export default function AProposPage() {
         title={t.meta.apropos.title}
         description={t.meta.apropos.description}
         path="/a-propos"
+        ogImage="https://360skillvue.com/og-a-propos.png"
       />
       <Navbar />
 

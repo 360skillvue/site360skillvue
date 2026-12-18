@@ -178,6 +178,7 @@ export default function AidePage() {
         title={t.meta.aide.title}
         description={t.meta.aide.description}
         path="/aide-support"
+        ogImage="https://360skillvue.com/og-aide.png"
         schema={{
           '@context': 'https://schema.org',
           '@type': 'FAQPage',

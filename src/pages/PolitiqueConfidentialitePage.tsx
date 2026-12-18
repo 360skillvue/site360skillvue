@@ -22,7 +22,7 @@ const SECTIONS = [
     list: [
       'Données d\'identification : nom, prénom, adresse e-mail professionnelle',
       'Données de connexion : adresse IP, logs de navigation, cookies de session',
-      'Données liées aux dépistages TMS et RPS : réponses, vidéos floutées, témoignages audio, mesures de posture et résultats, rattachés à un compte nominatif ou à un pseudonyme',
+      'Données liées aux dépistages TMS et RPS : réponses, vidéos (floutées par défaut, le floutage pouvant être imposé par le module), témoignages audio, mesures de posture et résultats, rattachés à un compte nominatif ou à un pseudonyme',
       'Données de contact : messages envoyés via le formulaire de contact',
     ],
   },

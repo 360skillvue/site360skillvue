@@ -42,7 +42,7 @@ const TEXTS: Record<Lang, Texts> = {
     valueTag: 'La valeur ajoutée de ScanUp', valueTitle: 'Une seule plateforme, des données utiles à chacun',
     value1Title: 'RPS et TMS au même endroit', value1Text: "Un seul parcours pour le salarié, un seul outil pour l'expert et pour l'entreprise.",
     value2Title: 'Audio et vidéo', value2Text: "L'expert entend le salarié et voit son poste réel, là où un questionnaire seul s'arrête aux cases cochées.",
-    value3Title: 'Salarié, direction, médecine du travail', value3Text: 'Un retour individuel au salarié, une vue collective pour la direction, un rapport nominatif pour la médecine du travail.',
+    value3Title: 'Salarié, direction, médecine du travail', value3Text: 'Un retour individuel au salarié, une vue collective pour la direction, un rapport individuel pour le médecin du travail.',
     cta: 'Demander à tester',
   },
   en: {
@@ -62,7 +62,7 @@ const TEXTS: Record<Lang, Texts> = {
     valueTag: "ScanUp's added value", valueTitle: 'One platform, data that is useful to everyone',
     value1Title: 'Psychosocial risks and MSDs in one place', value1Text: 'One journey for the employee, one tool for the expert and the company.',
     value2Title: 'Audio and video', value2Text: 'The expert hears the employee and sees their real workstation, where a questionnaire alone stops at ticked boxes.',
-    value3Title: 'Employee, management, occupational health', value3Text: 'Individual feedback for the employee, a collective view for management, a named report for occupational health.',
+    value3Title: 'Employee, management, occupational health', value3Text: 'Individual feedback for the employee, a collective view for management, an individual report for the occupational physician.',
     cta: 'Request a trial',
   },
   de: {
@@ -82,7 +82,7 @@ const TEXTS: Record<Lang, Texts> = {
     valueTag: 'Der Mehrwert von ScanUp', valueTitle: 'Eine Plattform, Daten mit Nutzen für alle',
     value1Title: 'Psychosoziale Risiken und MSE an einem Ort', value1Text: 'Ein Ablauf für die Mitarbeitenden, ein Werkzeug für Fachperson und Unternehmen.',
     value2Title: 'Audio und Video', value2Text: 'Die Fachperson hört die Mitarbeitenden und sieht ihren echten Arbeitsplatz, wo ein Fragebogen allein bei angekreuzten Kästchen stehen bleibt.',
-    value3Title: 'Mitarbeitende, Geschäftsleitung, Arbeitsmedizin', value3Text: 'Eine individuelle Rückmeldung für die Mitarbeitenden, eine kollektive Sicht für die Geschäftsleitung, ein namentlicher Bericht für die Arbeitsmedizin.',
+    value3Title: 'Mitarbeitende, Geschäftsleitung, Arbeitsmedizin', value3Text: 'Eine individuelle Rückmeldung für die Mitarbeitenden, eine kollektive Sicht für die Geschäftsleitung, ein individueller Bericht für den Arbeitsarzt.',
     cta: 'Test anfragen',
   },
   it: {
@@ -102,7 +102,7 @@ const TEXTS: Record<Lang, Texts> = {
     valueTag: 'Il valore aggiunto di ScanUp', valueTitle: "Un'unica piattaforma, dati utili a ciascuno",
     value1Title: 'Rischi psicosociali e DMS in un solo posto', value1Text: "Un solo percorso per il collaboratore, un solo strumento per l'esperto e per l'azienda.",
     value2Title: 'Audio e video', value2Text: "L'esperto ascolta il collaboratore e vede la sua postazione reale, dove un questionario da solo si ferma alle caselle spuntate.",
-    value3Title: 'Collaboratore, direzione, medicina del lavoro', value3Text: 'Un riscontro individuale al collaboratore, una visione collettiva per la direzione, una relazione nominativa per la medicina del lavoro.',
+    value3Title: 'Collaboratore, direzione, medicina del lavoro', value3Text: 'Un riscontro individuale al collaboratore, una visione collettiva per la direzione, una relazione individuale per il medico del lavoro.',
     cta: 'Richiedi una prova',
   },
   es: {
@@ -122,7 +122,7 @@ const TEXTS: Record<Lang, Texts> = {
     valueTag: 'El valor añadido de ScanUp', valueTitle: 'Una sola plataforma, datos útiles para cada uno',
     value1Title: 'Riesgos psicosociales y TME en un mismo lugar', value1Text: 'Un solo recorrido para el empleado, una sola herramienta para el experto y la empresa.',
     value2Title: 'Audio y vídeo', value2Text: 'El experto escucha al empleado y ve su puesto real, donde un cuestionario por sí solo se queda en las casillas marcadas.',
-    value3Title: 'Empleado, dirección, medicina del trabajo', value3Text: 'Un informe individual para el empleado, una visión colectiva para la dirección, un informe nominativo para la medicina del trabajo.',
+    value3Title: 'Empleado, dirección, medicina del trabajo', value3Text: 'Un resultado individual para el empleado, una visión colectiva para la dirección, un informe individual para el médico del trabajo.',
     cta: 'Solicitar una prueba',
   },
   pt: {
@@ -142,7 +142,7 @@ const TEXTS: Record<Lang, Texts> = {
     valueTag: 'O valor acrescentado da ScanUp', valueTitle: 'Uma só plataforma, dados úteis para cada um',
     value1Title: 'Riscos psicossociais e LMERT no mesmo sítio', value1Text: 'Um só percurso para o colaborador, uma só ferramenta para o especialista e para a empresa.',
     value2Title: 'Áudio e vídeo', value2Text: 'O especialista ouve o colaborador e vê o seu posto real, onde um questionário sozinho fica pelas caixas assinaladas.',
-    value3Title: 'Colaborador, direção, medicina do trabalho', value3Text: 'Um retorno individual ao colaborador, uma visão coletiva para a direção, um relatório nominativo para a medicina do trabalho.',
+    value3Title: 'Colaborador, direção, medicina do trabalho', value3Text: 'Um retorno individual ao colaborador, uma visão coletiva para a direção, um relatório individual para o médico do trabalho.',
     cta: 'Pedir um teste',
   },
 };

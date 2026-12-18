@@ -192,7 +192,7 @@ export const en = {
       },
       {
         q: 'How much does ScanUp cost?',
-        a: 'Pricing is based on a quote according to headcount and selected modules. A free trial is available with no commitment. Contact us for a personalized proposal.',
+        a: 'Per-employee prices are public: screening from €20 excl. VAT per employee, €40 excl. VAT with the teleconsultation or video coaching. Individual and collective reports are priced on quote. A free trial is available with no commitment.',
       },
       {
         q: 'How long does setup take?',
@@ -204,7 +204,7 @@ export const en = {
       },
       {
         q: 'How do I contact support?',
-        a: 'By email at hello@360skillvue.com or by phone at +33 4 50 27 91 02, Monday to Friday from 9am to 6pm. Premium clients benefit from priority access.',
+        a: 'By email at hello@360skillvue.com or by phone at +33 4 50 27 91 02, Monday to Friday from 9am to 6pm.',
       },
     ],
     contactBadge: 'Contact',

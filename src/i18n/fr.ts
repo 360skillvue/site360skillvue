@@ -192,7 +192,7 @@ export const fr = {
       },
       {
         q: 'Quel est le coût de ScanUp ?',
-        a: 'La tarification est établie sur devis selon l\'effectif et les modules choisis. Un essai gratuit est disponible sans engagement. Contactez-nous pour une proposition personnalisée.',
+        a: 'Les tarifs par salarié sont publics : dépistage dès 20 € HT par collaborateur, 40 € HT avec la téléconsultation ou le coaching vidéo. Les rapports individuels et collectifs sont établis sur devis. Un essai gratuit est disponible sans engagement.',
       },
       {
         q: 'Combien de temps dure la mise en place ?',
@@ -204,7 +204,7 @@ export const fr = {
       },
       {
         q: 'Comment contacter le support ?',
-        a: 'Par email à hello@360skillvue.com ou par téléphone au +33 4 50 27 91 02, du lundi au vendredi de 9h à 18h. Les clients premium bénéficient d\'un accès prioritaire.',
+        a: 'Par email à hello@360skillvue.com ou par téléphone au +33 4 50 27 91 02, du lundi au vendredi de 9h à 18h.',
       },
     ],
     contactBadge: 'Contact',

@@ -83,6 +83,7 @@ const SECTIONS = [
     title: '9. Cookies',
     paragraphs: [
       'Le site utilise des cookies techniques nécessaires au bon fonctionnement de la navigation. Aucun cookie publicitaire ou de traçage tiers n\'est déposé sans consentement préalable.',
+      'Services tiers appelés par le site : Google Tag Manager et Google Analytics (mesure d\'audience) ; les services publicitaires de Google (Google Ads), si vous acceptez les cookies publicitaires ; Google Fonts (polices de caractères) ; YouTube, en mode de confidentialité avancée, pour les vidéos intégrées ; Calendly (prise de rendez-vous) ; Web3Forms, qui achemine les messages du formulaire de contact et de la demande d\'accès évaluateur ; Make, qui achemine la demande d\'essai gratuit.',
       'L\'utilisateur peut gérer ses préférences cookies via les paramètres de son navigateur. Le refus des cookies techniques peut altérer certaines fonctionnalités du site.',
     ],
   },

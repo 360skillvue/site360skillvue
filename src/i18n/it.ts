@@ -172,7 +172,7 @@ export const it = {
     faq: [
       {
         q: 'Come funziona ScanUp?',
-        a: 'ScanUp è uno strumento di screening per la salute sul lavoro basato su registrazioni audio e video realizzate in situazioni reali di lavoro. I nostri esperti (ergonomi e psicologi del lavoro) analizzano ogni registrazione per identificare i segnali deboli di rischio DMS e RPS e qualificano ogni screening entro 48 ore. Le relazioni individuali e collettive sono prestazioni redatte successivamente.',
+        a: 'ScanUp è uno strumento di screening per la salute sul lavoro basato su registrazioni audio e video realizzate in situazioni reali di lavoro. I nostri esperti (ergonomi e psicologi del lavoro) analizzano ogni registrazione per identificare i segnali deboli di rischio DMS e RPS e qualificano ogni screening entro 48 ore. Le relazioni individuali e collettive sono prestazioni consegnate entro 10 giorni dal completamento del modulo da parte del dipendente.',
       },
       {
         q: 'Chi può utilizzare ScanUp?',

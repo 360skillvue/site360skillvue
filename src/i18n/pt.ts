@@ -172,7 +172,7 @@ export const pt = {
     faq: [
       {
         q: 'Como funciona o ScanUp?',
-        a: 'O ScanUp é uma ferramenta de rastreio em saúde ocupacional baseada em captações áudio e vídeo realizadas em situação real. Os nossos especialistas (ergonomistas e psicólogos do trabalho) analisam cada captação para identificar os sinais fracos de risco de lesões musculoesqueléticas e de riscos psicossociais e qualificam cada rastreio em 48 horas. Os relatórios individuais e coletivos são entregáveis elaborados depois.',
+        a: 'O ScanUp é uma ferramenta de rastreio em saúde ocupacional baseada em captações áudio e vídeo realizadas em situação real. Os nossos especialistas (ergonomistas e psicólogos do trabalho) analisam cada captação para identificar os sinais fracos de risco de lesões musculoesqueléticas e de riscos psicossociais e qualificam cada rastreio em 48 horas. Os relatórios individuais e coletivos são entregáveis disponibilizados nos 10 dias seguintes à conclusão do módulo pelo colaborador.',
       },
       {
         q: 'Quem pode utilizar o ScanUp?',

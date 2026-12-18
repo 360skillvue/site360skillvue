@@ -172,7 +172,7 @@ export const fr = {
     faq: [
       {
         q: 'Comment fonctionne ScanUp ?',
-        a: 'ScanUp est un outil de dépistage santé au travail basé sur des captations audio et vidéo réalisées en situation réelle. Nos experts (ergonomes, psychologues du travail) analysent chaque captation pour identifier les signaux faibles de risque TMS et RPS et qualifient chaque dépistage en 48 heures. Les rapports individuels et collectifs sont des livrables établis ensuite.',
+        a: 'ScanUp est un outil de dépistage santé au travail basé sur des captations audio et vidéo réalisées en situation réelle. Nos experts (ergonomes, psychologues du travail) analysent chaque captation pour identifier les signaux faibles de risque TMS et RPS et qualifient chaque dépistage en 48 heures. Les rapports individuels et collectifs sont des livrables remis dans les 10 jours qui suivent la complétion du module par le salarié.',
       },
       {
         q: 'Qui peut utiliser ScanUp ?',

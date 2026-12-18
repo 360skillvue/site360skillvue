@@ -172,7 +172,7 @@ export const en = {
     faq: [
       {
         q: 'How does ScanUp work?',
-        a: 'ScanUp is an occupational health screening tool based on audio and video captures recorded in real-life situations. Our experts (ergonomists and occupational psychologists) review each capture to identify weak signals of MSD and PSR risk and qualify each screening within 48 hours. Individual and collective reports are deliverables produced afterwards.',
+        a: 'ScanUp is an occupational health screening tool based on audio and video captures recorded in real-life situations. Our experts (ergonomists and occupational psychologists) review each capture to identify weak signals of MSD and PSR risk and qualify each screening within 48 hours. Individual and collective reports are deliverables provided within 10 days of the employee completing the module.',
       },
       {
         q: 'Who can use ScanUp?',

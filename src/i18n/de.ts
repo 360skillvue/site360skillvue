@@ -172,7 +172,7 @@ export const de = {
     faq: [
       {
         q: 'Wie funktioniert ScanUp?',
-        a: 'ScanUp ist ein Screening-Tool für die Gesundheit am Arbeitsplatz, das auf Audio- und Videoaufnahmen in realen Arbeitssituationen basiert. Unsere Experten (Ergonomen und Arbeitspsychologen) analysieren jede Aufnahme, um schwache Signale für MSE- und PSR-Risiken zu erkennen und qualifizieren jedes Screening innerhalb von 48 Stunden. Individuelle und kollektive Berichte sind Leistungen, die anschliessend erstellt werden.',
+        a: 'ScanUp ist ein Screening-Tool für die Gesundheit am Arbeitsplatz, das auf Audio- und Videoaufnahmen in realen Arbeitssituationen basiert. Unsere Experten (Ergonomen und Arbeitspsychologen) analysieren jede Aufnahme, um schwache Signale für MSE- und PSR-Risiken zu erkennen und qualifizieren jedes Screening innerhalb von 48 Stunden. Individuelle und kollektive Berichte sind Leistungen, die innerhalb von 10 Tagen nach Abschluss des Moduls durch den Mitarbeitenden geliefert werden.',
       },
       {
         q: 'Wer kann ScanUp nutzen?',

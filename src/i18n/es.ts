@@ -172,7 +172,7 @@ export const es = {
     faq: [
       {
         q: '¿Cómo funciona ScanUp?',
-        a: 'ScanUp es una herramienta de cribado en salud laboral basada en grabaciones de audio y vídeo realizadas en situación real. Nuestros expertos, ergónomos y psicólogos del trabajo, analizan cada grabación para identificar las señales débiles de riesgo de TME y de riesgos psicosociales y califican cada cribado en 48 horas. Los informes individuales y colectivos son entregables que se elaboran después.',
+        a: 'ScanUp es una herramienta de cribado en salud laboral basada en grabaciones de audio y vídeo realizadas en situación real. Nuestros expertos, ergónomos y psicólogos del trabajo, analizan cada grabación para identificar las señales débiles de riesgo de TME y de riesgos psicosociales y califican cada cribado en 48 horas. Los informes individuales y colectivos son entregables que se remiten en los 10 días siguientes a la finalización del módulo por el empleado.',
       },
       {
         q: '¿Quién puede utilizar ScanUp?',
